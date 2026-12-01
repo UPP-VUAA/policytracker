@@ -1,22 +1,12 @@
 VALLEY URBAN ACTION ALLIANCE / URBAN PHOENIX PROJECT — REGIONAL POLICY & ORDINANCE TRACKER
-Generated 2026-11-29 14:03 MST | window 90d | 234 items
+Generated 2026-11-30 20:24 MST | window 90d | 235 items
 
 
-=== HOUSING (174) ===
+=== HOUSING (175) ===
   City of Maricopa ORD 26-20 [Consent Agenda]: An Ordinance of the Mayor and City Council of the City of Maricopa, Arizona, approving and
      https://maricopa.legistar.com/LegislationDetail.aspx?ID=15730&GUID=293781AD-C48C-4A75-A3B3-B0D2D0B7ABB9
-  Mesa ADJ 26060 [Agenda Ready]: BOA26-00641. "6459 East Menlo St," 0.2± acres located at 6459 East Menlo Street. Variance.
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24241&GUID=E482C8A3-2FFF-44B5-AC53-59C1E3D1A51D
-  Mesa ADJ 26058 [Agenda Ready]: BOA26-00410. "1147 N Diane St," 0.27± acres located at 1147 North Diane Street. Variance. 
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24239&GUID=59DF5F26-368E-44DE-9D56-448719455C6B
-  Mesa 26-1005 [Agenda Ready]: Thirty-Month Use of a Cooperative Term Contract with Renewal Options for the Purchase of R
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24222&GUID=D4D23D99-29A1-47DA-95C7-A14616E634D8
-  Mesa 26-0991 [Agenda Ready]: Approving and authorizing the City Manager to enter into an amendment to a development agr
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24208&GUID=74D700A5-6425-412A-BEF7-1DE6D81F5E25
-  Mesa 26-0990 [Agenda Ready]: GPA26-00161 "Hawes Crossing Village 7", 103± acres located at the southeast corner of Sout
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24207&GUID=8AE89F8A-C373-4210-94D2-008D79117A7A
-  Mesa 26-0989 [Agenda Ready]: GPA26-00248 "View 202 - Minor GPA" 21.6± acres located at the southwest corner of South El
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24206&GUID=FC7E8B13-19AD-4441-846B-DF3DD7BFE2AF
+  Mesa 26-1044 [Agenda Ready]: Planning and Zoning Board meeting held on October 28, 2026.
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24261&GUID=7B976DA2-890B-463F-9FC8-A666D59AFE2D
   Mesa 26-0988 [Agenda Ready]: ZON26-00379 “Culdesac Mesa (FKA Site 17)” 24.3 acres located approximately 230± feet west 
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24205&GUID=CB3BE902-54D7-4DD8-9891-4C67FAB6A200
   Mesa 26-0987 [Agenda Ready]: ZON26-00614 "Stonelake-Pecos Crossing" 35± acres located at the northeast corner of East P
@@ -29,8 +19,6 @@ Generated 2026-11-29 14:03 MST | window 90d | 234 items
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24201&GUID=051407A3-DFF2-4A46-AFBF-B726926B4A91
   Mesa 26-0983 [Agenda Ready]: ZON26-00126 "View 202 - Multifamily Rezone" 21.6± acres located at the southwest corner of
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24200&GUID=ECA0C8BF-1E3C-4E40-B101-5D508F915283
-  Mesa 26-0982 [Agenda Ready]: ZON25-00660 “Gateway Crossing” 37± acres located at the southwest corner of East Williams 
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24199&GUID=0DCFA3D1-AC8A-4B52-AD80-3AFC43718CFB
   Mesa 26-0964 [Agenda Ready]: An ordinance adopting titles and schedules of terms/rates/fees/charges for water utility s
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24181&GUID=1CE78E14-9A2F-4B98-80BA-6020D442CBDE
   Mesa 26-0963 [Agenda Ready]: An ordinance adopting titles and schedules of terms/rates/fees/charges for water utility s
@@ -39,14 +27,30 @@ Generated 2026-11-29 14:03 MST | window 90d | 234 items
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24171&GUID=A6CF9264-1894-48D6-A97A-3B8E58E38894
   Mesa 26-0953 [Agenda Ready]: A resolution declaring proposed titles and schedules of terms/rates/fees/charges for water
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24170&GUID=198F398A-FA6E-46E7-B610-7383DE05F41C
-  Mesa 26-0922 [Agenda Ready]: Proposed amendments to Title 8, Chapter 6, Article III and Title 11, Chapters 79 and Chapt
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24139&GUID=F758B015-B291-47E8-95D7-8597241DE51A
   Mesa 26-0920 [Agenda Ready]: ZON26-00162 "Hawes Crossing Village 6 Remainder" 44± acres located at the northwest corner
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24137&GUID=38622EA1-2DE7-4D9E-A159-C74B6F322306
-  Mesa 26-0852 [Agenda Ready]: ZON21-00066 "Greenfield Multifamily" 1.9± acres located approximately 2,025± feet north of
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24069&GUID=8A2E6E25-4895-45AE-9ADF-26032EC2AB90
+  Mesa 26-0892 [Agenda Ready]: ZON25-00943 "Waffle Flower Warehouse Rezone" 2.4± acres located at the northwest corner of
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24109&GUID=78588541-5E31-450A-AA28-26FED6517B7F
   Mesa 26-0705 [Agenda Ready]: ZON26-00160 "Hawes Crossing Village 7" 153.5± acres located at the southeast corner of Sou
      https://mesa.legistar.com/LegislationDetail.aspx?ID=23920&GUID=3E468827-5B85-452D-B377-91D33A165A20
+  Mesa ADJ 26060 [Agenda Ready]: BOA26-00641. "6459 East Menlo St," 0.2± acres located at 6459 East Menlo Street. Variance.
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24241&GUID=E482C8A3-2FFF-44B5-AC53-59C1E3D1A51D
+  Mesa ADJ 26058 [Agenda Ready]: BOA26-00410. "1147 N Diane St," 0.27± acres located at 1147 North Diane Street. Variance. 
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24239&GUID=59DF5F26-368E-44DE-9D56-448719455C6B
+  Mesa 26-1005 [Agenda Ready]: Thirty-Month Use of a Cooperative Term Contract with Renewal Options for the Purchase of R
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24222&GUID=D4D23D99-29A1-47DA-95C7-A14616E634D8
+  Mesa 26-0991 [Agenda Ready]: Approving and authorizing the City Manager to enter into an amendment to a development agr
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24208&GUID=74D700A5-6425-412A-BEF7-1DE6D81F5E25
+  Mesa 26-0990 [Agenda Ready]: GPA26-00161 "Hawes Crossing Village 7", 103± acres located at the southeast corner of Sout
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24207&GUID=8AE89F8A-C373-4210-94D2-008D79117A7A
+  Mesa 26-0989 [Agenda Ready]: GPA26-00248 "View 202 - Minor GPA" 21.6± acres located at the southwest corner of South El
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24206&GUID=FC7E8B13-19AD-4441-846B-DF3DD7BFE2AF
+  Mesa 26-0982 [Agenda Ready]: ZON25-00660 “Gateway Crossing” 37± acres located at the southwest corner of East Williams 
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24199&GUID=0DCFA3D1-AC8A-4B52-AD80-3AFC43718CFB
+  Mesa 26-0922 [Agenda Ready]: Proposed amendments to Title 8, Chapter 6, Article III and Title 11, Chapters 79 and Chapt
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24139&GUID=F758B015-B291-47E8-95D7-8597241DE51A
+  Mesa 26-0852 [Agenda Ready]: ZON21-00066 "Greenfield Multifamily" 1.9± acres located approximately 2,025± feet north of
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24069&GUID=8A2E6E25-4895-45AE-9ADF-26032EC2AB90
   Mesa PZ 25006 [Agenda Ready]: Minutes from the December 11, 2024 Planning and Zoning Board meeting.
      https://mesa.legistar.com/LegislationDetail.aspx?ID=22156&GUID=6D6E78D1-100C-459E-8CB0-3493585E91C4
   City of Maricopa ORD 26-18 [Passed]: An Ordinance of the Mayor and City Council of the City of Maricopa, Arizona, adopting the 
@@ -79,10 +83,6 @@ Generated 2026-11-29 14:03 MST | window 90d | 234 items
      https://maricopa.legistar.com/LegislationDetail.aspx?ID=15715&GUID=D80F6F65-3251-4E2B-AB13-A5DFB5A672B2
   City of Maricopa RES 26-29 [Passed]: A Resolution of the Mayor and City Council of the City of Maricopa, Arizona adopting the N
      https://maricopa.legistar.com/LegislationDetail.aspx?ID=15689&GUID=E033B5F4-B9DA-4109-A65F-D272C1F53911
-  Mesa PZ 26093 [Agenda Ready]: Proposed amendments to Chapters 79 and 87 of Title 11 of the Mesa City Code pertaining to 
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24138&GUID=73923963-96E8-4EB8-816E-7F60D71EB27E
-  City of Maricopa PRES 26-20 [Regular Agenda]: The Planning and Zoning Commission will hear a staff presentation on the current draft of 
-     https://maricopa.legistar.com/LegislationDetail.aspx?ID=15729&GUID=16AC3085-5DF1-4F83-9E76-9DDAE3C8AF48
 
 === HEAT (4) ===
   Mesa 26-0988 [Agenda Ready]: ZON26-00379 “Culdesac Mesa (FKA Site 17)” 24.3 acres located approximately 230± feet west 
