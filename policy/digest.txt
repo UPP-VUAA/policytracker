@@ -1,10 +1,26 @@
 VALLEY URBAN ACTION ALLIANCE / URBAN PHOENIX PROJECT — REGIONAL POLICY & ORDINANCE TRACKER
-Generated 2026-11-30 20:24 MST | window 90d | 235 items
+Generated 2026-12-02 04:29 MST | window 90d | 230 items
 
 
-=== HOUSING (175) ===
+=== HOUSING (173) ===
+  Mesa 26-0963 [Agenda Ready]: An ordinance adopting titles and schedules of terms/rates/fees/charges for water utility s
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24180&GUID=A62DA3E7-9D32-46DC-BCEA-6CBA34613BE0
   City of Maricopa ORD 26-20 [Consent Agenda]: An Ordinance of the Mayor and City Council of the City of Maricopa, Arizona, approving and
      https://maricopa.legistar.com/LegislationDetail.aspx?ID=15730&GUID=293781AD-C48C-4A75-A3B3-B0D2D0B7ABB9
+  Mesa 26-0985 [Agenda Ready]: ZON26-00131 "Ellsworth II Energy Center" 20.3± acres located approximately 1,200± feet wes
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24202&GUID=A7621055-36D4-4636-A49D-F06D5D4BFD47
+  Mesa 26-0984 [Agenda Ready]: ZON26-00129 "Ellsworth I Energy Center" 21.8± acres located approximately 2,450± feet west
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24201&GUID=051407A3-DFF2-4A46-AFBF-B726926B4A91
+  Mesa 26-0964 [Agenda Ready]: An ordinance adopting titles and schedules of terms/rates/fees/charges for water utility s
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24181&GUID=1CE78E14-9A2F-4B98-80BA-6020D442CBDE
+  Mesa 26-0954 [Agenda Ready]: A resolution declaring proposed titles and schedules of terms/rates/fees/charges for water
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24171&GUID=A6CF9264-1894-48D6-A97A-3B8E58E38894
+  Mesa 26-0953 [Agenda Ready]: A resolution declaring proposed titles and schedules of terms/rates/fees/charges for water
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24170&GUID=198F398A-FA6E-46E7-B610-7383DE05F41C
+  Mesa 26-0920 [Agenda Ready]: ZON26-00162 "Hawes Crossing Village 6 Remainder" 44± acres located at the northwest corner
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24137&GUID=38622EA1-2DE7-4D9E-A159-C74B6F322306
+  Mesa 26-0705 [Agenda Ready]: ZON26-00160 "Hawes Crossing Village 7" 153.5± acres located at the southeast corner of Sou
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=23920&GUID=3E468827-5B85-452D-B377-91D33A165A20
   Mesa 26-1044 [Agenda Ready]: Planning and Zoning Board meeting held on October 28, 2026.
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24261&GUID=7B976DA2-890B-463F-9FC8-A666D59AFE2D
   Mesa 26-0988 [Agenda Ready]: ZON26-00379 “Culdesac Mesa (FKA Site 17)” 24.3 acres located approximately 230± feet west 
@@ -13,26 +29,10 @@ Generated 2026-11-30 20:24 MST | window 90d | 235 items
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24204&GUID=1354BEED-1EC5-4C44-A9AA-4747D892949C
   Mesa 26-0986 [Agenda Ready]: ZON26-00217 "Val Vista Oil" 0.45± acres located approximately 250± feet north of the north
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24203&GUID=DFB45EB8-4D23-4598-852B-3853629B89ED
-  Mesa 26-0985 [Agenda Ready]: ZON26-00131 "Ellsworth II Energy Center" 20.3± acres located approximately 1,200± feet wes
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24202&GUID=A7621055-36D4-4636-A49D-F06D5D4BFD47
-  Mesa 26-0984 [Agenda Ready]: ZON26-00129 "Ellsworth I Energy Center" 21.8± acres located approximately 2,450± feet west
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24201&GUID=051407A3-DFF2-4A46-AFBF-B726926B4A91
   Mesa 26-0983 [Agenda Ready]: ZON26-00126 "View 202 - Multifamily Rezone" 21.6± acres located at the southwest corner of
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24200&GUID=ECA0C8BF-1E3C-4E40-B101-5D508F915283
-  Mesa 26-0964 [Agenda Ready]: An ordinance adopting titles and schedules of terms/rates/fees/charges for water utility s
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24181&GUID=1CE78E14-9A2F-4B98-80BA-6020D442CBDE
-  Mesa 26-0963 [Agenda Ready]: An ordinance adopting titles and schedules of terms/rates/fees/charges for water utility s
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24180&GUID=A62DA3E7-9D32-46DC-BCEA-6CBA34613BE0
-  Mesa 26-0954 [Agenda Ready]: A resolution declaring proposed titles and schedules of terms/rates/fees/charges for water
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24171&GUID=A6CF9264-1894-48D6-A97A-3B8E58E38894
-  Mesa 26-0953 [Agenda Ready]: A resolution declaring proposed titles and schedules of terms/rates/fees/charges for water
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24170&GUID=198F398A-FA6E-46E7-B610-7383DE05F41C
-  Mesa 26-0920 [Agenda Ready]: ZON26-00162 "Hawes Crossing Village 6 Remainder" 44± acres located at the northwest corner
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24137&GUID=38622EA1-2DE7-4D9E-A159-C74B6F322306
   Mesa 26-0892 [Agenda Ready]: ZON25-00943 "Waffle Flower Warehouse Rezone" 2.4± acres located at the northwest corner of
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24109&GUID=78588541-5E31-450A-AA28-26FED6517B7F
-  Mesa 26-0705 [Agenda Ready]: ZON26-00160 "Hawes Crossing Village 7" 153.5± acres located at the southeast corner of Sou
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=23920&GUID=3E468827-5B85-452D-B377-91D33A165A20
   Mesa ADJ 26060 [Agenda Ready]: BOA26-00641. "6459 East Menlo St," 0.2± acres located at 6459 East Menlo Street. Variance.
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24241&GUID=E482C8A3-2FFF-44B5-AC53-59C1E3D1A51D
   Mesa ADJ 26058 [Agenda Ready]: BOA26-00410. "1147 N Diane St," 0.27± acres located at 1147 North Diane Street. Variance. 
@@ -94,7 +94,9 @@ Generated 2026-11-30 20:24 MST | window 90d | 235 items
   Tempe PL260261 [Heard 2026-09-22]: C. Request a Use Permit to allow two (2) required parking spaces within the front yard set
      https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4052
 
-=== TRANSIT (50) ===
+=== TRANSIT (48) ===
+  Mesa 26-0978 [Agenda Ready]: Approving and authorizing the City Manager to enter into a new lease agreement regarding t
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24195&GUID=0B9D0FB0-133D-4EB4-97BB-983CAD680CFA
   Mesa 26-0980 [Agenda Ready]: Approving and authorizing the City Manager to enter into an amendment to the Intergovernme
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24197&GUID=A98DD41C-A2C9-45B8-A7F4-603F4392D5AA
   Phoenix 26-2508 [Agenda Ready]: Minutes of the Transportation, Infrastructure, and Planning Subcommittee Meeting
@@ -180,10 +182,8 @@ This co
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24097&GUID=6C4A9066-CC41-44BC-967B-546D0EECC2DA
   City of Maricopa ORD 26-05 [Passed]: An Ordinance of the Mayor and City Council, City of Maricopa, Arizona, approving and adopt
      https://maricopa.legistar.com/LegislationDetail.aspx?ID=15096&GUID=B1403618-AAF8-45FD-A791-7878ADC94BF3
-  Tempe  [Heard 2026-09-24]: 13. Ratify contract increase with Otto Trucking Inc., for the removal and transportation o
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4054
 
-=== WALKABILITY (17) ===
+=== WALKABILITY (16) ===
   Mesa 26-0988 [Agenda Ready]: ZON26-00379 “Culdesac Mesa (FKA Site 17)” 24.3 acres located approximately 230± feet west 
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24205&GUID=CB3BE902-54D7-4DD8-9891-4C67FAB6A200
   Phoenix 21-0596 [Adopted]: Authorization to Grant Temporary Construction Easement and Dedicate Sidewalk Easement over
@@ -218,5 +218,3 @@ Th
      https://apachejunction.legistar.com/LegislationDetail.aspx?ID=12582&GUID=4DB2A3B9-9C17-4EB6-AF72-C49677808214
   Apache Junction 26-486 [Agenda Items]: Presentation and discussion on Resolution No. 26-41, authorizing submission of projects to
      https://apachejunction.legistar.com/LegislationDetail.aspx?ID=12533&GUID=4A9A84A2-6B31-40CB-8B11-2868BC03352A
-  Tempe  [Heard 2026-09-01]: 7. Award a change order to Combs Construction Company, LLC, for Project No. 6009741 - Bike
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4045
