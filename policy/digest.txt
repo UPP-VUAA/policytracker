@@ -1,18 +1,26 @@
 VALLEY URBAN ACTION ALLIANCE / URBAN PHOENIX PROJECT — REGIONAL POLICY & ORDINANCE TRACKER
-Generated 2026-12-02 04:29 MST | window 90d | 230 items
+Generated 2026-12-03 08:26 MST | window 90d | 227 items
 
 
-=== HOUSING (173) ===
+=== HOUSING (169) ===
+  City of Maricopa ORD 26-20 [Passed]: An Ordinance of the Mayor and City Council of the City of Maricopa, Arizona, approving and
+     https://maricopa.legistar.com/LegislationDetail.aspx?ID=15730&GUID=293781AD-C48C-4A75-A3B3-B0D2D0B7ABB9
+  Phoenix 26-2458 [Adopted]: Amend City Code - Ordinance Adoption - Rezoning Application Z-6-26-2 (Solis at Norterra PU
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36492&GUID=D4FE10A5-BD3C-4C8D-BEB9-B3488E1D21F9
+  Phoenix 26-2455 [Adopted]: Public Hearing and Ordinance Adoption - Rezoning Application Z-58-23-4 (Indian School Road
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36489&GUID=0882C995-AD18-4EC2-8A00-AE232F33646B
+  Phoenix 26-2429 [Adopted]: Amend City Code - Ordinance Adoption - Rezoning Application PHO-1-26--Z-23-23-7 - Northwes
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36463&GUID=73911DC9-DA49-4DBE-ABAE-DD6411210FF7
+  Phoenix 26-1980 [Adopted]: Salt River Project Land Use License for the City of Phoenix (Ordinance S-53354) - District
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36015&GUID=10C91882-B1EF-4181-B538-27719A5F9B18
+  Mesa 26-0964 [Agenda Ready]: An ordinance adopting titles and schedules of terms/rates/fees/charges for water utility s
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24181&GUID=1CE78E14-9A2F-4B98-80BA-6020D442CBDE
   Mesa 26-0963 [Agenda Ready]: An ordinance adopting titles and schedules of terms/rates/fees/charges for water utility s
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24180&GUID=A62DA3E7-9D32-46DC-BCEA-6CBA34613BE0
-  City of Maricopa ORD 26-20 [Consent Agenda]: An Ordinance of the Mayor and City Council of the City of Maricopa, Arizona, approving and
-     https://maricopa.legistar.com/LegislationDetail.aspx?ID=15730&GUID=293781AD-C48C-4A75-A3B3-B0D2D0B7ABB9
   Mesa 26-0985 [Agenda Ready]: ZON26-00131 "Ellsworth II Energy Center" 20.3± acres located approximately 1,200± feet wes
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24202&GUID=A7621055-36D4-4636-A49D-F06D5D4BFD47
   Mesa 26-0984 [Agenda Ready]: ZON26-00129 "Ellsworth I Energy Center" 21.8± acres located approximately 2,450± feet west
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24201&GUID=051407A3-DFF2-4A46-AFBF-B726926B4A91
-  Mesa 26-0964 [Agenda Ready]: An ordinance adopting titles and schedules of terms/rates/fees/charges for water utility s
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24181&GUID=1CE78E14-9A2F-4B98-80BA-6020D442CBDE
   Mesa 26-0954 [Agenda Ready]: A resolution declaring proposed titles and schedules of terms/rates/fees/charges for water
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24171&GUID=A6CF9264-1894-48D6-A97A-3B8E58E38894
   Mesa 26-0953 [Agenda Ready]: A resolution declaring proposed titles and schedules of terms/rates/fees/charges for water
@@ -59,16 +67,8 @@ Generated 2026-12-02 04:29 MST | window 90d | 230 items
      https://maricopa.legistar.com/LegislationDetail.aspx?ID=15688&GUID=C9563156-2E86-4474-969E-D23A91C66644
   City of Maricopa MIN 26-66 [Passed]: Acceptance of Minutes from the July 29, August 26, and September 23, 2026 Parks and Recrea
      https://maricopa.legistar.com/LegislationDetail.aspx?ID=15713&GUID=BC3F43BE-92CA-4161-A6F0-80B98B52DB81
-  Phoenix 26-2458 [Agenda Ready - Planning & Development Department]: Amend City Code - Ordinance Adoption - Rezoning Application Z-6-26-2 (Solis at Norterra PU
-     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36492&GUID=D4FE10A5-BD3C-4C8D-BEB9-B3488E1D21F9
-  Phoenix 26-2455 [Agenda Ready - Planning & Development Department]: Public Hearing and Ordinance Adoption - Rezoning Application Z-58-23-4 (Indian School Road
-     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36489&GUID=0882C995-AD18-4EC2-8A00-AE232F33646B
-  Phoenix 26-2429 [Agenda Ready - Planning & Development Department]: Amend City Code - Ordinance Adoption - Rezoning Application PHO-1-26--Z-23-23-7 - Northwes
-     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36463&GUID=73911DC9-DA49-4DBE-ABAE-DD6411210FF7
   Phoenix 26-2419 [Adopted]: Approval of Proceedings Regarding Issuance of Multifamily Housing Revenue Notes and Subord
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36453&GUID=9F3DAF4D-3C64-4989-90EA-2DED9ADAC662
-  Phoenix 26-1980 [Agenda Ready - Parks and Recreation Department]: Salt River Project Land Use License for the City of Phoenix (Ordinance S-53354) - District
-     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36015&GUID=10C91882-B1EF-4181-B538-27719A5F9B18
   Mesa 26-0948 [Agenda Ready]: Planning and Zoning Public Hearing held on July 29, 2026.
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24165&GUID=7FB75FEF-C29D-480A-9297-6C83E7C56E02
   Mesa 26-0993 [Agenda Ready]: Planning and Zoning Board meeting held on September 9, 2026.
@@ -94,9 +94,11 @@ Generated 2026-12-02 04:29 MST | window 90d | 230 items
   Tempe PL260261 [Heard 2026-09-22]: C. Request a Use Permit to allow two (2) required parking spaces within the front yard set
      https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4052
 
-=== TRANSIT (48) ===
+=== TRANSIT (49) ===
   Mesa 26-0978 [Agenda Ready]: Approving and authorizing the City Manager to enter into a new lease agreement regarding t
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24195&GUID=0B9D0FB0-133D-4EB4-97BB-983CAD680CFA
+  Phoenix 26-0027 [Agenda Ready - Street Transportation]: Street Transportation Department Capital Improvement Program for Fiscal Years 2025-26 thro
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=34062&GUID=6F7AEC30-1CB2-480F-B977-620D39B5FCC1
   Mesa 26-0980 [Agenda Ready]: Approving and authorizing the City Manager to enter into an amendment to the Intergovernme
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24197&GUID=A98DD41C-A2C9-45B8-A7F4-603F4392D5AA
   Phoenix 26-2508 [Agenda Ready]: Minutes of the Transportation, Infrastructure, and Planning Subcommittee Meeting
@@ -180,8 +182,6 @@ This co
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24098&GUID=AF32A397-6229-4C4E-B133-A36D95702BC9
   Mesa 26-0880 [Agenda Ready]: Three-Year Term Contract with Two-Year Renewal Options for LED Modules for Traffic Control
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24097&GUID=6C4A9066-CC41-44BC-967B-546D0EECC2DA
-  City of Maricopa ORD 26-05 [Passed]: An Ordinance of the Mayor and City Council, City of Maricopa, Arizona, approving and adopt
-     https://maricopa.legistar.com/LegislationDetail.aspx?ID=15096&GUID=B1403618-AAF8-45FD-A791-7878ADC94BF3
 
 === WALKABILITY (16) ===
   Mesa 26-0988 [Agenda Ready]: ZON26-00379 “Culdesac Mesa (FKA Site 17)” 24.3 acres located approximately 230± feet west 
