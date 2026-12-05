@@ -1,5 +1,5 @@
 VALLEY URBAN ACTION ALLIANCE / URBAN PHOENIX PROJECT — REGIONAL POLICY & ORDINANCE TRACKER
-Generated 2026-12-04 14:17 MST | window 90d | 235 items
+Generated 2026-12-05 14:03 MST | window 90d | 235 items
 
 
 === HOUSING (176) ===
@@ -97,6 +97,8 @@ Generated 2026-12-04 14:17 MST | window 90d | 235 items
 === TRANSIT (51) ===
   Mesa 26-0978 [Agenda Ready]: Approving and authorizing the City Manager to enter into a new lease agreement regarding t
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24195&GUID=0B9D0FB0-133D-4EB4-97BB-983CAD680CFA
+  Phoenix 26-2508 [Agenda Ready]: Minutes of the Transportation, Infrastructure, and Planning Subcommittee Meeting
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36542&GUID=318B3925-5584-4E83-BEA3-233E2ADBC12D
   Tempe  [Heard 2026-12-03]: 5. Adopt a resolution adopting the Tempe Transportation Plan 2050. (Resolution No. R2026.1
      https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4071
   Tempe  [Heard 2026-12-03]: 1. PUBLIC HEARING ITEM PURSUANT TO A.R.S. § 9-462.04: Introduce and hold the first public 
@@ -105,8 +107,6 @@ Generated 2026-12-04 14:17 MST | window 90d | 235 items
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=34062&GUID=6F7AEC30-1CB2-480F-B977-620D39B5FCC1
   Mesa 26-0980 [Agenda Ready]: Approving and authorizing the City Manager to enter into an amendment to the Intergovernme
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24197&GUID=A98DD41C-A2C9-45B8-A7F4-603F4392D5AA
-  Phoenix 26-2508 [Agenda Ready]: Minutes of the Transportation, Infrastructure, and Planning Subcommittee Meeting
-     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36542&GUID=318B3925-5584-4E83-BEA3-233E2ADBC12D
   Phoenix 26-2259 [Adopted]: National Association of City Transportation Officials, Inc.
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36293&GUID=05FD9182-9FDC-4A01-B386-7E2EAAA7D7BB
   Phoenix 24-0705 [Adopted]: Acquisition of Real Property for Bus Stop Enhancements Along the West Side of 16th Street 
