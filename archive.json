@@ -3003,5 +3003,20 @@
    "Phoenix",
    "Tempe"
   ]
+ },
+ {
+  "date": "2026-12-09",
+  "total": 49,
+  "topics": {
+   "Housing": 35,
+   "Heat": 2,
+   "Transit": 13,
+   "Walkability": 3
+  },
+  "adopted": 0,
+  "failed": 0,
+  "cities": [
+   "Tempe"
+  ]
  }
 ]
