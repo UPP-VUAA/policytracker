@@ -1,5 +1,5 @@
 VALLEY URBAN ACTION ALLIANCE / URBAN PHOENIX PROJECT — REGIONAL POLICY & ORDINANCE TRACKER
-Generated 2026-12-10 23:19 MST | window 90d | 245 items
+Generated 2026-12-11 23:16 MST | window 90d | 245 items
 
 
 === HOUSING (180) ===
@@ -99,6 +99,8 @@ Generated 2026-12-10 23:19 MST | window 90d | 245 items
 === TRANSIT (55) ===
   Apache Junction 26-626 [City Manager's Report]: Update on transfer of jurisdiction of State Route 88 (Idaho Road) from Arizona Department 
      https://apachejunction.legistar.com/LegislationDetail.aspx?ID=12673&GUID=5F80ED59-9181-428B-98D3-F6F4E41DB11E
+  Phoenix 25-0270 [Agenda Ready]: Street Transportation Department Capital Improvement Program for Fiscal Years 2024-25 Thro
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=31498&GUID=7315CB93-CFBE-4879-9712-491C855A407E
   Phoenix 26-2685 [Agenda Ready]: Minutes of the Transportation, Infrastructure, and Planning Subcommittee Meeting
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36719&GUID=F6237DB1-33A0-42C4-BC0F-87D5ECC39857
   Phoenix 26-2625 [Agenda Ready - Public Transit and Light Rail Department]: Transit Vehicle Decommissioning Services - IFB PTD26-009 - Request for Award (Ordinance S-
@@ -182,8 +184,6 @@ This co
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=35766&GUID=7C53BAA0-BC6C-44A7-AA48-3846E59818C5
   Mesa 26-0853 [Agenda Ready]: Transportation Advisory Board meeting held on July 21, 2026.
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24070&GUID=CE8F5A68-CE67-4491-9665-5F00C1907741
-  Tempe  [Heard 2026-10-15]: 5. Approve a one-year contract renewal with Artistic Land Management for landscape mainten
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4058
 
 === WALKABILITY (17) ===
   Phoenix 26-2654 [Agenda Ready]: Downtown North-South Bikeway Study Update - Districts 7 and 8
