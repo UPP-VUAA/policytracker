@@ -1,16 +1,24 @@
 VALLEY URBAN ACTION ALLIANCE / URBAN PHOENIX PROJECT — REGIONAL POLICY & ORDINANCE TRACKER
-Generated 2026-12-13 21:04 MST | window 90d | 245 items
+Generated 2026-12-15 03:27 MST | window 90d | 245 items
 
 
 === HOUSING (180) ===
   City of Maricopa TXT 26-05 [Regular Agenda]: TXT26-05: A request by the City of Maricopa, proposing text revisions to Chapter 18 - Zoni
      https://maricopa.legistar.com/LegislationDetail.aspx?ID=15767&GUID=AB1C474D-2E6C-4DD5-AC73-9E765B476377
+  City of Maricopa ZON 26-10 (PAD 26-09) [Regular Agenda]: Public Hearing: The Planning and Zoning Commission shall discuss and take action on a requ
+     https://maricopa.legistar.com/LegislationDetail.aspx?ID=15715&GUID=D80F6F65-3251-4E2B-AB13-A5DFB5A672B2
+  City of Maricopa TXT 26-03 [Regular Agenda]: PUBLIC HEARING:TXT26-03: a request by the City of Maricopa for miscellaneous text revision
+     https://maricopa.legistar.com/LegislationDetail.aspx?ID=15648&GUID=DDC2ECC1-4F14-41F8-A26E-E1B10C3BA17C
+  Mesa PZ 26099 [Agenda Ready]: ZON24-00638. "Lofts at 121", 3.1± acres located at 121 and 129 North Beverly, approximatel
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24255&GUID=9C4626C2-897A-4FE1-A2D2-22E8EE8A8F7B
+  City of Maricopa PRES 26-20 [Regular Agenda]: The Planning and Zoning Commission will hear a staff presentation on the current draft of 
+     https://maricopa.legistar.com/LegislationDetail.aspx?ID=15729&GUID=16AC3085-5DF1-4F83-9E76-9DDAE3C8AF48
+  Mesa DSN 26051 [Agenda Ready]: ZON26-00678. "60 & Base," 54.2± acres located approximately 750± feet north of the northea
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24267&GUID=2949FFE5-58B4-430A-A2DE-6F04BA095114
   Phoenix 26-2561 [Agenda Ready - Planning & Development Department]: Public Hearing and Ordinance Adoption - Rezoning Application Z-141-26-8 - Approximately 14
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36595&GUID=59D16E03-18F7-4A08-B875-E96A3273E095
   Phoenix 26-2560 [Agenda Ready - Planning & Development Department]: Public Hearing and Ordinance Adoption - Rezoning Application Z-128-26-8 - Approximately 40
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36594&GUID=ED3D4FE1-46B6-4824-A4CA-9EA33BF4833A
-  Mesa DSN 26051 [Agenda Ready]: ZON26-00678. "60 & Base," 54.2± acres located approximately 750± feet north of the northea
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24267&GUID=2949FFE5-58B4-430A-A2DE-6F04BA095114
   Mesa DSN 26050 [Agenda Ready]: ZON26-00666. "Taco Bell Mesa," 1.2± acres located approximately 250± feet south of the sou
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24266&GUID=9946A4C0-4F8D-4D77-8BBB-7730A18DB255
   Mesa DSN 26048 [Agenda Ready]: ZON26-00582. "RAI Flex Business Tech Park," 17.4± acres located at the northeast corner of
@@ -29,14 +37,8 @@ Generated 2026-12-13 21:04 MST | window 90d | 245 items
      https://maricopa.legistar.com/LegislationDetail.aspx?ID=15432&GUID=C541B593-F234-4E48-BE14-D78B9493F26F
   City of Maricopa TXT 26-04 [Regular Agenda]: PUBLIC HEARING: TXT26-04 Non- Residential Design Guidelines: A request by the City of Mari
      https://maricopa.legistar.com/LegislationDetail.aspx?ID=15673&GUID=2651C6F7-D967-4A33-B95E-33F9FE3C8004
-  City of Maricopa TXT 26-03 [Regular Agenda]: PUBLIC HEARING:TXT26-03: a request by the City of Maricopa for miscellaneous text revision
-     https://maricopa.legistar.com/LegislationDetail.aspx?ID=15648&GUID=DDC2ECC1-4F14-41F8-A26E-E1B10C3BA17C
   Mesa PZ 26102 [Agenda Ready]: ZON26-00570. “Arizona State University Polytechnic Innovation Zone”,  393 ± acres located 
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24258&GUID=64342636-B137-4EFE-AD60-9B95AA77B6C6
-  Mesa PZ 26099 [Agenda Ready]: ZON24-00638. "Lofts at 121", 3.1± acres located at 121 and 129 North Beverly, approximatel
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24255&GUID=9C4626C2-897A-4FE1-A2D2-22E8EE8A8F7B
-  City of Maricopa PRES 26-20 [Regular Agenda]: The Planning and Zoning Commission will hear a staff presentation on the current draft of 
-     https://maricopa.legistar.com/LegislationDetail.aspx?ID=15729&GUID=16AC3085-5DF1-4F83-9E76-9DDAE3C8AF48
   City of Maricopa PRES 26-17 [Regular Agenda]: The Planning and Zoning Commission will hear a staff presentation on the current draft of 
      https://maricopa.legistar.com/LegislationDetail.aspx?ID=15569&GUID=1F87B813-AF5B-4557-9593-FED327CBA128
   City of Maricopa MISC 26-16 [Regular Agenda]: The Planning and Zoning Commission shall hear a presentation from the Development Services
@@ -81,8 +83,6 @@ Generated 2026-12-13 21:04 MST | window 90d | 245 items
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24069&GUID=8A2E6E25-4895-45AE-9ADF-26032EC2AB90
   Tempe  [Heard 2026-12-08]: 5. GENERAL PLAN AMENDMENT / ZONING MAP AMENDMENT / PLANNED  AREA DEVELOPMENT OVERLAY
      https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
-  Mesa PZ 26100 [Agenda Ready]: ZON25-00667. "Solterra at Meridian", 33.2± acres located at the southwest corner of East S
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24256&GUID=A8202B1F-E8DB-4C6D-8DA2-E720E8E5A4FA
 
 === HEAT (5) ===
   Phoenix 26-2357 [Agenda Ready - Finance Department]: Pre-Engineered Shade Structures and Fabric Contract - COOP-27-0441 - Request for Award (Or
