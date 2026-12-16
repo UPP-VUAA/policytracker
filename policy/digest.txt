@@ -1,5 +1,5 @@
 VALLEY URBAN ACTION ALLIANCE / URBAN PHOENIX PROJECT — REGIONAL POLICY & ORDINANCE TRACKER
-Generated 2026-12-15 23:14 MST | window 90d | 245 items
+Generated 2026-12-16 14:28 MST | window 90d | 245 items
 
 
 === HOUSING (180) ===
@@ -97,6 +97,10 @@ Generated 2026-12-15 23:14 MST | window 90d | 245 items
      https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4061
 
 === TRANSIT (55) ===
+  Phoenix 26-2685 [Agenda Ready]: Minutes of the Transportation, Infrastructure, and Planning Subcommittee Meeting
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36719&GUID=F6237DB1-33A0-42C4-BC0F-87D5ECC39857
+  Phoenix 26-2584 [Agenda Ready - Public Transit and Light Rail Department]: North and South Transit Facilities Fixed Route Bus Services - RFP PTD26-004 - Request for 
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36618&GUID=512FC964-0F64-4FF1-B983-2E63D35A44C4
   Phoenix 26-2625 [Agenda Ready - Public Transit and Light Rail Department]: Transit Vehicle Decommissioning Services - IFB PTD26-009 - Request for Award (Ordinance S-
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36659&GUID=62A216B7-B85D-46C3-BEEE-A455B618B231
   Phoenix 26-2416 [Agenda Ready - Water Services Department]: Grant of an Irrigation Easement to Salt River Project for the Arizona Department of Transp
@@ -107,10 +111,6 @@ Generated 2026-12-15 23:14 MST | window 90d | 245 items
      https://apachejunction.legistar.com/LegislationDetail.aspx?ID=12673&GUID=5F80ED59-9181-428B-98D3-F6F4E41DB11E
   Phoenix 25-0270 [Agenda Ready]: Street Transportation Department Capital Improvement Program for Fiscal Years 2024-25 Thro
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=31498&GUID=7315CB93-CFBE-4879-9712-491C855A407E
-  Phoenix 26-2685 [Agenda Ready]: Minutes of the Transportation, Infrastructure, and Planning Subcommittee Meeting
-     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36719&GUID=F6237DB1-33A0-42C4-BC0F-87D5ECC39857
-  Phoenix 26-2584 [Agenda Ready - Public Transit and Light Rail Department]: North and South Transit Facilities Fixed Route Bus Services - RFP PTD26-004 - Request for 
-     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36618&GUID=512FC964-0F64-4FF1-B983-2E63D35A44C4
   City of Maricopa PZ 23-07 [Regular Agenda]: PLANNING COMMISSION UPDATE: A member(s) of the City of Maricopa Public Works Department wi
      https://maricopa.legistar.com/LegislationDetail.aspx?ID=12072&GUID=8534658E-8A93-4ED7-AC95-EE27732C0691
   Mesa 26-0978 [Agenda Ready]: Approving and authorizing the City Manager to enter into a new lease agreement regarding t

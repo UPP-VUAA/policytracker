@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T23:14:22.235603-07:00",
+  "generated": "2026-12-16T14:28:56.403326-07:00",
   "window_days": 90,
   "count": 245,
   "cities_live": [
@@ -10,6 +10,98 @@
     "City of Maricopa"
   ],
   "items": [
+    {
+      "city": "Phoenix",
+      "county": "Maricopa",
+      "topics": [
+        "Transit"
+      ],
+      "file": "26-2685",
+      "type": "Minutes",
+      "status": "Agenda Ready",
+      "title": "Minutes of the Transportation, Infrastructure, and Planning Subcommittee Meeting",
+      "intro": "2026-12-04",
+      "agenda": "2026-12-16",
+      "enacted": "",
+      "last_modified": "2026-12-16",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36719&GUID=F6237DB1-33A0-42C4-BC0F-87D5ECC39857",
+      "source": "Legistar",
+      "_action_days": 0,
+      "_new": false,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 0
+    },
+    {
+      "city": "Phoenix",
+      "county": "Maricopa",
+      "topics": [
+        "Walkability"
+      ],
+      "file": "26-2654",
+      "type": "Discussion and Possible Action",
+      "status": "Agenda Ready",
+      "title": "Downtown North-South Bikeway Study Update - Districts 7 and 8",
+      "intro": "2026-11-30",
+      "agenda": "2026-12-16",
+      "enacted": "",
+      "last_modified": "2026-12-16",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36688&GUID=E5178DCF-9268-44F7-8366-9E1317DAEFF1",
+      "source": "Legistar",
+      "_action_days": 0,
+      "_new": false,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 1
+    },
+    {
+      "city": "Phoenix",
+      "county": "Maricopa",
+      "topics": [
+        "Transit"
+      ],
+      "file": "26-2584",
+      "type": "Consent Action",
+      "status": "Agenda Ready - Public Transit and Light Rail Department",
+      "title": "North and South Transit Facilities Fixed Route Bus Services - RFP PTD26-004 - Request for Award - Citywide",
+      "intro": "2026-11-19",
+      "agenda": "2026-12-16",
+      "enacted": "",
+      "last_modified": "2026-12-16",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36618&GUID=512FC964-0F64-4FF1-B983-2E63D35A44C4",
+      "source": "Legistar",
+      "_action_days": 0,
+      "_new": false,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 2
+    },
+    {
+      "city": "Phoenix",
+      "county": "Maricopa",
+      "topics": [
+        "Heat"
+      ],
+      "file": "26-2357",
+      "type": "Law Dept. Consolidated S-Ordinance",
+      "status": "Agenda Ready - Finance Department",
+      "title": "Pre-Engineered Shade Structures and Fabric Contract - COOP-27-0441 - Request for Award (Ordinance S-53363) - Citywide",
+      "intro": "2026-10-22",
+      "agenda": "2026-12-16",
+      "enacted": "",
+      "last_modified": "2026-12-16",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36391&GUID=6C0C1D2C-8BA5-457E-9A3C-ED7E7E7258E8",
+      "source": "Legistar",
+      "_action_days": 0,
+      "_new": false,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 3
+    },
     {
       "city": "City of Maricopa",
       "county": "Pinal (greater region)",
@@ -31,7 +123,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 0
+      "_uid": 4
     },
     {
       "city": "Phoenix",
@@ -49,12 +141,12 @@
       "last_modified": "2026-12-15",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36659&GUID=62A216B7-B85D-46C3-BEEE-A455B618B231",
       "source": "Legistar",
-      "_action_days": 1,
+      "_action_days": 0,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 1
+      "_uid": 5
     },
     {
       "city": "Phoenix",
@@ -72,12 +164,12 @@
       "last_modified": "2026-12-15",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36595&GUID=59D16E03-18F7-4A08-B875-E96A3273E095",
       "source": "Legistar",
-      "_action_days": 1,
+      "_action_days": 0,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 2
+      "_uid": 6
     },
     {
       "city": "Phoenix",
@@ -95,12 +187,12 @@
       "last_modified": "2026-12-15",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36594&GUID=ED3D4FE1-46B6-4824-A4CA-9EA33BF4833A",
       "source": "Legistar",
-      "_action_days": 1,
+      "_action_days": 0,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 3
+      "_uid": 7
     },
     {
       "city": "Phoenix",
@@ -118,12 +210,12 @@
       "last_modified": "2026-12-15",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36590&GUID=E1B4A255-3732-4FA8-A4B0-D7E13A5E48CC",
       "source": "Legistar",
-      "_action_days": 1,
+      "_action_days": 0,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 4
+      "_uid": 8
     },
     {
       "city": "Phoenix",
@@ -141,12 +233,12 @@
       "last_modified": "2026-12-15",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36511&GUID=F433D20B-7AF2-4B7B-BE2C-891B056FD630",
       "source": "Legistar",
-      "_action_days": 1,
+      "_action_days": 0,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 5
+      "_uid": 9
     },
     {
       "city": "Phoenix",
@@ -164,12 +256,12 @@
       "last_modified": "2026-12-15",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36450&GUID=71406623-8398-42F1-8BD6-42E5C4F337EE",
       "source": "Legistar",
-      "_action_days": 1,
+      "_action_days": 0,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 6
+      "_uid": 10
     },
     {
       "city": "Phoenix",
@@ -187,35 +279,12 @@
       "last_modified": "2026-12-15",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36448&GUID=219B7092-AFA4-4F5A-B9D4-110C0D9B2EC9",
       "source": "Legistar",
-      "_action_days": 1,
+      "_action_days": 0,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 7
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Heat"
-      ],
-      "file": "26-2357",
-      "type": "Law Dept. Consolidated S-Ordinance",
-      "status": "Agenda Ready - Finance Department",
-      "title": "Pre-Engineered Shade Structures and Fabric Contract - COOP-27-0441 - Request for Award (Ordinance S-53363) - Citywide",
-      "intro": "2026-10-22",
-      "agenda": "2026-12-16",
-      "enacted": "",
-      "last_modified": "2026-12-15",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36391&GUID=6C0C1D2C-8BA5-457E-9A3C-ED7E7E7258E8",
-      "source": "Legistar",
-      "_action_days": 1,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 8
+      "_uid": 11
     },
     {
       "city": "Phoenix",
@@ -238,7 +307,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 9
+      "_uid": 12
     },
     {
       "city": "City of Maricopa",
@@ -261,7 +330,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 10
+      "_uid": 13
     },
     {
       "city": "City of Maricopa",
@@ -284,7 +353,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 11
+      "_uid": 14
     },
     {
       "city": "Mesa",
@@ -307,7 +376,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 12
+      "_uid": 15
     },
     {
       "city": "City of Maricopa",
@@ -330,7 +399,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 13
+      "_uid": 16
     },
     {
       "city": "Mesa",
@@ -348,12 +417,12 @@
       "last_modified": "2026-12-14",
       "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24267&GUID=2949FFE5-58B4-430A-A2DE-6F04BA095114",
       "source": "Legistar",
-      "_action_days": 0,
+      "_action_days": null,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 14
+      "_uid": 17
     },
     {
       "city": "Apache Junction",
@@ -371,35 +440,12 @@
       "last_modified": "2026-12-11",
       "url": "https://apachejunction.legistar.com/LegislationDetail.aspx?ID=12673&GUID=5F80ED59-9181-428B-98D3-F6F4E41DB11E",
       "source": "Legistar",
-      "_action_days": 0,
+      "_action_days": null,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 15
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Walkability"
-      ],
-      "file": "26-2654",
-      "type": "Discussion and Possible Action",
-      "status": "Agenda Ready",
-      "title": "Downtown North-South Bikeway Study Update - Districts 7 and 8",
-      "intro": "2026-11-30",
-      "agenda": "2026-12-16",
-      "enacted": "",
-      "last_modified": "2026-12-11",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36688&GUID=E5178DCF-9268-44F7-8366-9E1317DAEFF1",
-      "source": "Legistar",
-      "_action_days": 1,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 16
+      "_uid": 18
     },
     {
       "city": "Phoenix",
@@ -422,7 +468,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 17
+      "_uid": 19
     },
     {
       "city": "Mesa",
@@ -440,12 +486,12 @@
       "last_modified": "2026-12-10",
       "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24266&GUID=9946A4C0-4F8D-4D77-8BBB-7730A18DB255",
       "source": "Legistar",
-      "_action_days": 0,
+      "_action_days": null,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 18
+      "_uid": 20
     },
     {
       "city": "Mesa",
@@ -463,35 +509,12 @@
       "last_modified": "2026-12-10",
       "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24264&GUID=28B10B18-BE3E-47BE-9EDB-A70A434173C6",
       "source": "Legistar",
-      "_action_days": 0,
+      "_action_days": null,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 19
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Transit"
-      ],
-      "file": "26-2685",
-      "type": "Minutes",
-      "status": "Agenda Ready",
-      "title": "Minutes of the Transportation, Infrastructure, and Planning Subcommittee Meeting",
-      "intro": "2026-12-04",
-      "agenda": "2026-12-16",
-      "enacted": "",
-      "last_modified": "2026-12-10",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36719&GUID=F6237DB1-33A0-42C4-BC0F-87D5ECC39857",
-      "source": "Legistar",
-      "_action_days": 1,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 20
+      "_uid": 21
     },
     {
       "city": "City of Maricopa",
@@ -514,7 +537,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 21
+      "_uid": 22
     },
     {
       "city": "City of Maricopa",
@@ -537,7 +560,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 22
+      "_uid": 23
     },
     {
       "city": "City of Maricopa",
@@ -560,7 +583,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 23
+      "_uid": 24
     },
     {
       "city": "City of Maricopa",
@@ -583,7 +606,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 24
+      "_uid": 25
     },
     {
       "city": "City of Maricopa",
@@ -606,7 +629,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 25
+      "_uid": 26
     },
     {
       "city": "Mesa",
@@ -629,7 +652,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 26
+      "_uid": 27
     },
     {
       "city": "City of Maricopa",
@@ -652,7 +675,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 27
+      "_uid": 28
     },
     {
       "city": "City of Maricopa",
@@ -675,7 +698,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 28
+      "_uid": 29
     },
     {
       "city": "City of Maricopa",
@@ -698,7 +721,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 29
+      "_uid": 30
     },
     {
       "city": "City of Maricopa",
@@ -717,29 +740,6 @@
       "url": "https://maricopa.legistar.com/LegislationDetail.aspx?ID=15567&GUID=651B0629-EA09-4823-8EE7-B0C11931C9E7",
       "source": "Legistar",
       "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 30
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Transit"
-      ],
-      "file": "26-2584",
-      "type": "Consent Action",
-      "status": "Agenda Ready - Public Transit and Light Rail Department",
-      "title": "North and South Transit Facilities Fixed Route Bus Services - RFP PTD26-004 - Request for Award - Citywide",
-      "intro": "2026-11-19",
-      "agenda": "2026-12-16",
-      "enacted": "",
-      "last_modified": "2026-12-09",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36618&GUID=512FC964-0F64-4FF1-B983-2E63D35A44C4",
-      "source": "Legistar",
-      "_action_days": 1,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
