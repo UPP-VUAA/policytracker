@@ -1,18 +1,18 @@
 VALLEY URBAN ACTION ALLIANCE / URBAN PHOENIX PROJECT — REGIONAL POLICY & ORDINANCE TRACKER
-Generated 2026-12-16 14:28 MST | window 90d | 245 items
+Generated 2026-12-17 11:09 MST | window 90d | 242 items
 
 
-=== HOUSING (180) ===
-  City of Maricopa TXT 26-05 [Regular Agenda]: TXT26-05: A request by the City of Maricopa, proposing text revisions to Chapter 18 - Zoni
-     https://maricopa.legistar.com/LegislationDetail.aspx?ID=15767&GUID=AB1C474D-2E6C-4DD5-AC73-9E765B476377
-  Phoenix 26-2561 [Agenda Ready - Planning & Development Department]: Public Hearing and Ordinance Adoption - Rezoning Application Z-141-26-8 - Approximately 14
-     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36595&GUID=59D16E03-18F7-4A08-B875-E96A3273E095
-  Phoenix 26-2560 [Agenda Ready - Planning & Development Department]: Public Hearing and Ordinance Adoption - Rezoning Application Z-128-26-8 - Approximately 40
-     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36594&GUID=ED3D4FE1-46B6-4824-A4CA-9EA33BF4833A
+=== HOUSING (177) ===
   Phoenix 26-2556 [Agenda Ready - Planning & Development Department]: ***ADDITIONAL INFORMATION (SEE ATTACHMENTS)*** Public Hearing and Ordinance Adoption - Rez
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36590&GUID=E1B4A255-3732-4FA8-A4B0-D7E13A5E48CC
-  Phoenix 26-2477 [Agenda Ready - Planning & Development Department]: Amend City Code - Official Supplementary Zoning Map 1315 (Ordinance G-7563) - District 5
+  Phoenix 26-2561 [Adopted]: Public Hearing and Ordinance Adoption - Rezoning Application Z-141-26-8 - Approximately 14
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36595&GUID=59D16E03-18F7-4A08-B875-E96A3273E095
+  Phoenix 26-2560 [Adopted]: Public Hearing and Ordinance Adoption - Rezoning Application Z-128-26-8 - Approximately 40
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36594&GUID=ED3D4FE1-46B6-4824-A4CA-9EA33BF4833A
+  Phoenix 26-2477 [Adopted]: Amend City Code - Official Supplementary Zoning Map 1315 (Ordinance G-7563) - District 5
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36511&GUID=F433D20B-7AF2-4B7B-BE2C-891B056FD630
+  City of Maricopa TXT 26-05 [Regular Agenda]: TXT26-05: A request by the City of Maricopa, proposing text revisions to Chapter 18 - Zoni
+     https://maricopa.legistar.com/LegislationDetail.aspx?ID=15767&GUID=AB1C474D-2E6C-4DD5-AC73-9E765B476377
   Phoenix 26-2111 [Adopted]: Salt River Project Land Use License - ST89340634 - 35th Avenue, Interstate 10 to Camelback
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36146&GUID=0D34D617-671F-4193-AFA8-FB0D82DB46F4
   City of Maricopa ZON 26-10 (PAD 26-09) [Regular Agenda]: Public Hearing: The Planning and Zoning Commission shall discuss and take action on a requ
@@ -85,7 +85,7 @@ Generated 2026-12-16 14:28 MST | window 90d | 245 items
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24069&GUID=8A2E6E25-4895-45AE-9ADF-26032EC2AB90
 
 === HEAT (5) ===
-  Phoenix 26-2357 [Agenda Ready - Finance Department]: Pre-Engineered Shade Structures and Fabric Contract - COOP-27-0441 - Request for Award (Or
+  Phoenix 26-2357 [Adopted]: Pre-Engineered Shade Structures and Fabric Contract - COOP-27-0441 - Request for Award (Or
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36391&GUID=6C0C1D2C-8BA5-457E-9A3C-ED7E7E7258E8
   Tempe PL260318 [Heard 2026-12-08]: F. Request a Use Permit to allow two (2) required parking spaces within the front yard set
      https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
@@ -99,13 +99,13 @@ Generated 2026-12-16 14:28 MST | window 90d | 245 items
 === TRANSIT (55) ===
   Phoenix 26-2685 [Agenda Ready]: Minutes of the Transportation, Infrastructure, and Planning Subcommittee Meeting
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36719&GUID=F6237DB1-33A0-42C4-BC0F-87D5ECC39857
+  Phoenix 26-2625 [Adopted]: Transit Vehicle Decommissioning Services - IFB PTD26-009 - Request for Award (Ordinance S-
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36659&GUID=62A216B7-B85D-46C3-BEEE-A455B618B231
   Phoenix 26-2584 [Agenda Ready - Public Transit and Light Rail Department]: North and South Transit Facilities Fixed Route Bus Services - RFP PTD26-004 - Request for 
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36618&GUID=512FC964-0F64-4FF1-B983-2E63D35A44C4
-  Phoenix 26-2625 [Agenda Ready - Public Transit and Light Rail Department]: Transit Vehicle Decommissioning Services - IFB PTD26-009 - Request for Award (Ordinance S-
-     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36659&GUID=62A216B7-B85D-46C3-BEEE-A455B618B231
-  Phoenix 26-2416 [Agenda Ready - Water Services Department]: Grant of an Irrigation Easement to Salt River Project for the Arizona Department of Transp
+  Phoenix 26-2416 [Adopted]: Grant of an Irrigation Easement to Salt River Project for the Arizona Department of Transp
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36450&GUID=71406623-8398-42F1-8BD6-42E5C4F337EE
-  Phoenix 26-2414 [Agenda Ready - Finance Department]: Authorization to Sell City-Owned Property Located West of the 83rd Avenue Alignment, South
+  Phoenix 26-2414 [Adopted]: Authorization to Sell City-Owned Property Located West of the 83rd Avenue Alignment, South
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36448&GUID=219B7092-AFA4-4F5A-B9D4-110C0D9B2EC9
   Apache Junction 26-626 [City Manager's Report]: Update on transfer of jurisdiction of State Route 88 (Idaho Road) from Arizona Department 
      https://apachejunction.legistar.com/LegislationDetail.aspx?ID=12673&GUID=5F80ED59-9181-428B-98D3-F6F4E41DB11E

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-16T14:28:56.403326-07:00",
+  "generated": "2026-12-17T11:09:35.883135-07:00",
   "window_days": 90,
-  "count": 245,
+  "count": 242,
   "cities_live": [
     "Phoenix",
     "Mesa",
@@ -10,6 +10,29 @@
     "City of Maricopa"
   ],
   "items": [
+    {
+      "city": "Phoenix",
+      "county": "Maricopa",
+      "topics": [
+        "Housing"
+      ],
+      "file": "26-2556",
+      "type": "Zoning Public Hearing Only",
+      "status": "Agenda Ready - Planning & Development Department",
+      "title": "***ADDITIONAL INFORMATION (SEE ATTACHMENTS)*** Public Hearing and Ordinance Adoption - Rezoning Application Z-55-26-6 (The Orchard PUD) - Approximately 120 Feet North of the Northwest Corner of 12th Street and Glenn Drive (Ordinance G-7566) - District 6",
+      "intro": "2026-11-17",
+      "agenda": "2026-12-16",
+      "enacted": "",
+      "last_modified": "2026-12-17",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36590&GUID=E1B4A255-3732-4FA8-A4B0-D7E13A5E48CC",
+      "source": "Legistar",
+      "_action_days": null,
+      "_new": false,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 0
+    },
     {
       "city": "Phoenix",
       "county": "Maricopa",
@@ -26,12 +49,12 @@
       "last_modified": "2026-12-16",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36719&GUID=F6237DB1-33A0-42C4-BC0F-87D5ECC39857",
       "source": "Legistar",
-      "_action_days": 0,
+      "_action_days": null,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 0
+      "_uid": 1
     },
     {
       "city": "Phoenix",
@@ -49,12 +72,35 @@
       "last_modified": "2026-12-16",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36688&GUID=E5178DCF-9268-44F7-8366-9E1317DAEFF1",
       "source": "Legistar",
-      "_action_days": 0,
+      "_action_days": null,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 1
+      "_uid": 2
+    },
+    {
+      "city": "Phoenix",
+      "county": "Maricopa",
+      "topics": [
+        "Transit"
+      ],
+      "file": "26-2625",
+      "type": "Ordinance-S",
+      "status": "Adopted",
+      "title": "Transit Vehicle Decommissioning Services - IFB PTD26-009 - Request for Award (Ordinance S-53384) - Citywide",
+      "intro": "2026-11-24",
+      "agenda": "2026-12-16",
+      "enacted": "",
+      "last_modified": "2026-12-16",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36659&GUID=62A216B7-B85D-46C3-BEEE-A455B618B231",
+      "source": "Legistar",
+      "_action_days": null,
+      "_new": false,
+      "_moved": "adopted",
+      "_movefrom": "Agenda Ready - Public Transit and Light Rail Department",
+      "_moveto": "Adopted",
+      "_uid": 3
     },
     {
       "city": "Phoenix",
@@ -72,12 +118,127 @@
       "last_modified": "2026-12-16",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36618&GUID=512FC964-0F64-4FF1-B983-2E63D35A44C4",
       "source": "Legistar",
-      "_action_days": 0,
+      "_action_days": null,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 2
+      "_uid": 4
+    },
+    {
+      "city": "Phoenix",
+      "county": "Maricopa",
+      "topics": [
+        "Housing"
+      ],
+      "file": "26-2561",
+      "type": "Zoning Ordinance & Public Hearing",
+      "status": "Adopted",
+      "title": "Public Hearing and Ordinance Adoption - Rezoning Application Z-141-26-8 - Approximately 140 Feet South of the Southeast Corner of 16th Street and Chipman Road (Ordinance G-7564) - District 8",
+      "intro": "2026-11-17",
+      "agenda": "2026-12-16",
+      "enacted": "",
+      "last_modified": "2026-12-16",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36595&GUID=59D16E03-18F7-4A08-B875-E96A3273E095",
+      "source": "Legistar",
+      "_action_days": null,
+      "_new": false,
+      "_moved": "adopted",
+      "_movefrom": "Agenda Ready - Planning & Development Department",
+      "_moveto": "Adopted",
+      "_uid": 5
+    },
+    {
+      "city": "Phoenix",
+      "county": "Maricopa",
+      "topics": [
+        "Housing"
+      ],
+      "file": "26-2560",
+      "type": "Zoning Ordinance & Public Hearing",
+      "status": "Adopted",
+      "title": "Public Hearing and Ordinance Adoption - Rezoning Application Z-128-26-8 - Approximately 405 Feet South of the Southwest Corner of 14th Way and Southern Avenue (Ordinance G-7565) - District 8",
+      "intro": "2026-11-17",
+      "agenda": "2026-12-16",
+      "enacted": "",
+      "last_modified": "2026-12-16",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36594&GUID=ED3D4FE1-46B6-4824-A4CA-9EA33BF4833A",
+      "source": "Legistar",
+      "_action_days": null,
+      "_new": false,
+      "_moved": "adopted",
+      "_movefrom": "Agenda Ready - Planning & Development Department",
+      "_moveto": "Adopted",
+      "_uid": 6
+    },
+    {
+      "city": "Phoenix",
+      "county": "Maricopa",
+      "topics": [
+        "Housing"
+      ],
+      "file": "26-2477",
+      "type": "Ordinance-G",
+      "status": "Adopted",
+      "title": "Amend City Code - Official Supplementary Zoning Map 1315 (Ordinance G-7563) - District 5",
+      "intro": "2026-11-04",
+      "agenda": "2026-12-16",
+      "enacted": "",
+      "last_modified": "2026-12-16",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36511&GUID=F433D20B-7AF2-4B7B-BE2C-891B056FD630",
+      "source": "Legistar",
+      "_action_days": null,
+      "_new": false,
+      "_moved": "adopted",
+      "_movefrom": "Agenda Ready - Planning & Development Department",
+      "_moveto": "Adopted",
+      "_uid": 7
+    },
+    {
+      "city": "Phoenix",
+      "county": "Maricopa",
+      "topics": [
+        "Transit"
+      ],
+      "file": "26-2416",
+      "type": "Ordinance-S",
+      "status": "Adopted",
+      "title": "Grant of an Irrigation Easement to Salt River Project for the Arizona Department of Transportation Tres Rios Freeway (State Route 30) Project (Ordinance S-53375) - Out of City",
+      "intro": "2026-10-28",
+      "agenda": "2026-12-16",
+      "enacted": "",
+      "last_modified": "2026-12-16",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36450&GUID=71406623-8398-42F1-8BD6-42E5C4F337EE",
+      "source": "Legistar",
+      "_action_days": null,
+      "_new": false,
+      "_moved": "adopted",
+      "_movefrom": "Agenda Ready - Water Services Department",
+      "_moveto": "Adopted",
+      "_uid": 8
+    },
+    {
+      "city": "Phoenix",
+      "county": "Maricopa",
+      "topics": [
+        "Transit"
+      ],
+      "file": "26-2414",
+      "type": "Ordinance-S",
+      "status": "Adopted",
+      "title": "Authorization to Sell City-Owned Property Located West of the 83rd Avenue Alignment, South of Broadway Road to the Arizona Department of Transportation for the Tres Rios Freeway (State Route 30) Project (Ordinance S-53374) - District 7",
+      "intro": "2026-10-28",
+      "agenda": "2026-12-16",
+      "enacted": "",
+      "last_modified": "2026-12-16",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36448&GUID=219B7092-AFA4-4F5A-B9D4-110C0D9B2EC9",
+      "source": "Legistar",
+      "_action_days": null,
+      "_new": false,
+      "_moved": "adopted",
+      "_movefrom": "Agenda Ready - Finance Department",
+      "_moveto": "Adopted",
+      "_uid": 9
     },
     {
       "city": "Phoenix",
@@ -87,7 +248,7 @@
       ],
       "file": "26-2357",
       "type": "Law Dept. Consolidated S-Ordinance",
-      "status": "Agenda Ready - Finance Department",
+      "status": "Adopted",
       "title": "Pre-Engineered Shade Structures and Fabric Contract - COOP-27-0441 - Request for Award (Ordinance S-53363) - Citywide",
       "intro": "2026-10-22",
       "agenda": "2026-12-16",
@@ -95,12 +256,12 @@
       "last_modified": "2026-12-16",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36391&GUID=6C0C1D2C-8BA5-457E-9A3C-ED7E7E7258E8",
       "source": "Legistar",
-      "_action_days": 0,
+      "_action_days": null,
       "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 3
+      "_moved": "adopted",
+      "_movefrom": "Agenda Ready - Finance Department",
+      "_moveto": "Adopted",
+      "_uid": 10
     },
     {
       "city": "City of Maricopa",
@@ -119,167 +280,6 @@
       "url": "https://maricopa.legistar.com/LegislationDetail.aspx?ID=15767&GUID=AB1C474D-2E6C-4DD5-AC73-9E765B476377",
       "source": "Legistar",
       "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 4
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Transit"
-      ],
-      "file": "26-2625",
-      "type": "Ordinance-S",
-      "status": "Agenda Ready - Public Transit and Light Rail Department",
-      "title": "Transit Vehicle Decommissioning Services - IFB PTD26-009 - Request for Award (Ordinance S-53384) - Citywide",
-      "intro": "2026-11-24",
-      "agenda": "2026-12-16",
-      "enacted": "",
-      "last_modified": "2026-12-15",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36659&GUID=62A216B7-B85D-46C3-BEEE-A455B618B231",
-      "source": "Legistar",
-      "_action_days": 0,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 5
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-2561",
-      "type": "Zoning Ordinance & Public Hearing",
-      "status": "Agenda Ready - Planning & Development Department",
-      "title": "Public Hearing and Ordinance Adoption - Rezoning Application Z-141-26-8 - Approximately 140 Feet South of the Southeast Corner of 16th Street and Chipman Road (Ordinance G-7564) - District 8",
-      "intro": "2026-11-17",
-      "agenda": "2026-12-16",
-      "enacted": "",
-      "last_modified": "2026-12-15",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36595&GUID=59D16E03-18F7-4A08-B875-E96A3273E095",
-      "source": "Legistar",
-      "_action_days": 0,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 6
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-2560",
-      "type": "Zoning Ordinance & Public Hearing",
-      "status": "Agenda Ready - Planning & Development Department",
-      "title": "Public Hearing and Ordinance Adoption - Rezoning Application Z-128-26-8 - Approximately 405 Feet South of the Southwest Corner of 14th Way and Southern Avenue (Ordinance G-7565) - District 8",
-      "intro": "2026-11-17",
-      "agenda": "2026-12-16",
-      "enacted": "",
-      "last_modified": "2026-12-15",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36594&GUID=ED3D4FE1-46B6-4824-A4CA-9EA33BF4833A",
-      "source": "Legistar",
-      "_action_days": 0,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 7
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-2556",
-      "type": "Zoning Public Hearing Only",
-      "status": "Agenda Ready - Planning & Development Department",
-      "title": "***ADDITIONAL INFORMATION (SEE ATTACHMENTS)*** Public Hearing and Ordinance Adoption - Rezoning Application Z-55-26-6 (The Orchard PUD) - Approximately 120 Feet North of the Northwest Corner of 12th Street and Glenn Drive (Ordinance G-7566) - District 6",
-      "intro": "2026-11-17",
-      "agenda": "2026-12-16",
-      "enacted": "",
-      "last_modified": "2026-12-15",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36590&GUID=E1B4A255-3732-4FA8-A4B0-D7E13A5E48CC",
-      "source": "Legistar",
-      "_action_days": 0,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 8
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-2477",
-      "type": "Ordinance-G",
-      "status": "Agenda Ready - Planning & Development Department",
-      "title": "Amend City Code - Official Supplementary Zoning Map 1315 (Ordinance G-7563) - District 5",
-      "intro": "2026-11-04",
-      "agenda": "2026-12-16",
-      "enacted": "",
-      "last_modified": "2026-12-15",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36511&GUID=F433D20B-7AF2-4B7B-BE2C-891B056FD630",
-      "source": "Legistar",
-      "_action_days": 0,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 9
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Transit"
-      ],
-      "file": "26-2416",
-      "type": "Ordinance-S",
-      "status": "Agenda Ready - Water Services Department",
-      "title": "Grant of an Irrigation Easement to Salt River Project for the Arizona Department of Transportation Tres Rios Freeway (State Route 30) Project (Ordinance S-53375) - Out of City",
-      "intro": "2026-10-28",
-      "agenda": "2026-12-16",
-      "enacted": "",
-      "last_modified": "2026-12-15",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36450&GUID=71406623-8398-42F1-8BD6-42E5C4F337EE",
-      "source": "Legistar",
-      "_action_days": 0,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 10
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Transit"
-      ],
-      "file": "26-2414",
-      "type": "Ordinance-S",
-      "status": "Agenda Ready - Finance Department",
-      "title": "Authorization to Sell City-Owned Property Located West of the 83rd Avenue Alignment, South of Broadway Road to the Arizona Department of Transportation for the Tres Rios Freeway (State Route 30) Project (Ordinance S-53374) - District 7",
-      "intro": "2026-10-28",
-      "agenda": "2026-12-16",
-      "enacted": "",
-      "last_modified": "2026-12-15",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36448&GUID=219B7092-AFA4-4F5A-B9D4-110C0D9B2EC9",
-      "source": "Legistar",
-      "_action_days": 0,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
@@ -5587,75 +5587,6 @@
       "_movefrom": "",
       "_moveto": "",
       "_uid": 241
-    },
-    {
-      "city": "Mesa",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "PZ 26080",
-      "type": "PZ Minutes",
-      "status": "Agenda Ready",
-      "title": "Planning and Zoning minutes from September 9, 2026 Planning and Zoning Board",
-      "intro": "2026-09-17",
-      "agenda": "2026-09-23",
-      "enacted": "",
-      "last_modified": "2026-09-17",
-      "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24053&GUID=EE9A2252-632E-485C-AD74-720EB0311B00",
-      "source": "Legistar",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 242
-    },
-    {
-      "city": "Mesa",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "PZ 26077",
-      "type": "PZ Zoning - Action",
-      "status": "Agenda Ready",
-      "title": "ZON25-00895. \"Terrible's Commercial Development,\" 1.3\u00b1 acres located approximately 190\u00b1 feet south of the southwest corner of South Crismon Road and East Hampton Avenue. Rezone from Planned Employment Park with a Planned Area Development Overlay (PEP-PAD) to Limited Commercial (LC), Site Plan Review and Special Use Permit. This request will allow for an approximately 4,689\u00b1 square foot Convenience Market with Accessory Service Station. (District 5).\n \nStaff Planner: Chloe Durfee Daniel\nRecommendation: Approval with Conditions",
-      "intro": "2026-08-31",
-      "agenda": "2026-09-23",
-      "enacted": "",
-      "last_modified": "2026-09-17",
-      "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24023&GUID=88D714B1-226D-49B5-9DD4-148AE50D5F71",
-      "source": "Legistar",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 243
-    },
-    {
-      "city": "Apache Junction",
-      "county": "Maricopa/Pinal",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-441",
-      "type": "Consent Agenda",
-      "status": "Consent Agenda",
-      "title": "Consideration of approval of the Land Use Assumptions and Infrastructure Improvements Plan.  The City's development fee consultant, TischlerBise, has prepared a draft Land Use Assumptions and Infrastructure Improvements Plan in preparation for updating the Development Fee Study and adopting the associated implementing ordinance and resolution.",
-      "intro": "2026-08-25",
-      "agenda": "2026-09-01",
-      "enacted": "",
-      "last_modified": "2026-09-17",
-      "url": "https://apachejunction.legistar.com/LegislationDetail.aspx?ID=12488&GUID=5571E6B5-06D5-4899-A2B7-6F09C26F8C5E",
-      "source": "Legistar",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 244
     }
   ]
 }
