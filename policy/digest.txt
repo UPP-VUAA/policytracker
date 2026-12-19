@@ -1,16 +1,14 @@
 VALLEY URBAN ACTION ALLIANCE / URBAN PHOENIX PROJECT — REGIONAL POLICY & ORDINANCE TRACKER
-Generated 2026-12-18 10:57 MST | window 90d | 246 items
+Generated 2026-12-19 10:25 MST | window 90d | 196 items
 
 
-=== HOUSING (177) ===
+=== HOUSING (142) ===
   Phoenix 26-1416 [Adopted]: Amend City Code - Ordinance Adoption - Rezoning Application PHO-1-26--Z-39-21-6 - Approxim
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=35451&GUID=200AEA8A-02A4-40C9-B8CD-5B4E2248A9E9
   Phoenix 17-3942 [Passed]: Final Plat - One 30 - A Conventional R1-10 Subdivision - 170033 - 130 E. Missouri Ave.
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=5189&GUID=38D97184-DBE3-42DA-BEAC-C42DFB958B20
   Phoenix 26-2556 [Agenda Ready - Planning & Development Department]: ***ADDITIONAL INFORMATION (SEE ATTACHMENTS)*** Public Hearing and Ordinance Adoption - Rez
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36590&GUID=E1B4A255-3732-4FA8-A4B0-D7E13A5E48CC
-  Tempe  [Heard 2026-12-17]: 1. PUBLIC HEARING ITEM PURSUANT TO A.R.S. § 9-462.04: Hold the second and final public hea
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4075
   Phoenix 26-2561 [Adopted]: Public Hearing and Ordinance Adoption - Rezoning Application Z-141-26-8 - Approximately 14
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36595&GUID=59D16E03-18F7-4A08-B875-E96A3273E095
   Phoenix 26-2560 [Adopted]: Public Hearing and Ordinance Adoption - Rezoning Application Z-128-26-8 - Approximately 40
@@ -63,50 +61,40 @@ Generated 2026-12-18 10:57 MST | window 90d | 246 items
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24254&GUID=ABBABB87-14EA-42A2-967A-31FC4DA0AF3C
   Mesa PZ 26097 [Agenda Ready]: GPA26-00884. “Golden Hills”, 27± acres located approximately 190± feet south of the southe
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24253&GUID=987C1185-0C2C-42DB-958B-08D861DAF1FA
-  Tempe PL260358 [Heard 2026-12-08]: J. Request a Use Permit to allow a massage establishment in the CSS zoning district for RO
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
-  Tempe PL260345 [Heard 2026-12-08]: I. Request a Use Permit to increase the maximum height of a wall within the required front
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
-  Tempe PL260344 [Heard 2026-12-08]: H. Request a Use Permit to increase the maximum height of a wall within the required front
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
-  Tempe PL260334 [Heard 2026-12-08]: G. Request a Use Permit to allow two (2) required parking spaces within the front yard set
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
-  Tempe PL260318 [Heard 2026-12-08]: F. Request a Use Permit to allow two (2) required parking spaces within the front yard set
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
-  Tempe PL260275 [Heard 2026-12-08]: E. Request a Use Permit to allow a tobacco retailer (hookah lounge) in the CSS zoning dist
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
-  Tempe PL260263 [Heard 2026-12-08]: D. Request a Use permit to allow two (2) required parking spaces within the front yard set
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
-  Tempe PL260250 [Heard 2026-12-08]: C. Request a Use Permit to allow two (2) required parking spaces within the front yard set
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
-  Tempe PL260248 [Heard 2026-12-08]: B. Request a Use Permit to allow two (2) required parking spaces within the front yard set
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
-  Tempe PL250318 [Heard 2026-12-08]: A. Request a Use Permit to allow two (2) required parking spaces within the front yard set
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
+  Mesa 26-0986 [Agenda Ready]: ZON26-00217 "Val Vista Oil" 0.45± acres located approximately 250± feet north of the north
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24203&GUID=DFB45EB8-4D23-4598-852B-3853629B89ED
+  Mesa 26-0963 [Agenda Ready]: An ordinance adopting titles and schedules of terms/rates/fees/charges for water utility s
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24180&GUID=A62DA3E7-9D32-46DC-BCEA-6CBA34613BE0
+  Mesa 26-0852 [Agenda Ready]: ZON21-00066 "Greenfield Multifamily" 1.9± acres located approximately 2,025± feet north of
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24069&GUID=8A2E6E25-4895-45AE-9ADF-26032EC2AB90
+  Mesa PZ 26100 [Agenda Ready]: ZON25-00667. "Solterra at Meridian", 33.2± acres located at the southwest corner of East S
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24256&GUID=A8202B1F-E8DB-4C6D-8DA2-E720E8E5A4FA
+  Apache Junction 26-515 [Public Hearing]: Presentation, discussion, public hearing, and consideration of proposed Resolution No. 26-
+     https://apachejunction.legistar.com/LegislationDetail.aspx?ID=12562&GUID=C5EA0C58-3116-424E-9B95-F303C457E1CB
+  Phoenix 26-2455 [Adopted]: Public Hearing and Ordinance Adoption - Rezoning Application Z-58-23-4 (Indian School Road
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36489&GUID=0882C995-AD18-4EC2-8A00-AE232F33646B
+  Mesa 26-0991 [Agenda Ready]: Approving and authorizing the City Manager to enter into an amendment to a development agr
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24208&GUID=74D700A5-6425-412A-BEF7-1DE6D81F5E25
+  Mesa 26-0990 [Agenda Ready]: GPA26-00161 "Hawes Crossing Village 7", 103± acres located at the southeast corner of Sout
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24207&GUID=8AE89F8A-C373-4210-94D2-008D79117A7A
+  Mesa 26-0989 [Agenda Ready]: GPA26-00248 "View 202 - Minor GPA" 21.6± acres located at the southwest corner of South El
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24206&GUID=FC7E8B13-19AD-4441-846B-DF3DD7BFE2AF
+  Mesa 26-0982 [Agenda Ready]: ZON25-00660 “Gateway Crossing” 37± acres located at the southwest corner of East Williams 
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24199&GUID=0DCFA3D1-AC8A-4B52-AD80-3AFC43718CFB
+  City of Maricopa ORD 26-20 [Passed]: An Ordinance of the Mayor and City Council of the City of Maricopa, Arizona, approving and
+     https://maricopa.legistar.com/LegislationDetail.aspx?ID=15730&GUID=293781AD-C48C-4A75-A3B3-B0D2D0B7ABB9
 
-=== HEAT (6) ===
+=== HEAT (3) ===
   Phoenix 26-2357 [Adopted]: Pre-Engineered Shade Structures and Fabric Contract - COOP-27-0441 - Request for Award (Or
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36391&GUID=6C0C1D2C-8BA5-457E-9A3C-ED7E7E7258E8
-  Tempe  [Heard 2026-12-17]: 4. Approve the utilization of one-year Sourcewell cooperative contracts with Little Tikes 
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4075
-  Tempe PL260318 [Heard 2026-12-08]: F. Request a Use Permit to allow two (2) required parking spaces within the front yard set
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
   Mesa 26-0988 [Agenda Ready]: ZON26-00379 “Culdesac Mesa (FKA Site 17)” 24.3 acres located approximately 230± feet west 
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24205&GUID=CB3BE902-54D7-4DD8-9891-4C67FAB6A200
   Phoenix 26-1767 [Adopted]: Authorization to Amend Contract 165207 with UMOM New Day Centers, Inc. for Heat Related Re
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=35802&GUID=19194138-325B-4B68-AA0A-88CF43DC797A
-  Tempe PL260157 [Heard 2026-10-27]: B. Request a Use Permit to allow an engineered shade structure over the driveway for TAYLO
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4061
 
-=== TRANSIT (59) ===
+=== TRANSIT (45) ===
   Phoenix 26-2573 [Approved for General Information Packet]: Fiscal Year 2025-26 Transportation 2050 Annual Progress Report - Citywide
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36607&GUID=BCA462A3-D25D-4068-A729-19C844C5975B
-  Tempe  [Heard 2026-12-17]: 6. Approve a one-year contract renewal with Graffiti Protective Coatings, Inc. for cleanin
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4075
-  Tempe  [Heard 2026-12-17]: 9. Award a professional services contract to Entellus Engineering Inc. for Project No. 600
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4075
-  Tempe  [Heard 2026-12-17]: 1. PUBLIC HEARING ITEM PURSUANT TO A.R.S. § 9-462.04: Hold the second and final public hea
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4075
   Phoenix 26-2685 [Agenda Ready]: Minutes of the Transportation, Infrastructure, and Planning Subcommittee Meeting
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36719&GUID=F6237DB1-33A0-42C4-BC0F-87D5ECC39857
   Phoenix 26-2625 [Adopted]: Transit Vehicle Decommissioning Services - IFB PTD26-009 - Request for Award (Ordinance S-
@@ -127,10 +115,6 @@ Generated 2026-12-18 10:57 MST | window 90d | 246 items
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24195&GUID=0B9D0FB0-133D-4EB4-97BB-983CAD680CFA
   Phoenix 26-2508 [Agenda Ready]: Minutes of the Transportation, Infrastructure, and Planning Subcommittee Meeting
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36542&GUID=318B3925-5584-4E83-BEA3-233E2ADBC12D
-  Tempe  [Heard 2026-12-03]: 5. Adopt a resolution adopting the Tempe Transportation Plan 2050. (Resolution No. R2026.1
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4071
-  Tempe  [Heard 2026-12-03]: 1. PUBLIC HEARING ITEM PURSUANT TO A.R.S. § 9-462.04: Introduce and hold the first public 
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4071
   Phoenix 26-0027 [Agenda Ready - Street Transportation]: Street Transportation Department Capital Improvement Program for Fiscal Years 2025-26 thro
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=34062&GUID=6F7AEC30-1CB2-480F-B977-620D39B5FCC1
   Mesa 26-0980 [Agenda Ready]: Approving and authorizing the City Manager to enter into an amendment to the Intergovernme
@@ -148,16 +132,12 @@ Generated 2026-12-18 10:57 MST | window 90d | 246 items
 
 This ite
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24132&GUID=837C03F2-1364-4CF6-BED9-C19B76C4382C
-  Tempe PL260288 [Heard 2026-11-10]: A. Request a Zoning Map Amendment from CSS PAD to CSS PAD TOD by adding the Transportation
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4066
   Phoenix 26-1773 [Agenda Ready]: Request to Issue a Solicitation for Final Design and a Solicitation for Construction of th
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=35808&GUID=FB2D4EE1-7BEC-4607-93A0-DA1293F87892
   Phoenix 18-3263 [Adopted]: Grant of Irrigation Easements to Salt River Project for the Maricopa County Department of 
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=10157&GUID=893B6EBE-5D5C-4B0D-BA0B-AB1F4DEB7D29
   Phoenix 26-1775 [Passed]: ***ADDITIONAL INFORMATION (SEE ATTACHMENT)*** Request to Issue a Solicitation for Final De
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=35810&GUID=DC6460BB-77DF-4B3C-BB22-69734F10F7E8
-  Tempe  [Heard 2026-11-05]: 9. Adopt a resolution authorizing the Mayor to sign Amendment One to an Intergovernmental 
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4065
   Phoenix 26-2001 [Adopted]: Phoenix Sky Harbor International Airport Rental Car Center Vertical Transportation Moderni
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36036&GUID=799AEC57-F057-4AB6-94D4-281D1A0890C1
   Mesa 26-0924 [Agenda Ready]: Brown Road and 40th Street Traffic Signal, Low Bid Construction Contract (District 2)
@@ -186,10 +166,22 @@ This co
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36262&GUID=D19601FD-3CA7-4513-BAAB-7529EA6CED28
   Mesa 26-0907 [Agenda Ready]: Approving and authorizing the City Manager to enter into an Intergovernmental Agreement (I
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24124&GUID=F937B6B0-E5A1-49B5-A4A7-427A1838DF69
+  Phoenix 26-2134 [Adopted]: Transportation 2050 Program Management Consultant - Professional Services - ST85100368 (Or
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36169&GUID=EBAE449F-70DC-40C6-86F1-6DFF0EA309DC
+  Phoenix 26-1999 [Adopted]: Phoenix Sky Harbor International Airport Rental Car Center Vertical Transportation Moderni
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36034&GUID=1D500C26-D237-4995-A837-27CEE7C27133
+  Phoenix 26-1731 [Adopted]: Transit Regional Radio System Maintenance and Support Agreement Extension (Ordinance S-532
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=35766&GUID=7C53BAA0-BC6C-44A7-AA48-3846E59818C5
+  Mesa 26-0853 [Agenda Ready]: Transportation Advisory Board meeting held on July 21, 2026.
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24070&GUID=CE8F5A68-CE67-4491-9665-5F00C1907741
+  City of Maricopa RES 25-36 [Passed]: The Mayor and City Council shall discuss and take action to approve the 2025 Public Transi
+     https://maricopa.legistar.com/LegislationDetail.aspx?ID=14403&GUID=DD060002-3ED2-48F0-87B1-9AC523BAAF1E
+  City of Maricopa MISC 26-24 [Proclamation]: SR347Facts Team Acknowledgement for receiving the 2025 Arizona Transportation Partnering E
+     https://maricopa.legistar.com/LegislationDetail.aspx?ID=15620&GUID=7E43E503-14C0-4F1C-8BC4-E1B91014C273
+  Mesa 26-0882 [Agenda Ready]: Three-Year Term Contract with Two-Year Renewal Options for Storm Drain Pump and Maintenanc
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24099&GUID=59B5789D-A95A-40FC-8073-8F8DFB25317B
 
-=== WALKABILITY (18) ===
-  Tempe  [Heard 2026-12-17]: 6. Approve a one-year contract renewal with Graffiti Protective Coatings, Inc. for cleanin
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4075
+=== WALKABILITY (14) ===
   Phoenix 26-2654 [Agenda Ready]: Downtown North-South Bikeway Study Update - Districts 7 and 8
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36688&GUID=E5178DCF-9268-44F7-8366-9E1317DAEFF1
   Mesa 26-0988 [Agenda Ready]: ZON26-00379 “Culdesac Mesa (FKA Site 17)” 24.3 acres located approximately 230± feet west 
@@ -200,8 +192,6 @@ This co
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36235&GUID=6EC037D5-68A8-4969-B800-B246C3B36875
   Phoenix 26-1766 [Adopted]: Phoenix High Intensity Activated CrossWalk Signals - Three Locations - Design-Bid-Build Se
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=35801&GUID=DBAA42CB-7C72-4AB1-BD91-0A3FF3A55FF7
-  Tempe  [Heard 2026-11-05]: 3. Award a professional services contract to T.Y. Lin International, Inc. for 6011191 - Ri
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4065
   Apache Junction 26-565 [Consent Agenda]: Consideration of approval of Resolution No. 26-41, authorizing submission of projects to t
      https://apachejunction.legistar.com/LegislationDetail.aspx?ID=12612&GUID=A547A2AF-AA70-4A6E-9171-BF63FCF9FF99
   Phoenix 26-2108 [Adopted]: Salt River Project Land Use License - High-Intensity Activated Crosswalk - ST89330321 (Ord
@@ -214,10 +204,6 @@ Th
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24141&GUID=0978F903-D518-4793-AB93-819F3AF1E2BB
   Phoenix 26-1343 [Adopted]: Acceptance and Dedication of Deeds and Easements for Roadway, Sidewalk, Public Utility and
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=35378&GUID=536B84A0-3961-465B-920E-3B3E8788606F
-  Tempe  [Heard 2026-10-15]: 5. Approve a one-year contract renewal with Artistic Land Management for landscape mainten
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4058
-  Tempe  [Heard 2026-10-15]: 7. Adopt a resolution authorizing the Chief of Police or designee(s), to execute a grant a
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4058
   Mesa 26-0881 [Agenda Ready]: Three-Year Term Contract with Two-Year Renewal Options for Traffic Signal LED Replacement 
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24098&GUID=AF32A397-6229-4C4E-B133-A36D95702BC9
   Mesa 26-0880 [Agenda Ready]: Three-Year Term Contract with Two-Year Renewal Options for LED Modules for Traffic Control
