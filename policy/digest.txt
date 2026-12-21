@@ -1,14 +1,16 @@
 VALLEY URBAN ACTION ALLIANCE / URBAN PHOENIX PROJECT — REGIONAL POLICY & ORDINANCE TRACKER
-Generated 2026-12-20 10:34 MST | window 90d | 246 items
+Generated 2026-12-21 14:23 MST | window 90d | 248 items
 
 
-=== HOUSING (177) ===
+=== HOUSING (178) ===
+  Phoenix 26-2556 [Agenda Ready - Planning & Development Department]: ***ADDITIONAL INFORMATION (SEE ATTACHMENTS)*** Public Hearing and Ordinance Adoption - Rez
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36590&GUID=E1B4A255-3732-4FA8-A4B0-D7E13A5E48CC
+  City of Maricopa  [Regular Agenda]: Public Hearing: The Planning and Zoning Commission shall discuss and take action on a requ
+     https://maricopa.legistar.com/LegislationDetail.aspx?ID=14567&GUID=8BAAD698-EDF9-4A25-A93F-5A86F0CC3D6B
   Phoenix 26-1416 [Adopted]: Amend City Code - Ordinance Adoption - Rezoning Application PHO-1-26--Z-39-21-6 - Approxim
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=35451&GUID=200AEA8A-02A4-40C9-B8CD-5B4E2248A9E9
   Phoenix 17-3942 [Passed]: Final Plat - One 30 - A Conventional R1-10 Subdivision - 170033 - 130 E. Missouri Ave.
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=5189&GUID=38D97184-DBE3-42DA-BEAC-C42DFB958B20
-  Phoenix 26-2556 [Agenda Ready - Planning & Development Department]: ***ADDITIONAL INFORMATION (SEE ATTACHMENTS)*** Public Hearing and Ordinance Adoption - Rez
-     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36590&GUID=E1B4A255-3732-4FA8-A4B0-D7E13A5E48CC
   Tempe  [Heard 2026-12-17]: 1. PUBLIC HEARING ITEM PURSUANT TO A.R.S. § 9-462.04: Hold the second and final public hea
      https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4075
   Phoenix 26-2561 [Adopted]: Public Hearing and Ordinance Adoption - Rezoning Application Z-141-26-8 - Approximately 14
@@ -81,8 +83,6 @@ Generated 2026-12-20 10:34 MST | window 90d | 246 items
      https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
   Tempe PL260248 [Heard 2026-12-08]: B. Request a Use Permit to allow two (2) required parking spaces within the front yard set
      https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
-  Tempe PL250318 [Heard 2026-12-08]: A. Request a Use Permit to allow two (2) required parking spaces within the front yard set
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
 
 === HEAT (6) ===
   Phoenix 26-2357 [Adopted]: Pre-Engineered Shade Structures and Fabric Contract - COOP-27-0441 - Request for Award (Or
@@ -98,7 +98,11 @@ Generated 2026-12-20 10:34 MST | window 90d | 246 items
   Tempe PL260157 [Heard 2026-10-27]: B. Request a Use Permit to allow an engineered shade structure over the driveway for TAYLO
      https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4061
 
-=== TRANSIT (59) ===
+=== TRANSIT (60) ===
+  Phoenix 26-2416 [Adopted]: Grant of an Irrigation Easement to Salt River Project for the Arizona Department of Transp
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36450&GUID=71406623-8398-42F1-8BD6-42E5C4F337EE
+  Phoenix 26-1695 [Adopted]: October 2026 Proposed Bus Service Improvements (Ordinance S-53136) - Districts 1, 2, 3, 5,
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=35730&GUID=CBDB509C-6B46-4389-8E67-A7DD7DF16FC8
   Phoenix 26-2573 [Approved for General Information Packet]: Fiscal Year 2025-26 Transportation 2050 Annual Progress Report - Citywide
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36607&GUID=BCA462A3-D25D-4068-A729-19C844C5975B
   Tempe  [Heard 2026-12-17]: 6. Approve a one-year contract renewal with Graffiti Protective Coatings, Inc. for cleanin
@@ -113,8 +117,6 @@ Generated 2026-12-20 10:34 MST | window 90d | 246 items
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36659&GUID=62A216B7-B85D-46C3-BEEE-A455B618B231
   Phoenix 26-2584 [Agenda Ready - Public Transit and Light Rail Department]: North and South Transit Facilities Fixed Route Bus Services - RFP PTD26-004 - Request for 
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36618&GUID=512FC964-0F64-4FF1-B983-2E63D35A44C4
-  Phoenix 26-2416 [Adopted]: Grant of an Irrigation Easement to Salt River Project for the Arizona Department of Transp
-     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36450&GUID=71406623-8398-42F1-8BD6-42E5C4F337EE
   Phoenix 26-2414 [Adopted]: Authorization to Sell City-Owned Property Located West of the 83rd Avenue Alignment, South
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36448&GUID=219B7092-AFA4-4F5A-B9D4-110C0D9B2EC9
   Apache Junction 26-626 [City Manager's Report]: Update on transfer of jurisdiction of State Route 88 (Idaho Road) from Arizona Department 
@@ -184,8 +186,6 @@ This co
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=34547&GUID=3F62288D-5CEF-4ACE-B689-BADAD3A98D43
   Phoenix 26-2228 [Agenda Ready]: Minutes of the Transportation, Infrastructure, and Planning Subcommittee Meeting
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36262&GUID=D19601FD-3CA7-4513-BAAB-7529EA6CED28
-  Mesa 26-0907 [Agenda Ready]: Approving and authorizing the City Manager to enter into an Intergovernmental Agreement (I
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24124&GUID=F937B6B0-E5A1-49B5-A4A7-427A1838DF69
 
 === WALKABILITY (18) ===
   Tempe  [Heard 2026-12-17]: 6. Approve a one-year contract renewal with Graffiti Protective Coatings, Inc. for cleanin
