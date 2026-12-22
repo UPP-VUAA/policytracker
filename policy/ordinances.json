@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-21T14:23:43.963069-07:00",
+  "generated": "2026-12-22T12:45:53.284445-07:00",
   "window_days": 90,
-  "count": 248,
+  "count": 245,
   "cities_live": [
     "Phoenix",
     "Mesa",
@@ -73,7 +73,7 @@
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35730&GUID=CBDB509C-6B46-4389-8E67-A7DD7DF16FC8",
       "source": "Legistar",
       "_action_days": null,
-      "_new": true,
+      "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
@@ -96,7 +96,7 @@
       "url": "https://maricopa.legistar.com/LegislationDetail.aspx?ID=14567&GUID=8BAAD698-EDF9-4A25-A93F-5A86F0CC3D6B",
       "source": "Legistar",
       "_action_days": null,
-      "_new": true,
+      "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
@@ -5658,75 +5658,6 @@
       "_movefrom": "",
       "_moveto": "",
       "_uid": 244
-    },
-    {
-      "city": "Tempe",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "PL260278",
-      "type": "Development Review",
-      "status": "Heard 2026-09-22",
-      "title": "E. Request a Use Permit to allow retail resale (clothing) in the CSS zoning district for VALLEY DOLLZ RESALE, located at 511 West University Drive, Suites 1 and 2. The applicant is Couture Colour LLC. (PL260278) Project Planner: Warren_Rive",
-      "intro": "",
-      "agenda": "2026-09-22",
-      "enacted": "",
-      "last_modified": "2026-09-22",
-      "url": "https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4052",
-      "source": "Granicus",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 245
-    },
-    {
-      "city": "Tempe",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "PL260265",
-      "type": "Development Review",
-      "status": "Heard 2026-09-22",
-      "title": "D. Request a Use Permit to allow retail resale (clothing and physical media) in the CSS zoning district for 45 REVOLUTIONS RESALE, located at 511 West University Drive, Suites 5 and 6. The applicant is Brain Damage Boutique LLC. (PL260265) ",
-      "intro": "",
-      "agenda": "2026-09-22",
-      "enacted": "",
-      "last_modified": "2026-09-22",
-      "url": "https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4052",
-      "source": "Granicus",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 246
-    },
-    {
-      "city": "Tempe",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "PL260096",
-      "type": "Development Review",
-      "status": "Heard 2026-09-22",
-      "title": "B. Request a Use Permit to allow vehicle rental in the PCC-2 zoning district for EXTREME STEAM CLEANING (U-Haul), located at 1204 East Baseline Road. The applicant is U-Haul of Eastern Arizona. (PL260096) Project Planner: Whitney_Mayfield@t",
-      "intro": "",
-      "agenda": "2026-09-22",
-      "enacted": "",
-      "last_modified": "2026-09-22",
-      "url": "https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4052",
-      "source": "Granicus",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 247
     }
   ]
 }
