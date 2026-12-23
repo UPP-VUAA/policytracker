@@ -1,8 +1,16 @@
 VALLEY URBAN ACTION ALLIANCE / URBAN PHOENIX PROJECT — REGIONAL POLICY & ORDINANCE TRACKER
-Generated 2026-12-22 12:45 MST | window 90d | 245 items
+Generated 2026-12-23 12:25 MST | window 90d | 245 items
 
 
-=== HOUSING (175) ===
+=== HOUSING (177) ===
+  Mesa 27-0005 [Agenda Ready]: ZON26-00582 "RAI Flex Business Tech Park" 17.4± acres located at the northeast corner of S
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24275&GUID=804D79DD-1C78-445D-BA42-E56652030007
+  Mesa 27-0003 [Agenda Ready]: ZON26-00540 "East and Elliot" 10.2± acres located at the northeast corner of East Elliot R
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24273&GUID=408DF623-ACB3-4AED-A342-10923707DD4C
+  Mesa 27-0001 [Agenda Ready]: ZON24-00638 "Lofts at 121" 3.1± acres located at 121 and 129 North Beverly, approximately 
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24271&GUID=02ED7AE2-0E89-42ED-86AD-914A75FF2300
+  Mesa 26-1044 [Agenda Ready]: Planning and Zoning Board meeting held on October 28, 2026.
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24261&GUID=7B976DA2-890B-463F-9FC8-A666D59AFE2D
   Phoenix 26-2556 [Agenda Ready - Planning & Development Department]: ***ADDITIONAL INFORMATION (SEE ATTACHMENTS)*** Public Hearing and Ordinance Adoption - Rez
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36590&GUID=E1B4A255-3732-4FA8-A4B0-D7E13A5E48CC
   City of Maricopa  [Regular Agenda]: Public Hearing: The Planning and Zoning Commission shall discuss and take action on a requ
@@ -75,14 +83,6 @@ Generated 2026-12-22 12:45 MST | window 90d | 245 items
      https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
   Tempe PL260318 [Heard 2026-12-08]: F. Request a Use Permit to allow two (2) required parking spaces within the front yard set
      https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
-  Tempe PL260275 [Heard 2026-12-08]: E. Request a Use Permit to allow a tobacco retailer (hookah lounge) in the CSS zoning dist
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
-  Tempe PL260263 [Heard 2026-12-08]: D. Request a Use permit to allow two (2) required parking spaces within the front yard set
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
-  Tempe PL260250 [Heard 2026-12-08]: C. Request a Use Permit to allow two (2) required parking spaces within the front yard set
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
-  Tempe PL260248 [Heard 2026-12-08]: B. Request a Use Permit to allow two (2) required parking spaces within the front yard set
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
 
 === HEAT (6) ===
   Phoenix 26-2357 [Adopted]: Pre-Engineered Shade Structures and Fabric Contract - COOP-27-0441 - Request for Award (Or
@@ -98,7 +98,7 @@ Generated 2026-12-22 12:45 MST | window 90d | 245 items
   Tempe PL260157 [Heard 2026-10-27]: B. Request a Use Permit to allow an engineered shade structure over the driveway for TAYLO
      https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4061
 
-=== TRANSIT (60) ===
+=== TRANSIT (58) ===
   Phoenix 26-2416 [Adopted]: Grant of an Irrigation Easement to Salt River Project for the Arizona Department of Transp
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36450&GUID=71406623-8398-42F1-8BD6-42E5C4F337EE
   Phoenix 26-1695 [Adopted]: October 2026 Proposed Bus Service Improvements (Ordinance S-53136) - Districts 1, 2, 3, 5,
