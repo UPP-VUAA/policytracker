@@ -1,8 +1,24 @@
 VALLEY URBAN ACTION ALLIANCE / URBAN PHOENIX PROJECT — REGIONAL POLICY & ORDINANCE TRACKER
-Generated 2026-12-23 12:25 MST | window 90d | 245 items
+Generated 2026-12-24 12:20 MST | window 90d | 246 items
 
 
-=== HOUSING (177) ===
+=== HOUSING (182) ===
+  Phoenix 26-2723 [Agenda Ready - Planning & Development Department]: Public Hearing and Resolution Adoption - General Plan Amendment GPA-DV-DSTV-EST-LV-MV-NG-S
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36757&GUID=5E36BEC9-94ED-4EB9-A142-6ACEA03E6598
+  Phoenix 26-2721 [Agenda Ready - Planning & Development Department]: Amend City Code - Ordinance Adoption - Rezoning Application Z-139-26-1 - Approximately 950
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36755&GUID=2B028465-B812-41C1-872E-AD68E4EAC32F
+  Phoenix 26-2710 [Agenda Ready - Planning & Development Department]: Amend City Code - Ordinance Adoption - Rezoning Application Z-85-26-6 - Approximately 290 
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36744&GUID=8352D4C3-73B4-46D2-A29E-D51440F0D2FE
+  Phoenix 26-2707 [Agenda Ready - Planning & Development Department]: Amend City Code - Ordinance Adoption - Rezoning Application Z-SP-4-26-7 - Southwest Corner
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36741&GUID=524EDD32-B77C-415A-BC0E-467087937C50
+  Phoenix 26-2697 [Agenda Ready - Planning & Development Department]: Public Hearing and Ordinance Adoption - Rezoning Application Z-51-26-3 (Sweetwater Estate 
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36731&GUID=FBB47DE0-7085-41CC-B262-B972D03DABE0
+  Phoenix 26-2690 [Agenda Ready - Planning & Development Department]: Public Hearing and Ordinance Adoption - Rezoning Application Z-112-26-6 - Approximately 36
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36724&GUID=3661A21C-3883-4A57-8A86-0FA0D8538D62
+  Phoenix 26-2687 [Agenda Ready - Planning & Development Department]: Amend City Code - Ordinance Adoption - Rezoning Application PHO-1-26--Z-5-20-7- Approximat
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36721&GUID=2626D42E-8883-4374-AA26-A554F7DE8ECF
+  Phoenix 26-2684 [Agenda Ready - Street Transportation]: Salt River Project Land Use License - ST87600136 - 20th Street - Highland Avenue to Grand 
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36718&GUID=F98C7683-15FA-4779-8E82-EA6552A247EE
   Mesa 27-0005 [Agenda Ready]: ZON26-00582 "RAI Flex Business Tech Park" 17.4± acres located at the northeast corner of S
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24275&GUID=804D79DD-1C78-445D-BA42-E56652030007
   Mesa 27-0003 [Agenda Ready]: ZON26-00540 "East and Elliot" 10.2± acres located at the northeast corner of East Elliot R
@@ -67,22 +83,6 @@ Generated 2026-12-23 12:25 MST | window 90d | 245 items
      https://maricopa.legistar.com/LegislationDetail.aspx?ID=15567&GUID=651B0629-EA09-4823-8EE7-B0C11931C9E7
   Mesa PZ 26103 [Agenda Ready]: ZON26-00582. "RAI Flex Business Tech Park", 17.4± acres located at the northeast corner of
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24259&GUID=A886D32E-B2A1-4097-8727-05DF9BD2B1D6
-  Mesa PZ 26101 [Agenda Ready]: ZON26-00540. "East and Elliot", 10.2± acres located at the northeast corner of East Elliot
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24257&GUID=3F639FBF-66EC-4095-818F-125A42F5DD56
-  Mesa PZ 26098 [Agenda Ready]: ZON25-00475. “Golden Hills”, 27± acres located approximately 190± feet south of the southe
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24254&GUID=ABBABB87-14EA-42A2-967A-31FC4DA0AF3C
-  Mesa PZ 26097 [Agenda Ready]: GPA26-00884. “Golden Hills”, 27± acres located approximately 190± feet south of the southe
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24253&GUID=987C1185-0C2C-42DB-958B-08D861DAF1FA
-  Tempe PL260358 [Heard 2026-12-08]: J. Request a Use Permit to allow a massage establishment in the CSS zoning district for RO
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
-  Tempe PL260345 [Heard 2026-12-08]: I. Request a Use Permit to increase the maximum height of a wall within the required front
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
-  Tempe PL260344 [Heard 2026-12-08]: H. Request a Use Permit to increase the maximum height of a wall within the required front
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
-  Tempe PL260334 [Heard 2026-12-08]: G. Request a Use Permit to allow two (2) required parking spaces within the front yard set
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
-  Tempe PL260318 [Heard 2026-12-08]: F. Request a Use Permit to allow two (2) required parking spaces within the front yard set
-     https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4072
 
 === HEAT (6) ===
   Phoenix 26-2357 [Adopted]: Pre-Engineered Shade Structures and Fabric Contract - COOP-27-0441 - Request for Award (Or
@@ -98,7 +98,9 @@ Generated 2026-12-23 12:25 MST | window 90d | 245 items
   Tempe PL260157 [Heard 2026-10-27]: B. Request a Use Permit to allow an engineered shade structure over the driveway for TAYLO
      https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4061
 
-=== TRANSIT (58) ===
+=== TRANSIT (54) ===
+  Phoenix 26-2574 [Agenda Ready - Public Transit and Light Rail Department]: Bus and Dial-a-Ride Public Transportation Agency Safety Plan - Request for Approval - City
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36608&GUID=3180BB7B-A66F-49E7-B59A-5D7E6460EB9F
   Phoenix 26-2416 [Adopted]: Grant of an Irrigation Easement to Salt River Project for the Arizona Department of Transp
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36450&GUID=71406623-8398-42F1-8BD6-42E5C4F337EE
   Phoenix 26-1695 [Adopted]: October 2026 Proposed Bus Service Improvements (Ordinance S-53136) - Districts 1, 2, 3, 5,
@@ -184,8 +186,6 @@ This co
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=35773&GUID=E9C17DB6-7D1D-43B8-AC40-99004A2BDD25
   Phoenix 26-0511 [Adopted]: Intergovernmental Agreement with Maricopa County Department of Transportation for Loop 101
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=34547&GUID=3F62288D-5CEF-4ACE-B689-BADAD3A98D43
-  Phoenix 26-2228 [Agenda Ready]: Minutes of the Transportation, Infrastructure, and Planning Subcommittee Meeting
-     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36262&GUID=D19601FD-3CA7-4513-BAAB-7529EA6CED28
 
 === WALKABILITY (18) ===
   Tempe  [Heard 2026-12-17]: 6. Approve a one-year contract renewal with Graffiti Protective Coatings, Inc. for cleanin
