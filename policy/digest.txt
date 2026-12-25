@@ -1,5 +1,5 @@
 VALLEY URBAN ACTION ALLIANCE / URBAN PHOENIX PROJECT — REGIONAL POLICY & ORDINANCE TRACKER
-Generated 2026-12-24 12:20 MST | window 90d | 246 items
+Generated 2026-12-25 12:08 MST | window 90d | 247 items
 
 
 === HOUSING (182) ===
@@ -98,7 +98,9 @@ Generated 2026-12-24 12:20 MST | window 90d | 246 items
   Tempe PL260157 [Heard 2026-10-27]: B. Request a Use Permit to allow an engineered shade structure over the driveway for TAYLO
      https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4061
 
-=== TRANSIT (54) ===
+=== TRANSIT (55) ===
+  Phoenix 26-2716 [Agenda Ready - Public Transit and Light Rail Department]: North and South Transit Facilities Fixed Route Services RFP PTD26-004 - Request for Award 
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36750&GUID=4ABF81B9-01A5-4AEF-B0B2-5FCE128F55BD
   Phoenix 26-2574 [Agenda Ready - Public Transit and Light Rail Department]: Bus and Dial-a-Ride Public Transportation Agency Safety Plan - Request for Approval - City
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36608&GUID=3180BB7B-A66F-49E7-B59A-5D7E6460EB9F
   Phoenix 26-2416 [Adopted]: Grant of an Irrigation Easement to Salt River Project for the Arizona Department of Transp
@@ -184,8 +186,6 @@ This co
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=35792&GUID=678C78C5-387B-4766-A5D1-1F0F718B08DD
   Phoenix 26-1738 [Adopted]: Request Retroactive Authorization to Apply for Federal Funding for U.S. Department of Tran
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=35773&GUID=E9C17DB6-7D1D-43B8-AC40-99004A2BDD25
-  Phoenix 26-0511 [Adopted]: Intergovernmental Agreement with Maricopa County Department of Transportation for Loop 101
-     https://phoenix.legistar.com/LegislationDetail.aspx?ID=34547&GUID=3F62288D-5CEF-4ACE-B689-BADAD3A98D43
 
 === WALKABILITY (18) ===
   Tempe  [Heard 2026-12-17]: 6. Approve a one-year contract renewal with Graffiti Protective Coatings, Inc. for cleanin
