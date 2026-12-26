@@ -3302,5 +3302,24 @@
    "Phoenix",
    "Tempe"
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "total": 247,
+  "topics": {
+   "Housing": 182,
+   "Heat": 6,
+   "Transit": 55,
+   "Walkability": 18
+  },
+  "adopted": 75,
+  "failed": 0,
+  "cities": [
+   "Apache Junction",
+   "City of Maricopa",
+   "Mesa",
+   "Phoenix",
+   "Tempe"
+  ]
  }
 ]
