@@ -1,8 +1,16 @@
 VALLEY URBAN ACTION ALLIANCE / URBAN PHOENIX PROJECT — REGIONAL POLICY & ORDINANCE TRACKER
-Generated 2026-12-26 10:53 MST | window 90d | 247 items
+Generated 2026-12-27 11:18 MST | window 90d | 247 items
 
 
 === HOUSING (182) ===
+  Mesa 27-0005 [Agenda Ready]: ZON26-00582 "RAI Flex Business Tech Park" 17.4± acres located at the northeast corner of S
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24275&GUID=804D79DD-1C78-445D-BA42-E56652030007
+  Mesa 27-0003 [Agenda Ready]: ZON26-00540 "East and Elliot" 10.2± acres located at the northeast corner of East Elliot R
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24273&GUID=408DF623-ACB3-4AED-A342-10923707DD4C
+  Mesa 27-0001 [Agenda Ready]: ZON24-00638 "Lofts at 121" 3.1± acres located at 121 and 129 North Beverly, approximately 
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24271&GUID=02ED7AE2-0E89-42ED-86AD-914A75FF2300
+  Mesa 26-1044 [Agenda Ready]: Planning and Zoning Board meeting held on October 28, 2026.
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24261&GUID=7B976DA2-890B-463F-9FC8-A666D59AFE2D
   Phoenix 26-2723 [Agenda Ready - Planning & Development Department]: Public Hearing and Resolution Adoption - General Plan Amendment GPA-DV-DSTV-EST-LV-MV-NG-S
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36757&GUID=5E36BEC9-94ED-4EB9-A142-6ACEA03E6598
   Phoenix 26-2721 [Agenda Ready - Planning & Development Department]: Amend City Code - Ordinance Adoption - Rezoning Application Z-139-26-1 - Approximately 950
@@ -19,14 +27,6 @@ Generated 2026-12-26 10:53 MST | window 90d | 247 items
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36721&GUID=2626D42E-8883-4374-AA26-A554F7DE8ECF
   Phoenix 26-2684 [Agenda Ready - Street Transportation]: Salt River Project Land Use License - ST87600136 - 20th Street - Highland Avenue to Grand 
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36718&GUID=F98C7683-15FA-4779-8E82-EA6552A247EE
-  Mesa 27-0005 [Agenda Ready]: ZON26-00582 "RAI Flex Business Tech Park" 17.4± acres located at the northeast corner of S
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24275&GUID=804D79DD-1C78-445D-BA42-E56652030007
-  Mesa 27-0003 [Agenda Ready]: ZON26-00540 "East and Elliot" 10.2± acres located at the northeast corner of East Elliot R
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24273&GUID=408DF623-ACB3-4AED-A342-10923707DD4C
-  Mesa 27-0001 [Agenda Ready]: ZON24-00638 "Lofts at 121" 3.1± acres located at 121 and 129 North Beverly, approximately 
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24271&GUID=02ED7AE2-0E89-42ED-86AD-914A75FF2300
-  Mesa 26-1044 [Agenda Ready]: Planning and Zoning Board meeting held on October 28, 2026.
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24261&GUID=7B976DA2-890B-463F-9FC8-A666D59AFE2D
   Phoenix 26-2556 [Agenda Ready - Planning & Development Department]: ***ADDITIONAL INFORMATION (SEE ATTACHMENTS)*** Public Hearing and Ordinance Adoption - Rez
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36590&GUID=E1B4A255-3732-4FA8-A4B0-D7E13A5E48CC
   City of Maricopa  [Regular Agenda]: Public Hearing: The Planning and Zoning Commission shall discuss and take action on a requ

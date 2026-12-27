@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T10:53:50.087701-07:00",
+  "generated": "2026-12-27T11:18:32.217303-07:00",
   "window_days": 90,
   "count": 247,
   "cities_live": [
@@ -10,6 +10,98 @@
     "City of Maricopa"
   ],
   "items": [
+    {
+      "city": "Mesa",
+      "county": "Maricopa",
+      "topics": [
+        "Housing"
+      ],
+      "file": "27-0005",
+      "type": "Ordinance",
+      "status": "Agenda Ready",
+      "title": "ZON26-00582 \"RAI Flex Business Tech Park\" 17.4\u00b1 acres located at the northeast corner of South Sossaman Road and East Elliot Road. Rezone from Limited Commercial (LC) to Light Industrial with a Planned Area Development Overlay (LI-PAD) and Development Plan Review. This request will allow for an approximately 235,394\u00b1 square foot industrial business park. Sossaman and Elliot LLC, owner; Adam Baugh, Withey Morris Baugh, applicant. (District 6)\r\n\r\nStaff Recommendation: Approval with conditions\r\nP&Z Board Recommendation: Approval with conditions (Vote: 7-0)",
+      "intro": "2026-12-14",
+      "agenda": "2027-01-11",
+      "enacted": "",
+      "last_modified": "2026-12-27",
+      "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24275&GUID=804D79DD-1C78-445D-BA42-E56652030007",
+      "source": "Legistar",
+      "_action_days": null,
+      "_new": false,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 0
+    },
+    {
+      "city": "Mesa",
+      "county": "Maricopa",
+      "topics": [
+        "Housing"
+      ],
+      "file": "27-0003",
+      "type": "Ordinance",
+      "status": "Agenda Ready",
+      "title": "ZON26-00540 \"East and Elliot\" 10.2\u00b1 acres located at the northeast corner of East Elliot Road and South 80th Street. Rezone from Neighborhood Commercial (NC) and Light Industrial (LI) to Limited Commercial with a Planned Area Development Overlay (LC-PAD), Council Use Permit, and Development Plan Review. This request will allow for a mixed-use development containing approximately 5,186\u00b1 square feet of commercial area and 300 multiple residence units. Alex McMillan, Christina McMillan, owners; Etal/ Ray Law Firm, applicant. (District 6)\r\n\r\nStaff Recommendation: Approval with conditions\r\nP&Z Board Recommendation: Approval with conditions (Vote:7-0)",
+      "intro": "2026-12-14",
+      "agenda": "2027-01-11",
+      "enacted": "",
+      "last_modified": "2026-12-27",
+      "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24273&GUID=408DF623-ACB3-4AED-A342-10923707DD4C",
+      "source": "Legistar",
+      "_action_days": null,
+      "_new": false,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 1
+    },
+    {
+      "city": "Mesa",
+      "county": "Maricopa",
+      "topics": [
+        "Housing"
+      ],
+      "file": "27-0001",
+      "type": "Ordinance",
+      "status": "Agenda Ready",
+      "title": "ZON24-00638 \"Lofts at 121\" 3.1\u00b1 acres located at 121 and 129 North Beverly, approximately 880\u00b1 feet north of the northeast corner of East Main Street and North Beverly. Rezone from Single Residence-6 (RS-6) to Multiple Residence-3 with a Planned Area Development Overlay (RM-3-PAD) and Site Plan Review. This request will allow for a 61-lot, attached Single Residence development. Lofts at 121 LLC, owner; Tim Boyle, Atmosphere Architects, applicant. (District 4)  \r\n\r\nStaff Recommendation: Approval with conditions\r\nP&Z Board Recommendation: Approval with conditions (Vote: 7-0)",
+      "intro": "2026-12-14",
+      "agenda": "2027-01-11",
+      "enacted": "",
+      "last_modified": "2026-12-27",
+      "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24271&GUID=02ED7AE2-0E89-42ED-86AD-914A75FF2300",
+      "source": "Legistar",
+      "_action_days": null,
+      "_new": false,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 2
+    },
+    {
+      "city": "Mesa",
+      "county": "Maricopa",
+      "topics": [
+        "Housing"
+      ],
+      "file": "26-1044",
+      "type": "Minutes",
+      "status": "Agenda Ready",
+      "title": "Planning and Zoning Board meeting held on October 28, 2026.",
+      "intro": "2026-11-30",
+      "agenda": "2027-01-11",
+      "enacted": "",
+      "last_modified": "2026-12-27",
+      "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24261&GUID=7B976DA2-890B-463F-9FC8-A666D59AFE2D",
+      "source": "Legistar",
+      "_action_days": null,
+      "_new": false,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 3
+    },
     {
       "city": "Phoenix",
       "county": "Maricopa",
@@ -26,12 +118,12 @@
       "last_modified": "2026-12-24",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36757&GUID=5E36BEC9-94ED-4EB9-A142-6ACEA03E6598",
       "source": "Legistar",
-      "_action_days": 11,
+      "_action_days": 10,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 0
+      "_uid": 4
     },
     {
       "city": "Phoenix",
@@ -49,12 +141,12 @@
       "last_modified": "2026-12-24",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36755&GUID=2B028465-B812-41C1-872E-AD68E4EAC32F",
       "source": "Legistar",
-      "_action_days": 11,
+      "_action_days": 10,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 1
+      "_uid": 5
     },
     {
       "city": "Phoenix",
@@ -72,12 +164,12 @@
       "last_modified": "2026-12-24",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36750&GUID=4ABF81B9-01A5-4AEF-B0B2-5FCE128F55BD",
       "source": "Legistar",
-      "_action_days": 11,
+      "_action_days": 10,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 2
+      "_uid": 6
     },
     {
       "city": "Phoenix",
@@ -95,12 +187,12 @@
       "last_modified": "2026-12-24",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36744&GUID=8352D4C3-73B4-46D2-A29E-D51440F0D2FE",
       "source": "Legistar",
-      "_action_days": 11,
+      "_action_days": 10,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 3
+      "_uid": 7
     },
     {
       "city": "Phoenix",
@@ -123,7 +215,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 4
+      "_uid": 8
     },
     {
       "city": "Phoenix",
@@ -141,12 +233,12 @@
       "last_modified": "2026-12-24",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36731&GUID=FBB47DE0-7085-41CC-B262-B972D03DABE0",
       "source": "Legistar",
-      "_action_days": 11,
+      "_action_days": 10,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 5
+      "_uid": 9
     },
     {
       "city": "Phoenix",
@@ -164,12 +256,12 @@
       "last_modified": "2026-12-24",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36724&GUID=3661A21C-3883-4A57-8A86-0FA0D8538D62",
       "source": "Legistar",
-      "_action_days": 11,
+      "_action_days": 10,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 6
+      "_uid": 10
     },
     {
       "city": "Phoenix",
@@ -187,12 +279,12 @@
       "last_modified": "2026-12-24",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36721&GUID=2626D42E-8883-4374-AA26-A554F7DE8ECF",
       "source": "Legistar",
-      "_action_days": 11,
+      "_action_days": 10,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 7
+      "_uid": 11
     },
     {
       "city": "Phoenix",
@@ -210,12 +302,12 @@
       "last_modified": "2026-12-24",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36718&GUID=F98C7683-15FA-4779-8E82-EA6552A247EE",
       "source": "Legistar",
-      "_action_days": 11,
+      "_action_days": 10,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 8
+      "_uid": 12
     },
     {
       "city": "Phoenix",
@@ -233,99 +325,7 @@
       "last_modified": "2026-12-24",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36608&GUID=3180BB7B-A66F-49E7-B59A-5D7E6460EB9F",
       "source": "Legistar",
-      "_action_days": 11,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 9
-    },
-    {
-      "city": "Mesa",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "27-0005",
-      "type": "Ordinance",
-      "status": "Agenda Ready",
-      "title": "ZON26-00582 \"RAI Flex Business Tech Park\" 17.4\u00b1 acres located at the northeast corner of South Sossaman Road and East Elliot Road. Rezone from Limited Commercial (LC) to Light Industrial with a Planned Area Development Overlay (LI-PAD) and Development Plan Review. This request will allow for an approximately 235,394\u00b1 square foot industrial business park. Sossaman and Elliot LLC, owner; Adam Baugh, Withey Morris Baugh, applicant. (District 6)\r\n\r\nStaff Recommendation: Approval with conditions\r\nP&Z Board Recommendation: Approval with conditions (Vote: 7-0)",
-      "intro": "2026-12-14",
-      "agenda": "2027-01-11",
-      "enacted": "",
-      "last_modified": "2026-12-23",
-      "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24275&GUID=804D79DD-1C78-445D-BA42-E56652030007",
-      "source": "Legistar",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 10
-    },
-    {
-      "city": "Mesa",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "27-0003",
-      "type": "Ordinance",
-      "status": "Agenda Ready",
-      "title": "ZON26-00540 \"East and Elliot\" 10.2\u00b1 acres located at the northeast corner of East Elliot Road and South 80th Street. Rezone from Neighborhood Commercial (NC) and Light Industrial (LI) to Limited Commercial with a Planned Area Development Overlay (LC-PAD), Council Use Permit, and Development Plan Review. This request will allow for a mixed-use development containing approximately 5,186\u00b1 square feet of commercial area and 300 multiple residence units. Alex McMillan, Christina McMillan, owners; Etal/ Ray Law Firm, applicant. (District 6)\r\n\r\nStaff Recommendation: Approval with conditions\r\nP&Z Board Recommendation: Approval with conditions (Vote:7-0)",
-      "intro": "2026-12-14",
-      "agenda": "2027-01-11",
-      "enacted": "",
-      "last_modified": "2026-12-23",
-      "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24273&GUID=408DF623-ACB3-4AED-A342-10923707DD4C",
-      "source": "Legistar",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 11
-    },
-    {
-      "city": "Mesa",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "27-0001",
-      "type": "Ordinance",
-      "status": "Agenda Ready",
-      "title": "ZON24-00638 \"Lofts at 121\" 3.1\u00b1 acres located at 121 and 129 North Beverly, approximately 880\u00b1 feet north of the northeast corner of East Main Street and North Beverly. Rezone from Single Residence-6 (RS-6) to Multiple Residence-3 with a Planned Area Development Overlay (RM-3-PAD) and Site Plan Review. This request will allow for a 61-lot, attached Single Residence development. Lofts at 121 LLC, owner; Tim Boyle, Atmosphere Architects, applicant. (District 4)  \r\n\r\nStaff Recommendation: Approval with conditions\r\nP&Z Board Recommendation: Approval with conditions (Vote: 7-0)",
-      "intro": "2026-12-14",
-      "agenda": "2027-01-11",
-      "enacted": "",
-      "last_modified": "2026-12-23",
-      "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24271&GUID=02ED7AE2-0E89-42ED-86AD-914A75FF2300",
-      "source": "Legistar",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 12
-    },
-    {
-      "city": "Mesa",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-1044",
-      "type": "Minutes",
-      "status": "Agenda Ready",
-      "title": "Planning and Zoning Board meeting held on October 28, 2026.",
-      "intro": "2026-11-30",
-      "agenda": "2027-01-11",
-      "enacted": "",
-      "last_modified": "2026-12-22",
-      "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24261&GUID=7B976DA2-890B-463F-9FC8-A666D59AFE2D",
-      "source": "Legistar",
-      "_action_days": null,
+      "_action_days": 10,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
