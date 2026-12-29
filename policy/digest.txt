@@ -1,12 +1,14 @@
 VALLEY URBAN ACTION ALLIANCE / URBAN PHOENIX PROJECT — REGIONAL POLICY & ORDINANCE TRACKER
-Generated 2026-12-28 16:08 MST | window 90d | 246 items
+Generated 2026-12-29 13:34 MST | window 90d | 243 items
 
 
-=== HOUSING (181) ===
+=== HOUSING (178) ===
   Mesa 27-0005 [Agenda Ready]: ZON26-00582 "RAI Flex Business Tech Park" 17.4± acres located at the northeast corner of S
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24275&GUID=804D79DD-1C78-445D-BA42-E56652030007
   Mesa 27-0003 [Agenda Ready]: ZON26-00540 "East and Elliot" 10.2± acres located at the northeast corner of East Elliot R
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24273&GUID=408DF623-ACB3-4AED-A342-10923707DD4C
+  Mesa 26-1044 [Agenda Ready]: Planning and Zoning Board meeting held on October 28, 2026.
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24261&GUID=7B976DA2-890B-463F-9FC8-A666D59AFE2D
   Mesa 27-0001 [Agenda Ready]: ZON24-00638 "Lofts at 121" 3.1± acres located at 121 and 129 North Beverly, approximately 
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24271&GUID=02ED7AE2-0E89-42ED-86AD-914A75FF2300
   Phoenix 26-2723 [Agenda Ready - Planning & Development Department]: Public Hearing and Resolution Adoption - General Plan Amendment GPA-DV-DSTV-EST-LV-MV-NG-S
@@ -27,8 +29,6 @@ Generated 2026-12-28 16:08 MST | window 90d | 246 items
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36718&GUID=F98C7683-15FA-4779-8E82-EA6552A247EE
   Mesa 26-0988 [Agenda Ready]: ZON26-00379 “Culdesac Mesa (FKA Site 17)” 24.3 acres located approximately 230± feet west 
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24205&GUID=CB3BE902-54D7-4DD8-9891-4C67FAB6A200
-  Mesa 26-1044 [Agenda Ready]: Planning and Zoning Board meeting held on October 28, 2026.
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24261&GUID=7B976DA2-890B-463F-9FC8-A666D59AFE2D
   Phoenix 26-2707 [Agenda Ready - Planning & Development Department]: Amend City Code - Ordinance Adoption - Rezoning Application Z-SP-4-26-7 - Southwest Corner
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36741&GUID=524EDD32-B77C-415A-BC0E-467087937C50
   Phoenix 26-2556 [Agenda Ready - Planning & Development Department]: ***ADDITIONAL INFORMATION (SEE ATTACHMENTS)*** Public Hearing and Ordinance Adoption - Rez

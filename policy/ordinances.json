@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-28T16:08:15.267987-07:00",
+  "generated": "2026-12-29T13:34:16.268524-07:00",
   "window_days": 90,
-  "count": 246,
+  "count": 243,
   "cities_live": [
     "Phoenix",
     "Mesa",
@@ -19,14 +19,14 @@
       "file": "27-0005",
       "type": "Ordinance",
       "status": "Agenda Ready",
-      "title": "ZON26-00582 \"RAI Flex Business Tech Park\" 17.4\u00b1 acres located at the northeast corner of South Sossaman Road and East Elliot Road. Rezone from Limited Commercial (LC) to Light Industrial with a Planned Area Development Overlay (LI-PAD) and Development Plan Review. This request will allow for an approximately 235,394\u00b1 square foot industrial business park. Sossaman and Elliot LLC, owner; Adam Baugh, Withey Morris Baugh, applicant. (District 6)\r\n\r\nStaff Recommendation: Approval with conditions\r\nP&Z Board Recommendation: Approval with conditions (Vote: 7-0)",
+      "title": "ZON26-00582 \"RAI Flex Business Tech Park\" 17.4\u00b1 acres located at the northeast corner of South Sossaman Road and East Elliot Road. Rezone from Limited Commercial (LC) to Light Industrial with a Planned Area Development Overlay (LI-PAD) and Development Plan Review. This request will allow for an approximately 235,394\u00b1 square foot industrial business park. Sossaman and Elliot LLC, owner; Adam Baugh, Withey Morris Baugh, applicant. (District 6)\n \nStaff Recommendation: Approval with conditions\nP&Z Board Recommendation: Approval with conditions (Vote: 7-0)",
       "intro": "2026-12-14",
       "agenda": "2027-01-11",
       "enacted": "",
-      "last_modified": "2026-12-28",
+      "last_modified": "2026-12-29",
       "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24275&GUID=804D79DD-1C78-445D-BA42-E56652030007",
       "source": "Legistar",
-      "_action_days": 14,
+      "_action_days": 13,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
@@ -42,19 +42,42 @@
       "file": "27-0003",
       "type": "Ordinance",
       "status": "Agenda Ready",
-      "title": "ZON26-00540 \"East and Elliot\" 10.2\u00b1 acres located at the northeast corner of East Elliot Road and South 80th Street. Rezone from Neighborhood Commercial (NC) and Light Industrial (LI) to Limited Commercial with a Planned Area Development Overlay (LC-PAD), Council Use Permit, and Development Plan Review. This request will allow for a mixed-use development containing approximately 5,186\u00b1 square feet of commercial area and 300 multiple residence units. Alex McMillan, Christina McMillan, owners; Etal/ Ray Law Firm, applicant. (District 6)\r\n\r\nStaff Recommendation: Approval with conditions\r\nP&Z Board Recommendation: Approval with conditions (Vote:7-0)",
+      "title": "ZON26-00540 \"East and Elliot\" 10.2\u00b1 acres located at the northeast corner of East Elliot Road and South 80th Street. Rezone from Neighborhood Commercial (NC) and Light Industrial (LI) to Limited Commercial with a Planned Area Development Overlay (LC-PAD), Council Use Permit, and Development Plan Review. This request will allow for a mixed-use development containing approximately 5,186\u00b1 square feet of commercial area and 300 multiple residence units. Alex McMillan, Christina McMillan, owners; Etal/ Ray Law Firm, applicant. (District 6)\n \nStaff Recommendation: Approval with conditions\nP&Z Board Recommendation: Approval with conditions (Vote:7-0)",
       "intro": "2026-12-14",
       "agenda": "2027-01-11",
       "enacted": "",
-      "last_modified": "2026-12-28",
+      "last_modified": "2026-12-29",
       "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24273&GUID=408DF623-ACB3-4AED-A342-10923707DD4C",
       "source": "Legistar",
-      "_action_days": 14,
+      "_action_days": 13,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
       "_uid": 1
+    },
+    {
+      "city": "Mesa",
+      "county": "Maricopa",
+      "topics": [
+        "Housing"
+      ],
+      "file": "26-1044",
+      "type": "Minutes",
+      "status": "Agenda Ready",
+      "title": "Planning and Zoning Board meeting held on October 28, 2026.",
+      "intro": "2026-11-30",
+      "agenda": "2027-01-11",
+      "enacted": "",
+      "last_modified": "2026-12-29",
+      "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24261&GUID=7B976DA2-890B-463F-9FC8-A666D59AFE2D",
+      "source": "Legistar",
+      "_action_days": 13,
+      "_new": false,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 2
     },
     {
       "city": "Mesa",
@@ -72,12 +95,12 @@
       "last_modified": "2026-12-28",
       "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24271&GUID=02ED7AE2-0E89-42ED-86AD-914A75FF2300",
       "source": "Legistar",
-      "_action_days": 14,
+      "_action_days": 13,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 2
+      "_uid": 3
     },
     {
       "city": "Phoenix",
@@ -95,12 +118,12 @@
       "last_modified": "2026-12-28",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36757&GUID=5E36BEC9-94ED-4EB9-A142-6ACEA03E6598",
       "source": "Legistar",
-      "_action_days": 9,
+      "_action_days": 8,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 3
+      "_uid": 4
     },
     {
       "city": "Phoenix",
@@ -118,12 +141,12 @@
       "last_modified": "2026-12-28",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36755&GUID=2B028465-B812-41C1-872E-AD68E4EAC32F",
       "source": "Legistar",
-      "_action_days": 9,
+      "_action_days": 8,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 4
+      "_uid": 5
     },
     {
       "city": "Phoenix",
@@ -141,12 +164,12 @@
       "last_modified": "2026-12-28",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36752&GUID=E40E468C-7206-43A1-8485-E8BCB6507CAC",
       "source": "Legistar",
-      "_action_days": 9,
-      "_new": true,
+      "_action_days": 8,
+      "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 5
+      "_uid": 6
     },
     {
       "city": "Phoenix",
@@ -165,12 +188,12 @@
       "last_modified": "2026-12-28",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36751&GUID=2B9A2533-0FDA-42DB-BA6F-A760D499C30F",
       "source": "Legistar",
-      "_action_days": 9,
-      "_new": true,
+      "_action_days": 8,
+      "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 6
+      "_uid": 7
     },
     {
       "city": "Phoenix",
@@ -188,12 +211,12 @@
       "last_modified": "2026-12-28",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36750&GUID=4ABF81B9-01A5-4AEF-B0B2-5FCE128F55BD",
       "source": "Legistar",
-      "_action_days": 9,
+      "_action_days": 8,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 7
+      "_uid": 8
     },
     {
       "city": "Phoenix",
@@ -211,12 +234,12 @@
       "last_modified": "2026-12-28",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36744&GUID=8352D4C3-73B4-46D2-A29E-D51440F0D2FE",
       "source": "Legistar",
-      "_action_days": 9,
+      "_action_days": 8,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 8
+      "_uid": 9
     },
     {
       "city": "Phoenix",
@@ -234,12 +257,12 @@
       "last_modified": "2026-12-28",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36731&GUID=FBB47DE0-7085-41CC-B262-B972D03DABE0",
       "source": "Legistar",
-      "_action_days": 9,
+      "_action_days": 8,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 9
+      "_uid": 10
     },
     {
       "city": "Phoenix",
@@ -257,12 +280,12 @@
       "last_modified": "2026-12-28",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36724&GUID=3661A21C-3883-4A57-8A86-0FA0D8538D62",
       "source": "Legistar",
-      "_action_days": 9,
+      "_action_days": 8,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 10
+      "_uid": 11
     },
     {
       "city": "Phoenix",
@@ -280,12 +303,12 @@
       "last_modified": "2026-12-28",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36721&GUID=2626D42E-8883-4374-AA26-A554F7DE8ECF",
       "source": "Legistar",
-      "_action_days": 9,
+      "_action_days": 8,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 11
+      "_uid": 12
     },
     {
       "city": "Phoenix",
@@ -303,12 +326,12 @@
       "last_modified": "2026-12-28",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36718&GUID=F98C7683-15FA-4779-8E82-EA6552A247EE",
       "source": "Legistar",
-      "_action_days": 9,
+      "_action_days": 8,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 12
+      "_uid": 13
     },
     {
       "city": "Mesa",
@@ -329,29 +352,6 @@
       "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24205&GUID=CB3BE902-54D7-4DD8-9891-4C67FAB6A200",
       "source": "Legistar",
       "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 13
-    },
-    {
-      "city": "Mesa",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-1044",
-      "type": "Minutes",
-      "status": "Agenda Ready",
-      "title": "Planning and Zoning Board meeting held on October 28, 2026.",
-      "intro": "2026-11-30",
-      "agenda": "2027-01-11",
-      "enacted": "",
-      "last_modified": "2026-12-27",
-      "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24261&GUID=7B976DA2-890B-463F-9FC8-A666D59AFE2D",
-      "source": "Legistar",
-      "_action_days": 14,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
@@ -397,7 +397,7 @@
       "last_modified": "2026-12-24",
       "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36608&GUID=3180BB7B-A66F-49E7-B59A-5D7E6460EB9F",
       "source": "Legistar",
-      "_action_days": 9,
+      "_action_days": 8,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
@@ -4622,29 +4622,6 @@
       "_uid": 199
     },
     {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-1573",
-      "type": "Resolution",
-      "status": "Adopted",
-      "title": "***ITEM REVISED (SEE ATTACHED MEMO)*** Public Hearing and Resolution Adoption - General Plan Amendment GPA-CC-SM-1-26-7-8 (Rio Salado District Policy Plan) - Area Generally Bounded by Interstate 17 on the North, 32nd Street on the East, Broadway Road on the South, and 19th Avenue on the West (Resolution 22400) - Districts 7 and 8",
-      "intro": "2026-07-21",
-      "agenda": "2026-10-21",
-      "enacted": "",
-      "last_modified": "2026-10-23",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35608&GUID=D4C62F21-D34A-4124-8B44-BE867962475D",
-      "source": "Legistar",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 200
-    },
-    {
       "city": "Mesa",
       "county": "Maricopa",
       "topics": [
@@ -4665,7 +4642,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 201
+      "_uid": 200
     },
     {
       "city": "Mesa",
@@ -4688,7 +4665,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 202
+      "_uid": 201
     },
     {
       "city": "Mesa",
@@ -4711,7 +4688,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 203
+      "_uid": 202
     },
     {
       "city": "Mesa",
@@ -4734,7 +4711,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 204
+      "_uid": 203
     },
     {
       "city": "City of Maricopa",
@@ -4757,53 +4734,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 205
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-1901",
-      "type": "Ordinance-G",
-      "status": "Continued",
-      "title": "***CONTINUED FROM AUGUST 26, 2026 *** Amend City Code - Official Supplementary Zoning Map 1309 (Ordinance G-7533) - District 5",
-      "intro": "2026-08-27",
-      "agenda": "2026-10-21",
-      "enacted": "",
-      "last_modified": "2026-10-22",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35936&GUID=B0E991FD-CC55-47A7-A3D1-85C2469FC503",
-      "source": "Legistar",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 206
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-1575",
-      "type": "Resolution",
-      "status": "Adopted",
-      "title": "Public Hearing and Resolution Adoption - General Plan Amendment GPA-CC-SM-2-26-7-8 - Area Generally Bounded by Interstate 17 on the North, 32nd Street on the East, Broadway Road on the South, and 19th Avenue on the West (Resolution 22401) - Districts 7 and 8",
-      "intro": "2026-07-21",
-      "agenda": "2026-10-21",
-      "enacted": "",
-      "last_modified": "2026-10-22",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35610&GUID=8795F2F3-B682-4CE4-8D7C-C3374B3F2A90",
-      "source": "Legistar",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 207
+      "_uid": 204
     },
     {
       "city": "Mesa",
@@ -4826,7 +4757,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 208
+      "_uid": 205
     },
     {
       "city": "Apache Junction",
@@ -4849,7 +4780,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 209
+      "_uid": 206
     },
     {
       "city": "Mesa",
@@ -4872,7 +4803,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 210
+      "_uid": 207
     },
     {
       "city": "Tempe",
@@ -4896,7 +4827,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 211
+      "_uid": 208
     },
     {
       "city": "Tempe",
@@ -4919,7 +4850,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 212
+      "_uid": 209
     },
     {
       "city": "Tempe",
@@ -4942,7 +4873,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 213
+      "_uid": 210
     },
     {
       "city": "Tempe",
@@ -4965,7 +4896,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 214
+      "_uid": 211
     },
     {
       "city": "Tempe",
@@ -4988,7 +4919,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 215
+      "_uid": 212
     },
     {
       "city": "Tempe",
@@ -5011,7 +4942,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 216
+      "_uid": 213
     },
     {
       "city": "Tempe",
@@ -5034,7 +4965,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 217
+      "_uid": 214
     },
     {
       "city": "Tempe",
@@ -5057,7 +4988,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 218
+      "_uid": 215
     },
     {
       "city": "City of Maricopa",
@@ -5080,7 +5011,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 219
+      "_uid": 216
     },
     {
       "city": "City of Maricopa",
@@ -5103,7 +5034,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 220
+      "_uid": 217
     },
     {
       "city": "City of Maricopa",
@@ -5126,7 +5057,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 221
+      "_uid": 218
     },
     {
       "city": "Tempe",
@@ -5149,7 +5080,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 222
+      "_uid": 219
     },
     {
       "city": "Tempe",
@@ -5172,7 +5103,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 223
+      "_uid": 220
     },
     {
       "city": "Tempe",
@@ -5195,7 +5126,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 224
+      "_uid": 221
     },
     {
       "city": "Apache Junction",
@@ -5218,7 +5149,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 225
+      "_uid": 222
     },
     {
       "city": "Mesa",
@@ -5241,7 +5172,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 226
+      "_uid": 223
     },
     {
       "city": "Mesa",
@@ -5265,7 +5196,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 227
+      "_uid": 224
     },
     {
       "city": "Mesa",
@@ -5289,7 +5220,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 228
+      "_uid": 225
     },
     {
       "city": "Mesa",
@@ -5312,7 +5243,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 229
+      "_uid": 226
     },
     {
       "city": "Tempe",
@@ -5335,7 +5266,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 230
+      "_uid": 227
     },
     {
       "city": "City of Maricopa",
@@ -5358,7 +5289,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 231
+      "_uid": 228
     },
     {
       "city": "City of Maricopa",
@@ -5381,7 +5312,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 232
+      "_uid": 229
     },
     {
       "city": "Mesa",
@@ -5404,7 +5335,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 233
+      "_uid": 230
     },
     {
       "city": "Mesa",
@@ -5427,7 +5358,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 234
+      "_uid": 231
     },
     {
       "city": "Mesa",
@@ -5450,7 +5381,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 235
+      "_uid": 232
     },
     {
       "city": "Mesa",
@@ -5473,7 +5404,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 236
+      "_uid": 233
     },
     {
       "city": "Mesa",
@@ -5496,7 +5427,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 237
+      "_uid": 234
     },
     {
       "city": "Apache Junction",
@@ -5519,7 +5450,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 238
+      "_uid": 235
     },
     {
       "city": "Mesa",
@@ -5542,7 +5473,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 239
+      "_uid": 236
     },
     {
       "city": "Mesa",
@@ -5565,7 +5496,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 240
+      "_uid": 237
     },
     {
       "city": "Apache Junction",
@@ -5588,7 +5519,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 241
+      "_uid": 238
     },
     {
       "city": "Mesa",
@@ -5611,7 +5542,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 242
+      "_uid": 239
     },
     {
       "city": "City of Maricopa",
@@ -5635,7 +5566,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 243
+      "_uid": 240
     },
     {
       "city": "Mesa",
@@ -5658,7 +5589,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 244
+      "_uid": 241
     },
     {
       "city": "Mesa",
@@ -5681,7 +5612,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 245
+      "_uid": 242
     }
   ]
 }
