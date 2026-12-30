@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-29T13:34:16.268524-07:00",
+  "generated": "2026-12-30T16:30:59.494494-07:00",
   "window_days": 90,
-  "count": 243,
+  "count": 233,
   "cities_live": [
     "Phoenix",
     "Mesa",
@@ -16,6 +16,75 @@
       "topics": [
         "Housing"
       ],
+      "file": "ADJ 27002",
+      "type": "ADJ Action",
+      "status": "Agenda Ready",
+      "title": "BOA26-00641. \"6459 East Menlo St,\" 0.2\u00b1 acres located at 6459 East Menlo Street. Variance. This request will allow a detached accessory structure to be located within six feet of the primary dwelling and allow a detached accessory structure to be located within the required side yard setback. (District 5)\r\n\r\nStaff Planner: Emily Johnson\r\nRecommendation: Denial",
+      "intro": "2026-12-28",
+      "agenda": "2027-01-06",
+      "enacted": "",
+      "last_modified": "2026-12-30",
+      "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24349&GUID=CBAF3E4B-5C0C-420E-8D3C-37C32BE08C47",
+      "source": "Legistar",
+      "_action_days": 7,
+      "_new": true,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 0
+    },
+    {
+      "city": "Mesa",
+      "county": "Maricopa",
+      "topics": [
+        "Housing"
+      ],
+      "file": "ADJ 27001",
+      "type": "ADJ Action",
+      "status": "Agenda Ready",
+      "title": "BOA26-00410. \"1147 N Diane St,\" 0.27\u00b1 acres located at 1147 North Diane Street. Variance. This request will allow a detached accessory structure to be located within 6 feet of the primary dwelling and allow a detached accessory structure to be located within the required side yard setback. (District 1)\r\n\r\nStaff Planner: Tulili Tuiteleleapaga-Howard\r\nRecommendation: Denial",
+      "intro": "2026-12-28",
+      "agenda": "2027-01-06",
+      "enacted": "",
+      "last_modified": "2026-12-30",
+      "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24348&GUID=9126ABB6-3C14-46C4-8EBD-CEB1A4883CBD",
+      "source": "Legistar",
+      "_action_days": 7,
+      "_new": true,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 1
+    },
+    {
+      "city": "Mesa",
+      "county": "Maricopa",
+      "topics": [
+        "Housing"
+      ],
+      "file": "ADJ 27000",
+      "type": "ADJ Action",
+      "status": "Agenda Ready",
+      "title": "BOA24-00763. \"542 S. Horne,\" 0.3\u00b1 acres located at 542 South Horne. Development Incentive Permit (DIP). This request will allow for the development of two residential units. (District 4)\r\n\r\nStaff Planner: Jennifer Merrill\r\nRecommendation: Approval with Conditions",
+      "intro": "2026-12-28",
+      "agenda": "2027-01-06",
+      "enacted": "",
+      "last_modified": "2026-12-30",
+      "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24347&GUID=2AEEF247-485C-4965-8603-E3404BDE8446",
+      "source": "Legistar",
+      "_action_days": 7,
+      "_new": true,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 2
+    },
+    {
+      "city": "Mesa",
+      "county": "Maricopa",
+      "topics": [
+        "Housing"
+      ],
       "file": "27-0005",
       "type": "Ordinance",
       "status": "Agenda Ready",
@@ -23,15 +92,15 @@
       "intro": "2026-12-14",
       "agenda": "2027-01-11",
       "enacted": "",
-      "last_modified": "2026-12-29",
+      "last_modified": "2026-12-30",
       "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24275&GUID=804D79DD-1C78-445D-BA42-E56652030007",
       "source": "Legistar",
-      "_action_days": 13,
+      "_action_days": 12,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 0
+      "_uid": 3
     },
     {
       "city": "Mesa",
@@ -46,15 +115,361 @@
       "intro": "2026-12-14",
       "agenda": "2027-01-11",
       "enacted": "",
-      "last_modified": "2026-12-29",
+      "last_modified": "2026-12-30",
       "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24273&GUID=408DF623-ACB3-4AED-A342-10923707DD4C",
       "source": "Legistar",
-      "_action_days": 13,
+      "_action_days": 12,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 1
+      "_uid": 4
+    },
+    {
+      "city": "Mesa",
+      "county": "Maricopa",
+      "topics": [
+        "Housing"
+      ],
+      "file": "27-0001",
+      "type": "Ordinance",
+      "status": "Agenda Ready",
+      "title": "ZON24-00638 \"Lofts at 121\" 3.1\u00b1 acres located at 121 and 129 North Beverly, approximately 880\u00b1 feet north of the northeast corner of East Main Street and North Beverly. Rezone from Single Residence-6 (RS-6) to Multiple Residence-3 with a Planned Area Development Overlay (RM-3-PAD) and Site Plan Review. This request will allow for a 61-lot, attached Single Residence development. Lofts at 121 LLC, owner; Tim Boyle, Atmosphere Architects, applicant. (District 4)  \r\n\r\nStaff Recommendation: Approval with conditions\r\nP&Z Board Recommendation: Approval with conditions (Vote: 7-0)",
+      "intro": "2026-12-14",
+      "agenda": "2027-01-11",
+      "enacted": "",
+      "last_modified": "2026-12-30",
+      "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24271&GUID=02ED7AE2-0E89-42ED-86AD-914A75FF2300",
+      "source": "Legistar",
+      "_action_days": 12,
+      "_new": false,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 5
+    },
+    {
+      "city": "Phoenix",
+      "county": "Maricopa",
+      "topics": [
+        "Housing"
+      ],
+      "file": "26-2723",
+      "type": "Resolution",
+      "status": "Agenda Ready - Planning & Development Department",
+      "title": "Public Hearing and Resolution Adoption - General Plan Amendment GPA-DV-DSTV-EST-LV-MV-NG-SM-1-26-1-2-3-5-7-8 - Street Alignments in the Deer Valley, Desert View, Estrella, Laveen, Maryvale, North Gateway, and South Mountain Villages (Resolution 22421) - Districts 1, 2, 3, 5, 7 & 8",
+      "intro": "2026-12-10",
+      "agenda": "2027-01-06",
+      "enacted": "",
+      "last_modified": "2026-12-30",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36757&GUID=5E36BEC9-94ED-4EB9-A142-6ACEA03E6598",
+      "source": "Legistar",
+      "_action_days": 7,
+      "_new": false,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 6
+    },
+    {
+      "city": "Phoenix",
+      "county": "Maricopa",
+      "topics": [
+        "Housing"
+      ],
+      "file": "26-2721",
+      "type": "Ordinance-G",
+      "status": "Agenda Ready - Planning & Development Department",
+      "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-139-26-1 - Approximately 950 Feet West of the Northwest Corner of I-17 and Carefree Highway (Ordinance G-7569) - District 1",
+      "intro": "2026-12-10",
+      "agenda": "2027-01-06",
+      "enacted": "",
+      "last_modified": "2026-12-30",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36755&GUID=2B028465-B812-41C1-872E-AD68E4EAC32F",
+      "source": "Legistar",
+      "_action_days": 7,
+      "_new": false,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 7
+    },
+    {
+      "city": "Phoenix",
+      "county": "Maricopa",
+      "topics": [
+        "Transit"
+      ],
+      "file": "26-2718",
+      "type": "Ordinance-S",
+      "status": "Agenda Ready - Street Transportation",
+      "title": "Intergovernmental Agreement with the Arizona Department of Transportation to Outline Right-of-Way Responsibilities for the U.S. Route 60, 35th Avenue, and Indian School Road Intersection Improvement Project (Ordinance S-53411) - Districts 4 & 5",
+      "intro": "2026-12-10",
+      "agenda": "2027-01-06",
+      "enacted": "",
+      "last_modified": "2026-12-30",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36752&GUID=E40E468C-7206-43A1-8485-E8BCB6507CAC",
+      "source": "Legistar",
+      "_action_days": 7,
+      "_new": false,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 8
+    },
+    {
+      "city": "Phoenix",
+      "county": "Maricopa",
+      "topics": [
+        "Housing",
+        "Transit"
+      ],
+      "file": "26-2717",
+      "type": "Ordinance-S",
+      "status": "Agenda Ready - Street Transportation",
+      "title": "Permit, License, Utility, and Land Use Agreement Authorization for the Arizona Department of Transportation US 60/35th Avenue and Indian School Road Traffic Interchange Improvements Project (Ordinance S-53410) - Districts 4 & 5",
+      "intro": "2026-12-10",
+      "agenda": "2027-01-06",
+      "enacted": "",
+      "last_modified": "2026-12-30",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36751&GUID=2B9A2533-0FDA-42DB-BA6F-A760D499C30F",
+      "source": "Legistar",
+      "_action_days": 7,
+      "_new": false,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 9
+    },
+    {
+      "city": "Phoenix",
+      "county": "Maricopa",
+      "topics": [
+        "Transit"
+      ],
+      "file": "26-2716",
+      "type": "Law Dept. Consolidated S-Ordinance",
+      "status": "Agenda Ready - Public Transit and Light Rail Department",
+      "title": "North and South Transit Facilities Fixed Route Services - RFP PTD26-004 - Request for Award (Ordinance S-53388) - Citywide",
+      "intro": "2026-12-10",
+      "agenda": "2027-01-06",
+      "enacted": "",
+      "last_modified": "2026-12-30",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36750&GUID=4ABF81B9-01A5-4AEF-B0B2-5FCE128F55BD",
+      "source": "Legistar",
+      "_action_days": 7,
+      "_new": false,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 10
+    },
+    {
+      "city": "Phoenix",
+      "county": "Maricopa",
+      "topics": [
+        "Housing"
+      ],
+      "file": "26-2710",
+      "type": "Ordinance-G",
+      "status": "Agenda Ready - Planning & Development Department",
+      "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-85-26-6 - Approximately 290 Feet North of the Northeast Corner of 12th Street and Northern Avenue (Ordinance G-7568) - District 6",
+      "intro": "2026-12-09",
+      "agenda": "2027-01-06",
+      "enacted": "",
+      "last_modified": "2026-12-30",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36744&GUID=8352D4C3-73B4-46D2-A29E-D51440F0D2FE",
+      "source": "Legistar",
+      "_action_days": 7,
+      "_new": false,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 11
+    },
+    {
+      "city": "Phoenix",
+      "county": "Maricopa",
+      "topics": [
+        "Housing"
+      ],
+      "file": "26-2697",
+      "type": "Zoning Ordinance & Public Hearing",
+      "status": "Agenda Ready - Planning & Development Department",
+      "title": "Public Hearing and Ordinance Adoption - Rezoning Application Z-51-26-3 (Sweetwater Estate at Shadow Mountain PUD) - Approximately 320 Feet North of the Northwest Corner of 36th Street and Sweetwater Avenue (Ordinance G-7571) - District 3",
+      "intro": "2026-12-08",
+      "agenda": "2027-01-06",
+      "enacted": "",
+      "last_modified": "2026-12-30",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36731&GUID=FBB47DE0-7085-41CC-B262-B972D03DABE0",
+      "source": "Legistar",
+      "_action_days": 7,
+      "_new": false,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 12
+    },
+    {
+      "city": "Phoenix",
+      "county": "Maricopa",
+      "topics": [
+        "Housing"
+      ],
+      "file": "26-2690",
+      "type": "Zoning Ordinance & Public Hearing",
+      "status": "Agenda Ready - Planning & Development Department",
+      "title": "Public Hearing and Ordinance Adoption - Rezoning Application Z-112-26-6 - Approximately 360 Feet East of the Southeast Corner of 44th Street and Camelback Road (Ordinance G-7570) - District 6",
+      "intro": "2026-12-08",
+      "agenda": "2027-01-06",
+      "enacted": "",
+      "last_modified": "2026-12-30",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36724&GUID=3661A21C-3883-4A57-8A86-0FA0D8538D62",
+      "source": "Legistar",
+      "_action_days": 7,
+      "_new": false,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 13
+    },
+    {
+      "city": "Phoenix",
+      "county": "Maricopa",
+      "topics": [
+        "Housing"
+      ],
+      "file": "26-2687",
+      "type": "Ordinance-G",
+      "status": "Agenda Ready - Planning & Development Department",
+      "title": "Amend City Code - Ordinance Adoption - Rezoning Application PHO-1-26--Z-5-20-7 - Approximately 1,000 Feet West of the Northwest Corner of 31st Avenue and Harrison Street (Ordinance G-7567) - District 7",
+      "intro": "2026-12-08",
+      "agenda": "2027-01-06",
+      "enacted": "",
+      "last_modified": "2026-12-30",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36721&GUID=2626D42E-8883-4374-AA26-A554F7DE8ECF",
+      "source": "Legistar",
+      "_action_days": 7,
+      "_new": false,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 14
+    },
+    {
+      "city": "Phoenix",
+      "county": "Maricopa",
+      "topics": [
+        "Housing"
+      ],
+      "file": "26-2684",
+      "type": "Law Dept. Consolidated S-Ordinance",
+      "status": "Agenda Ready - Street Transportation",
+      "title": "Salt River Project Land Use License - ST87600136 - 20th Street - Highland Avenue to Grand Canal (Ordinance S-53388) - Districts 4 & 6",
+      "intro": "2026-12-04",
+      "agenda": "2027-01-06",
+      "enacted": "",
+      "last_modified": "2026-12-30",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36718&GUID=F98C7683-15FA-4779-8E82-EA6552A247EE",
+      "source": "Legistar",
+      "_action_days": 7,
+      "_new": false,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 15
+    },
+    {
+      "city": "Phoenix",
+      "county": "Maricopa",
+      "topics": [
+        "Transit"
+      ],
+      "file": "26-2574",
+      "type": "Formal Action",
+      "status": "Agenda Ready - Public Transit and Light Rail Department",
+      "title": "Bus and Dial-a-Ride Public Transportation Agency Safety Plan - Request for Approval - Citywide",
+      "intro": "2026-11-19",
+      "agenda": "2027-01-06",
+      "enacted": "",
+      "last_modified": "2026-12-30",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36608&GUID=3180BB7B-A66F-49E7-B59A-5D7E6460EB9F",
+      "source": "Legistar",
+      "_action_days": 7,
+      "_new": false,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 16
+    },
+    {
+      "city": "Phoenix",
+      "county": "Maricopa",
+      "topics": [
+        "Housing"
+      ],
+      "file": "26-2276",
+      "type": "Resolution",
+      "status": "Adopted",
+      "title": "Approval of Proceedings Regarding Issuance of Multifamily Housing Revenue Bonds (The Cypress at South Mountain Project), Series 2026 by the Industrial Development Authority of the City of Phoenix (Resolution 22408) - District 8",
+      "intro": "2026-10-13",
+      "agenda": "2026-11-04",
+      "enacted": "",
+      "last_modified": "2026-12-30",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36310&GUID=D76C531C-74B6-4FFE-B6AE-B2E050B9C4DA",
+      "source": "Legistar",
+      "_action_days": null,
+      "_new": false,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 17
+    },
+    {
+      "city": "Phoenix",
+      "county": "Maricopa",
+      "topics": [
+        "Housing"
+      ],
+      "file": "26-1838",
+      "type": "Ordinance-G",
+      "status": "Adopted",
+      "title": "Amend City Code - Official Supplementary Zoning Map 1311 (Ordinance G-7549) - District 2",
+      "intro": "2026-08-19",
+      "agenda": "2026-10-07",
+      "enacted": "",
+      "last_modified": "2026-12-30",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35873&GUID=9ED202B2-E4DA-48F4-AC5D-0F8D870C74B5",
+      "source": "Legistar",
+      "_action_days": null,
+      "_new": false,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 18
+    },
+    {
+      "city": "Phoenix",
+      "county": "Maricopa",
+      "topics": [
+        "Walkability"
+      ],
+      "file": "26-0262",
+      "type": "Ordinance-S",
+      "status": "Agenda Ready - Planning & Development Department",
+      "title": "Acceptance and Dedication of Easements for Public Utility, Sidewalk and Multi-use Trail Purposes (Ordinance S-52525) - Districts 1, 6, 7 & 8",
+      "intro": "2026-02-03",
+      "agenda": "2027-01-01",
+      "enacted": "",
+      "last_modified": "2026-12-30",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=34298&GUID=96ED7E42-3582-49B3-A966-A19B7730B03F",
+      "source": "Legistar",
+      "_action_days": 2,
+      "_new": true,
+      "_moved": "",
+      "_movefrom": "",
+      "_moveto": "",
+      "_uid": 19
     },
     {
       "city": "Mesa",
@@ -72,266 +487,12 @@
       "last_modified": "2026-12-29",
       "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24261&GUID=7B976DA2-890B-463F-9FC8-A666D59AFE2D",
       "source": "Legistar",
-      "_action_days": 13,
+      "_action_days": 12,
       "_new": false,
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 2
-    },
-    {
-      "city": "Mesa",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "27-0001",
-      "type": "Ordinance",
-      "status": "Agenda Ready",
-      "title": "ZON24-00638 \"Lofts at 121\" 3.1\u00b1 acres located at 121 and 129 North Beverly, approximately 880\u00b1 feet north of the northeast corner of East Main Street and North Beverly. Rezone from Single Residence-6 (RS-6) to Multiple Residence-3 with a Planned Area Development Overlay (RM-3-PAD) and Site Plan Review. This request will allow for a 61-lot, attached Single Residence development. Lofts at 121 LLC, owner; Tim Boyle, Atmosphere Architects, applicant. (District 4)  \r\n\r\nStaff Recommendation: Approval with conditions\r\nP&Z Board Recommendation: Approval with conditions (Vote: 7-0)",
-      "intro": "2026-12-14",
-      "agenda": "2027-01-11",
-      "enacted": "",
-      "last_modified": "2026-12-28",
-      "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24271&GUID=02ED7AE2-0E89-42ED-86AD-914A75FF2300",
-      "source": "Legistar",
-      "_action_days": 13,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 3
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-2723",
-      "type": "Resolution",
-      "status": "Agenda Ready - Planning & Development Department",
-      "title": "Public Hearing and Resolution Adoption - General Plan Amendment GPA-DV-DSTV-EST-LV-MV-NG-SM-1-26-1-2-3-5-7-8 - Street Alignments in the Deer Valley, Desert View, Estrella, Laveen, Maryvale, North Gateway, and South Mountain Villages (Resolution XXXXX) - Districts 1, 2, 3, 5, 7 & 8",
-      "intro": "2026-12-10",
-      "agenda": "2027-01-06",
-      "enacted": "",
-      "last_modified": "2026-12-28",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36757&GUID=5E36BEC9-94ED-4EB9-A142-6ACEA03E6598",
-      "source": "Legistar",
-      "_action_days": 8,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 4
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-2721",
-      "type": "Ordinance-G",
-      "status": "Agenda Ready - Planning & Development Department",
-      "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-139-26-1 - Approximately 950 Feet West of the Northwest Corner of I-17 and Carefree Highway (Ordinance G-XXXX) - District 1",
-      "intro": "2026-12-10",
-      "agenda": "2027-01-06",
-      "enacted": "",
-      "last_modified": "2026-12-28",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36755&GUID=2B028465-B812-41C1-872E-AD68E4EAC32F",
-      "source": "Legistar",
-      "_action_days": 8,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 5
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Transit"
-      ],
-      "file": "26-2718",
-      "type": "Ordinance-S",
-      "status": "Agenda Ready - Street Transportation",
-      "title": "Intergovernmental Agreement with the Arizona Department of Transportation to Outline Right-of-Way Responsibilities for the U.S. Route 60, 35th Avenue, and Indian School Road Intersection Improvement Project - Districts 4 & 5",
-      "intro": "2026-12-10",
-      "agenda": "2027-01-06",
-      "enacted": "",
-      "last_modified": "2026-12-28",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36752&GUID=E40E468C-7206-43A1-8485-E8BCB6507CAC",
-      "source": "Legistar",
-      "_action_days": 8,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 6
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing",
-        "Transit"
-      ],
-      "file": "26-2717",
-      "type": "Ordinance-S",
-      "status": "Agenda Ready - Street Transportation",
-      "title": "Permit, License, Utility, and Land Use Agreement Authorization for the Arizona Department of Transportation US 60/35th Avenue and Indian School Road Traffic Interchange Improvements Project - Districts 4 & 5",
-      "intro": "2026-12-10",
-      "agenda": "2027-01-06",
-      "enacted": "",
-      "last_modified": "2026-12-28",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36751&GUID=2B9A2533-0FDA-42DB-BA6F-A760D499C30F",
-      "source": "Legistar",
-      "_action_days": 8,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 7
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Transit"
-      ],
-      "file": "26-2716",
-      "type": "Law Dept. Consolidated S-Ordinance",
-      "status": "Agenda Ready - Public Transit and Light Rail Department",
-      "title": "North and South Transit Facilities Fixed Route Services - RFP PTD26-004 - Request for Award - Citywide",
-      "intro": "2026-12-10",
-      "agenda": "2027-01-06",
-      "enacted": "",
-      "last_modified": "2026-12-28",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36750&GUID=4ABF81B9-01A5-4AEF-B0B2-5FCE128F55BD",
-      "source": "Legistar",
-      "_action_days": 8,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 8
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-2710",
-      "type": "Ordinance-G",
-      "status": "Agenda Ready - Planning & Development Department",
-      "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-85-26-6 - Approximately 290 Feet North of the Northeast Corner of 12th Street and Northern Avenue (Ordinance G-XXXX) - District 6",
-      "intro": "2026-12-09",
-      "agenda": "2027-01-06",
-      "enacted": "",
-      "last_modified": "2026-12-28",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36744&GUID=8352D4C3-73B4-46D2-A29E-D51440F0D2FE",
-      "source": "Legistar",
-      "_action_days": 8,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 9
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-2697",
-      "type": "Zoning Ordinance & Public Hearing",
-      "status": "Agenda Ready - Planning & Development Department",
-      "title": "Public Hearing and Ordinance Adoption - Rezoning Application Z-51-26-3 (Sweetwater Estate at Shadow Mountain PUD) - Approximately 320 Feet North of the Northwest Corner of 36th Street and Sweetwater Avenue (Ordinance G-XXXX) - District 3",
-      "intro": "2026-12-08",
-      "agenda": "2027-01-06",
-      "enacted": "",
-      "last_modified": "2026-12-28",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36731&GUID=FBB47DE0-7085-41CC-B262-B972D03DABE0",
-      "source": "Legistar",
-      "_action_days": 8,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 10
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-2690",
-      "type": "Zoning Ordinance & Public Hearing",
-      "status": "Agenda Ready - Planning & Development Department",
-      "title": "Public Hearing and Ordinance Adoption - Rezoning Application Z-112-26-6 - Approximately 360 Feet East of the Southeast Corner of 44th Street and Camelback Road (Ordinance G-XXXX) - District 6",
-      "intro": "2026-12-08",
-      "agenda": "2027-01-06",
-      "enacted": "",
-      "last_modified": "2026-12-28",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36724&GUID=3661A21C-3883-4A57-8A86-0FA0D8538D62",
-      "source": "Legistar",
-      "_action_days": 8,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 11
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-2687",
-      "type": "Ordinance-G",
-      "status": "Agenda Ready - Planning & Development Department",
-      "title": "Amend City Code - Ordinance Adoption - Rezoning Application PHO-1-26--Z-5-20-7 - Approximately 1,000 Feet West of the Northwest Corner of 31st Avenue and Harrison Street (Ordinance G-XXXX) - District 7",
-      "intro": "2026-12-08",
-      "agenda": "2027-01-06",
-      "enacted": "",
-      "last_modified": "2026-12-28",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36721&GUID=2626D42E-8883-4374-AA26-A554F7DE8ECF",
-      "source": "Legistar",
-      "_action_days": 8,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 12
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-2684",
-      "type": "Law Dept. Consolidated S-Ordinance",
-      "status": "Agenda Ready - Street Transportation",
-      "title": "Salt River Project Land Use License - ST87600136 - 20th Street - Highland Avenue to Grand Canal (Ordinance S-XXXXX) - Districts 4 & 6",
-      "intro": "2026-12-04",
-      "agenda": "2027-01-06",
-      "enacted": "",
-      "last_modified": "2026-12-28",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36718&GUID=F98C7683-15FA-4779-8E82-EA6552A247EE",
-      "source": "Legistar",
-      "_action_days": 8,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 13
+      "_uid": 20
     },
     {
       "city": "Mesa",
@@ -356,7 +517,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 14
+      "_uid": 21
     },
     {
       "city": "Phoenix",
@@ -379,30 +540,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 15
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Transit"
-      ],
-      "file": "26-2574",
-      "type": "Formal Action",
-      "status": "Agenda Ready - Public Transit and Light Rail Department",
-      "title": "Bus and Dial-a-Ride Public Transportation Agency Safety Plan - Request for Approval - Citywide",
-      "intro": "2026-11-19",
-      "agenda": "2027-01-06",
-      "enacted": "",
-      "last_modified": "2026-12-24",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36608&GUID=3180BB7B-A66F-49E7-B59A-5D7E6460EB9F",
-      "source": "Legistar",
-      "_action_days": 8,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 16
+      "_uid": 22
     },
     {
       "city": "Phoenix",
@@ -425,7 +563,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 17
+      "_uid": 23
     },
     {
       "city": "Phoenix",
@@ -448,7 +586,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 18
+      "_uid": 24
     },
     {
       "city": "Phoenix",
@@ -471,7 +609,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 19
+      "_uid": 25
     },
     {
       "city": "City of Maricopa",
@@ -494,7 +632,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 20
+      "_uid": 26
     },
     {
       "city": "Phoenix",
@@ -517,7 +655,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 21
+      "_uid": 27
     },
     {
       "city": "Phoenix",
@@ -540,7 +678,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 22
+      "_uid": 28
     },
     {
       "city": "Phoenix",
@@ -563,7 +701,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 23
+      "_uid": 29
     },
     {
       "city": "Phoenix",
@@ -586,7 +724,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 24
+      "_uid": 30
     },
     {
       "city": "Tempe",
@@ -609,7 +747,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 25
+      "_uid": 31
     },
     {
       "city": "Tempe",
@@ -633,7 +771,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 26
+      "_uid": 32
     },
     {
       "city": "Tempe",
@@ -656,7 +794,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 27
+      "_uid": 33
     },
     {
       "city": "Tempe",
@@ -680,7 +818,7 @@
       "_moved": "",
       "_movefrom": "Heard 2026-10-15",
       "_moveto": "Heard 2026-12-17",
-      "_uid": 28
+      "_uid": 34
     },
     {
       "city": "Phoenix",
@@ -703,7 +841,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 29
+      "_uid": 35
     },
     {
       "city": "Phoenix",
@@ -726,7 +864,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 30
+      "_uid": 36
     },
     {
       "city": "Phoenix",
@@ -749,7 +887,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 31
+      "_uid": 37
     },
     {
       "city": "Phoenix",
@@ -772,7 +910,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 32
+      "_uid": 38
     },
     {
       "city": "Phoenix",
@@ -795,7 +933,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 33
+      "_uid": 39
     },
     {
       "city": "Phoenix",
@@ -818,7 +956,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 34
+      "_uid": 40
     },
     {
       "city": "Phoenix",
@@ -841,7 +979,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 35
+      "_uid": 41
     },
     {
       "city": "Phoenix",
@@ -864,7 +1002,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 36
+      "_uid": 42
     },
     {
       "city": "City of Maricopa",
@@ -887,7 +1025,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 37
+      "_uid": 43
     },
     {
       "city": "Phoenix",
@@ -910,7 +1048,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 38
+      "_uid": 44
     },
     {
       "city": "City of Maricopa",
@@ -933,7 +1071,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 39
+      "_uid": 45
     },
     {
       "city": "City of Maricopa",
@@ -956,7 +1094,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 40
+      "_uid": 46
     },
     {
       "city": "Mesa",
@@ -979,7 +1117,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 41
+      "_uid": 47
     },
     {
       "city": "City of Maricopa",
@@ -1002,7 +1140,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 42
+      "_uid": 48
     },
     {
       "city": "Mesa",
@@ -1025,7 +1163,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 43
+      "_uid": 49
     },
     {
       "city": "Apache Junction",
@@ -1048,7 +1186,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 44
+      "_uid": 50
     },
     {
       "city": "Phoenix",
@@ -1071,7 +1209,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 45
+      "_uid": 51
     },
     {
       "city": "Mesa",
@@ -1094,7 +1232,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 46
+      "_uid": 52
     },
     {
       "city": "Mesa",
@@ -1117,7 +1255,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 47
+      "_uid": 53
     },
     {
       "city": "City of Maricopa",
@@ -1140,7 +1278,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 48
+      "_uid": 54
     },
     {
       "city": "City of Maricopa",
@@ -1163,7 +1301,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 49
+      "_uid": 55
     },
     {
       "city": "City of Maricopa",
@@ -1186,7 +1324,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 50
+      "_uid": 56
     },
     {
       "city": "City of Maricopa",
@@ -1209,7 +1347,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 51
+      "_uid": 57
     },
     {
       "city": "City of Maricopa",
@@ -1232,7 +1370,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 52
+      "_uid": 58
     },
     {
       "city": "Mesa",
@@ -1255,7 +1393,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 53
+      "_uid": 59
     },
     {
       "city": "City of Maricopa",
@@ -1278,7 +1416,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 54
+      "_uid": 60
     },
     {
       "city": "City of Maricopa",
@@ -1301,7 +1439,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 55
+      "_uid": 61
     },
     {
       "city": "City of Maricopa",
@@ -1324,7 +1462,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 56
+      "_uid": 62
     },
     {
       "city": "City of Maricopa",
@@ -1347,7 +1485,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 57
+      "_uid": 63
     },
     {
       "city": "Mesa",
@@ -1370,7 +1508,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 58
+      "_uid": 64
     },
     {
       "city": "Mesa",
@@ -1393,7 +1531,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 59
+      "_uid": 65
     },
     {
       "city": "Mesa",
@@ -1416,7 +1554,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 60
+      "_uid": 66
     },
     {
       "city": "Mesa",
@@ -1439,7 +1577,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 61
+      "_uid": 67
     },
     {
       "city": "City of Maricopa",
@@ -1462,7 +1600,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 62
+      "_uid": 68
     },
     {
       "city": "Tempe",
@@ -1485,7 +1623,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 63
+      "_uid": 69
     },
     {
       "city": "Tempe",
@@ -1508,7 +1646,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 64
+      "_uid": 70
     },
     {
       "city": "Tempe",
@@ -1531,7 +1669,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 65
+      "_uid": 71
     },
     {
       "city": "Tempe",
@@ -1554,7 +1692,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 66
+      "_uid": 72
     },
     {
       "city": "Tempe",
@@ -1578,7 +1716,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 67
+      "_uid": 73
     },
     {
       "city": "Tempe",
@@ -1601,7 +1739,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 68
+      "_uid": 74
     },
     {
       "city": "Tempe",
@@ -1624,7 +1762,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 69
+      "_uid": 75
     },
     {
       "city": "Tempe",
@@ -1647,7 +1785,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 70
+      "_uid": 76
     },
     {
       "city": "Tempe",
@@ -1670,7 +1808,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 71
+      "_uid": 77
     },
     {
       "city": "Tempe",
@@ -1693,7 +1831,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 72
+      "_uid": 78
     },
     {
       "city": "Mesa",
@@ -1716,7 +1854,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 73
+      "_uid": 79
     },
     {
       "city": "Mesa",
@@ -1739,7 +1877,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 74
+      "_uid": 80
     },
     {
       "city": "Mesa",
@@ -1762,7 +1900,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 75
+      "_uid": 81
     },
     {
       "city": "Mesa",
@@ -1785,7 +1923,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 76
+      "_uid": 82
     },
     {
       "city": "Tempe",
@@ -1808,7 +1946,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 77
+      "_uid": 83
     },
     {
       "city": "Phoenix",
@@ -1831,7 +1969,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 78
+      "_uid": 84
     },
     {
       "city": "Mesa",
@@ -1854,7 +1992,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 79
+      "_uid": 85
     },
     {
       "city": "Apache Junction",
@@ -1877,7 +2015,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 80
+      "_uid": 86
     },
     {
       "city": "Phoenix",
@@ -1900,7 +2038,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 81
+      "_uid": 87
     },
     {
       "city": "Mesa",
@@ -1923,7 +2061,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 82
+      "_uid": 88
     },
     {
       "city": "Mesa",
@@ -1946,7 +2084,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 83
+      "_uid": 89
     },
     {
       "city": "Mesa",
@@ -1969,7 +2107,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 84
+      "_uid": 90
     },
     {
       "city": "Mesa",
@@ -1992,7 +2130,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 85
+      "_uid": 91
     },
     {
       "city": "Tempe",
@@ -2015,7 +2153,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 86
+      "_uid": 92
     },
     {
       "city": "Tempe",
@@ -2039,7 +2177,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 87
+      "_uid": 93
     },
     {
       "city": "City of Maricopa",
@@ -2062,7 +2200,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 88
+      "_uid": 94
     },
     {
       "city": "Phoenix",
@@ -2085,7 +2223,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 89
+      "_uid": 95
     },
     {
       "city": "Phoenix",
@@ -2108,7 +2246,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 90
+      "_uid": 96
     },
     {
       "city": "Phoenix",
@@ -2131,7 +2269,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 91
+      "_uid": 97
     },
     {
       "city": "Mesa",
@@ -2154,7 +2292,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 92
+      "_uid": 98
     },
     {
       "city": "Phoenix",
@@ -2177,7 +2315,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 93
+      "_uid": 99
     },
     {
       "city": "Mesa",
@@ -2200,7 +2338,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 94
+      "_uid": 100
     },
     {
       "city": "Mesa",
@@ -2223,7 +2361,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 95
+      "_uid": 101
     },
     {
       "city": "Mesa",
@@ -2246,7 +2384,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 96
+      "_uid": 102
     },
     {
       "city": "Mesa",
@@ -2269,7 +2407,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 97
+      "_uid": 103
     },
     {
       "city": "Mesa",
@@ -2292,7 +2430,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 98
+      "_uid": 104
     },
     {
       "city": "Mesa",
@@ -2315,7 +2453,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 99
+      "_uid": 105
     },
     {
       "city": "Mesa",
@@ -2338,7 +2476,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 100
+      "_uid": 106
     },
     {
       "city": "Mesa",
@@ -2361,7 +2499,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 101
+      "_uid": 107
     },
     {
       "city": "Mesa",
@@ -2384,7 +2522,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 102
+      "_uid": 108
     },
     {
       "city": "Mesa",
@@ -2407,7 +2545,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 103
+      "_uid": 109
     },
     {
       "city": "Mesa",
@@ -2430,7 +2568,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 104
+      "_uid": 110
     },
     {
       "city": "Mesa",
@@ -2453,7 +2591,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 105
+      "_uid": 111
     },
     {
       "city": "Mesa",
@@ -2476,7 +2614,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 106
+      "_uid": 112
     },
     {
       "city": "Mesa",
@@ -2499,7 +2637,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 107
+      "_uid": 113
     },
     {
       "city": "Mesa",
@@ -2522,7 +2660,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 108
+      "_uid": 114
     },
     {
       "city": "City of Maricopa",
@@ -2545,7 +2683,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 109
+      "_uid": 115
     },
     {
       "city": "City of Maricopa",
@@ -2568,7 +2706,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 110
+      "_uid": 116
     },
     {
       "city": "City of Maricopa",
@@ -2591,7 +2729,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 111
+      "_uid": 117
     },
     {
       "city": "Phoenix",
@@ -2614,7 +2752,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 112
+      "_uid": 118
     },
     {
       "city": "Mesa",
@@ -2637,7 +2775,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 113
+      "_uid": 119
     },
     {
       "city": "Mesa",
@@ -2660,7 +2798,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 114
+      "_uid": 120
     },
     {
       "city": "Phoenix",
@@ -2683,7 +2821,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 115
+      "_uid": 121
     },
     {
       "city": "Mesa",
@@ -2706,7 +2844,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 116
+      "_uid": 122
     },
     {
       "city": "Mesa",
@@ -2729,7 +2867,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 117
+      "_uid": 123
     },
     {
       "city": "City of Maricopa",
@@ -2752,7 +2890,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 118
+      "_uid": 124
     },
     {
       "city": "City of Maricopa",
@@ -2775,7 +2913,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 119
+      "_uid": 125
     },
     {
       "city": "Mesa",
@@ -2798,7 +2936,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 120
+      "_uid": 126
     },
     {
       "city": "Phoenix",
@@ -2821,7 +2959,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 121
+      "_uid": 127
     },
     {
       "city": "Phoenix",
@@ -2844,7 +2982,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 122
+      "_uid": 128
     },
     {
       "city": "Phoenix",
@@ -2867,7 +3005,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 123
+      "_uid": 129
     },
     {
       "city": "Mesa",
@@ -2890,7 +3028,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 124
+      "_uid": 130
     },
     {
       "city": "Phoenix",
@@ -2913,7 +3051,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 125
+      "_uid": 131
     },
     {
       "city": "Phoenix",
@@ -2936,7 +3074,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 126
+      "_uid": 132
     },
     {
       "city": "Mesa",
@@ -2959,7 +3097,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 127
+      "_uid": 133
     },
     {
       "city": "Mesa",
@@ -2982,7 +3120,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 128
+      "_uid": 134
     },
     {
       "city": "Mesa",
@@ -3005,7 +3143,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 129
+      "_uid": 135
     },
     {
       "city": "Phoenix",
@@ -3028,7 +3166,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 130
+      "_uid": 136
     },
     {
       "city": "Phoenix",
@@ -3051,7 +3189,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 131
+      "_uid": 137
     },
     {
       "city": "Mesa",
@@ -3074,7 +3212,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 132
+      "_uid": 138
     },
     {
       "city": "Tempe",
@@ -3098,7 +3236,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 133
+      "_uid": 139
     },
     {
       "city": "Tempe",
@@ -3121,7 +3259,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 134
+      "_uid": 140
     },
     {
       "city": "Phoenix",
@@ -3144,7 +3282,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 135
+      "_uid": 141
     },
     {
       "city": "Tempe",
@@ -3167,7 +3305,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 136
+      "_uid": 142
     },
     {
       "city": "Phoenix",
@@ -3190,7 +3328,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 137
+      "_uid": 143
     },
     {
       "city": "Phoenix",
@@ -3213,7 +3351,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 138
+      "_uid": 144
     },
     {
       "city": "Phoenix",
@@ -3236,7 +3374,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 139
+      "_uid": 145
     },
     {
       "city": "Tempe",
@@ -3259,7 +3397,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 140
+      "_uid": 146
     },
     {
       "city": "Tempe",
@@ -3282,7 +3420,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 141
+      "_uid": 147
     },
     {
       "city": "Tempe",
@@ -3305,7 +3443,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 142
+      "_uid": 148
     },
     {
       "city": "Mesa",
@@ -3328,7 +3466,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 143
+      "_uid": 149
     },
     {
       "city": "Apache Junction",
@@ -3351,7 +3489,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 144
+      "_uid": 150
     },
     {
       "city": "Phoenix",
@@ -3374,7 +3512,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 145
+      "_uid": 151
     },
     {
       "city": "Phoenix",
@@ -3397,7 +3535,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 146
+      "_uid": 152
     },
     {
       "city": "Phoenix",
@@ -3420,7 +3558,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 147
+      "_uid": 153
     },
     {
       "city": "Phoenix",
@@ -3443,30 +3581,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 148
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-2276",
-      "type": "Resolution",
-      "status": "Adopted",
-      "title": "Approval of Proceedings Regarding Issuance of Multifamily Housing Revenue Bonds (The Cypress at South Mountain Project), Series 2026 by the Industrial Development Authority of the City of Phoenix (Resolution 22408) - District 8",
-      "intro": "2026-10-13",
-      "agenda": "2026-11-04",
-      "enacted": "",
-      "last_modified": "2026-11-04",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36310&GUID=D76C531C-74B6-4FFE-B6AE-B2E050B9C4DA",
-      "source": "Legistar",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 149
+      "_uid": 154
     },
     {
       "city": "Phoenix",
@@ -3489,7 +3604,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 150
+      "_uid": 155
     },
     {
       "city": "Phoenix",
@@ -3512,7 +3627,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 151
+      "_uid": 156
     },
     {
       "city": "Phoenix",
@@ -3536,7 +3651,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 152
+      "_uid": 157
     },
     {
       "city": "Phoenix",
@@ -3560,7 +3675,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 153
+      "_uid": 158
     },
     {
       "city": "Phoenix",
@@ -3583,7 +3698,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 154
+      "_uid": 159
     },
     {
       "city": "Mesa",
@@ -3607,7 +3722,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 155
+      "_uid": 160
     },
     {
       "city": "Mesa",
@@ -3630,7 +3745,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 156
+      "_uid": 161
     },
     {
       "city": "City of Maricopa",
@@ -3653,7 +3768,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 157
+      "_uid": 162
     },
     {
       "city": "Phoenix",
@@ -3676,7 +3791,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 158
+      "_uid": 163
     },
     {
       "city": "Phoenix",
@@ -3699,7 +3814,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 159
+      "_uid": 164
     },
     {
       "city": "Phoenix",
@@ -3722,7 +3837,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 160
+      "_uid": 165
     },
     {
       "city": "Phoenix",
@@ -3745,7 +3860,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 161
+      "_uid": 166
     },
     {
       "city": "Mesa",
@@ -3768,7 +3883,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 162
+      "_uid": 167
     },
     {
       "city": "Phoenix",
@@ -3791,7 +3906,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 163
+      "_uid": 168
     },
     {
       "city": "Phoenix",
@@ -3814,53 +3929,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 164
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-1798",
-      "type": "Ordinance-G",
-      "status": "Adopted",
-      "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-SP-3-26-7 - Southwest Corner of 15th Avenue and Jackson Street (Ordinance G-7547) - District 7",
-      "intro": "2026-08-13",
-      "agenda": "2026-09-09",
-      "enacted": "",
-      "last_modified": "2026-10-29",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35833&GUID=0C2F219B-732D-4FB6-8E24-C0192BFE79BE",
-      "source": "Legistar",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 165
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-1796",
-      "type": "Ordinance-G",
-      "status": "Adopted",
-      "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-152-25-8 (20th Street & Jones Avenue PUD) - Northeast Corner of 20th Street and Jones Avenue (Ordinance G-7546) - District 8",
-      "intro": "2026-08-13",
-      "agenda": "2026-09-09",
-      "enacted": "",
-      "last_modified": "2026-10-29",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35831&GUID=2CD05E94-9B7D-4C17-9418-61F1164F4D16",
-      "source": "Legistar",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 166
+      "_uid": 169
     },
     {
       "city": "Phoenix",
@@ -3883,53 +3952,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 167
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-1792",
-      "type": "Resolution",
-      "status": "Adopted",
-      "title": "Public Hearing and Resolution Adoption - General Plan Amendment GPA-SM-2-25-8 - Approximately 995 Feet South of the Southeast Corner of 15th Avenue and Baseline Road (Resolution 22394) - District 8",
-      "intro": "2026-08-13",
-      "agenda": "2026-09-09",
-      "enacted": "",
-      "last_modified": "2026-10-29",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35827&GUID=10C32758-64E1-4C53-9EBF-90A8480F3A6C",
-      "source": "Legistar",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 168
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-1771",
-      "type": "Ordinance-G",
-      "status": "Adopted",
-      "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-79-26-8 - Approximately 100 Feet East of the Northeast Corner of 19th Avenue and Lincoln Street (Ordinance G-7545) - District 8",
-      "intro": "2026-08-11",
-      "agenda": "2026-09-09",
-      "enacted": "",
-      "last_modified": "2026-10-29",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35806&GUID=A0084451-BB26-48D2-99A8-F05E358B0A83",
-      "source": "Legistar",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 169
+      "_uid": 170
     },
     {
       "city": "Phoenix",
@@ -3952,7 +3975,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 170
+      "_uid": 171
     },
     {
       "city": "Phoenix",
@@ -3975,99 +3998,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 171
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-1754",
-      "type": "Ordinance-G",
-      "status": "Adopted",
-      "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-35-26-6 - Approximately 400 Feet East of the Southeast Corner of 16th Street and Maryland Avenue (Ordinance G-7544) - District 6",
-      "intro": "2026-08-10",
-      "agenda": "2026-09-09",
-      "enacted": "",
-      "last_modified": "2026-10-29",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35789&GUID=3B09201E-D5D5-46D0-A5D8-9428EE6781CB",
-      "source": "Legistar",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
       "_uid": 172
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-1748",
-      "type": "Ordinance-G",
-      "status": "Adopted",
-      "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-29-26-2 - Approximately 160 Feet East of the Northeast Corner of 28th Street and Campo Bello Drive (Ordinance G-7543) - District 2",
-      "intro": "2026-08-10",
-      "agenda": "2026-09-09",
-      "enacted": "",
-      "last_modified": "2026-10-29",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35783&GUID=2F1354DB-C72C-4E4D-AC8C-1125A238C116",
-      "source": "Legistar",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 173
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-1747",
-      "type": "Ordinance-G",
-      "status": "Adopted",
-      "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-198-25-6 - Approximately 100 Feet South of the Southeast Corner of 44th Street and Clarendon Avenue (Ordinance G-7542) - District 6",
-      "intro": "2026-08-08",
-      "agenda": "2026-09-09",
-      "enacted": "",
-      "last_modified": "2026-10-29",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35782&GUID=9A974349-14D4-4E9B-92B0-342400934809",
-      "source": "Legistar",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 174
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-1741",
-      "type": "Ordinance-G",
-      "status": "Adopted",
-      "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-SP-2-26-5 - Approximately 300 Feet West of the Northwest Corner of 99th Avenue and Meadowbrook Avenue (Ordinance G-7541) - District 5",
-      "intro": "2026-08-07",
-      "agenda": "2026-09-09",
-      "enacted": "",
-      "last_modified": "2026-10-29",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35776&GUID=43E1A1D3-EB0B-4BC3-8864-229D1C0EAEC0",
-      "source": "Legistar",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 175
     },
     {
       "city": "Phoenix",
@@ -4090,99 +4021,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 176
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-1653",
-      "type": "Ordinance-G",
-      "status": "Adopted",
-      "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-58-26-1 - Southwest Corner of I-17 and Rose Garden Lane (Ordinance G-7540) - District 1",
-      "intro": "2026-07-30",
-      "agenda": "2026-09-09",
-      "enacted": "",
-      "last_modified": "2026-10-29",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35688&GUID=D049B054-2166-4EDC-9A92-1A36E3FB49EC",
-      "source": "Legistar",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 177
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-1652",
-      "type": "Ordinance-G",
-      "status": "Adopted",
-      "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-36-26-1 - Approximately 450 Feet South of the Southwest Corner of 15th Avenue and Whispering Wind Drive  (Ordinance G-7539) - District 1",
-      "intro": "2026-07-30",
-      "agenda": "2026-09-09",
-      "enacted": "",
-      "last_modified": "2026-10-29",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35687&GUID=AC5518CD-EC19-4E3A-9092-0457672AD65F",
-      "source": "Legistar",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 178
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-1644",
-      "type": "Ordinance-G",
-      "status": "Adopted",
-      "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-34-26-3 - Northwest Corner of 8th Street and Townley Avenue (Ordinance G-7538) - District 3",
-      "intro": "2026-07-29",
-      "agenda": "2026-09-09",
-      "enacted": "",
-      "last_modified": "2026-10-29",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35679&GUID=1A7D0D30-5DEB-4633-A42C-E44DD4E73291",
-      "source": "Legistar",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 179
-    },
-    {
-      "city": "Phoenix",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-1643",
-      "type": "Ordinance-G",
-      "status": "Adopted",
-      "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-30-26-1 - Approximately 425 Feet East of the Southeast Corner of 51st Avenue and Union Hills Drive (Ordinance G-7537) - District 1",
-      "intro": "2026-07-29",
-      "agenda": "2026-09-09",
-      "enacted": "",
-      "last_modified": "2026-10-29",
-      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35678&GUID=8C80ABB3-E941-4172-9EE3-FB8C3DAF7C59",
-      "source": "Legistar",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 180
+      "_uid": 173
     },
     {
       "city": "Phoenix",
@@ -4205,7 +4044,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 181
+      "_uid": 174
     },
     {
       "city": "Mesa",
@@ -4228,7 +4067,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 182
+      "_uid": 175
     },
     {
       "city": "Mesa",
@@ -4251,7 +4090,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 183
+      "_uid": 176
     },
     {
       "city": "Mesa",
@@ -4274,7 +4113,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 184
+      "_uid": 177
     },
     {
       "city": "Phoenix",
@@ -4297,7 +4136,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 185
+      "_uid": 178
     },
     {
       "city": "Apache Junction",
@@ -4320,7 +4159,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 186
+      "_uid": 179
     },
     {
       "city": "Mesa",
@@ -4343,7 +4182,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 187
+      "_uid": 180
     },
     {
       "city": "Tempe",
@@ -4366,7 +4205,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 188
+      "_uid": 181
     },
     {
       "city": "Tempe",
@@ -4389,7 +4228,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 189
+      "_uid": 182
     },
     {
       "city": "Tempe",
@@ -4412,7 +4251,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 190
+      "_uid": 183
     },
     {
       "city": "Tempe",
@@ -4435,7 +4274,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 191
+      "_uid": 184
     },
     {
       "city": "Tempe",
@@ -4458,7 +4297,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 192
+      "_uid": 185
     },
     {
       "city": "Tempe",
@@ -4481,7 +4320,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 193
+      "_uid": 186
     },
     {
       "city": "Tempe",
@@ -4504,7 +4343,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 194
+      "_uid": 187
     },
     {
       "city": "Tempe",
@@ -4527,7 +4366,7 @@
       "_moved": "",
       "_movefrom": "Heard 2026-10-13",
       "_moveto": "Heard 2026-10-27",
-      "_uid": 195
+      "_uid": 188
     },
     {
       "city": "Mesa",
@@ -4550,7 +4389,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 196
+      "_uid": 189
     },
     {
       "city": "Mesa",
@@ -4573,7 +4412,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 197
+      "_uid": 190
     },
     {
       "city": "Mesa",
@@ -4596,7 +4435,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 198
+      "_uid": 191
     },
     {
       "city": "Tempe",
@@ -4619,7 +4458,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 199
+      "_uid": 192
     },
     {
       "city": "Mesa",
@@ -4642,7 +4481,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 200
+      "_uid": 193
     },
     {
       "city": "Mesa",
@@ -4665,7 +4504,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 201
+      "_uid": 194
     },
     {
       "city": "Mesa",
@@ -4688,7 +4527,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 202
+      "_uid": 195
     },
     {
       "city": "Mesa",
@@ -4711,7 +4550,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 203
+      "_uid": 196
     },
     {
       "city": "City of Maricopa",
@@ -4734,7 +4573,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 204
+      "_uid": 197
     },
     {
       "city": "Mesa",
@@ -4757,7 +4596,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 205
+      "_uid": 198
     },
     {
       "city": "Apache Junction",
@@ -4780,7 +4619,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 206
+      "_uid": 199
     },
     {
       "city": "Mesa",
@@ -4803,7 +4642,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 207
+      "_uid": 200
     },
     {
       "city": "Tempe",
@@ -4827,7 +4666,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 208
+      "_uid": 201
     },
     {
       "city": "Tempe",
@@ -4850,7 +4689,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 209
+      "_uid": 202
     },
     {
       "city": "Tempe",
@@ -4873,7 +4712,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 210
+      "_uid": 203
     },
     {
       "city": "Tempe",
@@ -4896,7 +4735,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 211
+      "_uid": 204
     },
     {
       "city": "Tempe",
@@ -4919,7 +4758,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 212
+      "_uid": 205
     },
     {
       "city": "Tempe",
@@ -4942,7 +4781,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 213
+      "_uid": 206
     },
     {
       "city": "Tempe",
@@ -4965,7 +4804,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 214
+      "_uid": 207
     },
     {
       "city": "Tempe",
@@ -4988,7 +4827,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 215
+      "_uid": 208
     },
     {
       "city": "City of Maricopa",
@@ -5011,7 +4850,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 216
+      "_uid": 209
     },
     {
       "city": "City of Maricopa",
@@ -5034,7 +4873,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 217
+      "_uid": 210
     },
     {
       "city": "City of Maricopa",
@@ -5057,7 +4896,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 218
+      "_uid": 211
     },
     {
       "city": "Tempe",
@@ -5080,7 +4919,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 219
+      "_uid": 212
     },
     {
       "city": "Tempe",
@@ -5103,7 +4942,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 220
+      "_uid": 213
     },
     {
       "city": "Tempe",
@@ -5126,7 +4965,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 221
+      "_uid": 214
     },
     {
       "city": "Apache Junction",
@@ -5149,7 +4988,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 222
+      "_uid": 215
     },
     {
       "city": "Mesa",
@@ -5172,7 +5011,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 223
+      "_uid": 216
     },
     {
       "city": "Mesa",
@@ -5196,7 +5035,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 224
+      "_uid": 217
     },
     {
       "city": "Mesa",
@@ -5220,7 +5059,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 225
+      "_uid": 218
     },
     {
       "city": "Mesa",
@@ -5243,7 +5082,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 226
+      "_uid": 219
     },
     {
       "city": "Tempe",
@@ -5266,7 +5105,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 227
+      "_uid": 220
     },
     {
       "city": "City of Maricopa",
@@ -5289,7 +5128,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 228
+      "_uid": 221
     },
     {
       "city": "City of Maricopa",
@@ -5312,7 +5151,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 229
+      "_uid": 222
     },
     {
       "city": "Mesa",
@@ -5335,7 +5174,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 230
+      "_uid": 223
     },
     {
       "city": "Mesa",
@@ -5358,7 +5197,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 231
+      "_uid": 224
     },
     {
       "city": "Mesa",
@@ -5381,7 +5220,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 232
+      "_uid": 225
     },
     {
       "city": "Mesa",
@@ -5404,7 +5243,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 233
+      "_uid": 226
     },
     {
       "city": "Mesa",
@@ -5427,7 +5266,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 234
+      "_uid": 227
     },
     {
       "city": "Apache Junction",
@@ -5450,7 +5289,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 235
+      "_uid": 228
     },
     {
       "city": "Mesa",
@@ -5473,7 +5312,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 236
+      "_uid": 229
     },
     {
       "city": "Mesa",
@@ -5496,7 +5335,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 237
+      "_uid": 230
     },
     {
       "city": "Apache Junction",
@@ -5519,7 +5358,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 238
+      "_uid": 231
     },
     {
       "city": "Mesa",
@@ -5542,77 +5381,7 @@
       "_moved": "",
       "_movefrom": "",
       "_moveto": "",
-      "_uid": 239
-    },
-    {
-      "city": "City of Maricopa",
-      "county": "Pinal (greater region)",
-      "topics": [
-        "Housing",
-        "Transit"
-      ],
-      "file": "ORD 26-05",
-      "type": "Ordinance",
-      "status": "Passed",
-      "title": "An Ordinance of the Mayor and City Council, City of Maricopa, Arizona, approving and adopting an amendment to the City's Zoning Map to rezone approximately 2.1 acres of land generally located north of W. Bowlin Road between N. Park Plaza and N. Maya Angelou Drive, within the City of Maricopa incorporated limits, from Pinal County Transitional (TR) to General Mixed-Use (MU-G) as described in case # ZON26-01. The parcels of land are located in a portion of Section 30, Township 4 South, Range 4 East, of the Gila and Salt River Meridian, Pinal County, Arizona. Discussion and Action.",
-      "intro": "2026-03-10",
-      "agenda": "2026-04-07",
-      "enacted": "",
-      "last_modified": "2026-09-30",
-      "url": "https://maricopa.legistar.com/LegislationDetail.aspx?ID=15096&GUID=B1403618-AAF8-45FD-A791-7878ADC94BF3",
-      "source": "Legistar",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 240
-    },
-    {
-      "city": "Mesa",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-0830",
-      "type": "Minutes",
-      "status": "Agenda Ready",
-      "title": "Planning and Zoning Study Session held on August 26, 2026.",
-      "intro": "2026-09-15",
-      "agenda": "2026-10-05",
-      "enacted": "",
-      "last_modified": "2026-09-30",
-      "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24047&GUID=C5B6A7CE-23A1-40B7-BE07-74AF5ECC1949",
-      "source": "Legistar",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 241
-    },
-    {
-      "city": "Mesa",
-      "county": "Maricopa",
-      "topics": [
-        "Housing"
-      ],
-      "file": "26-0829",
-      "type": "Minutes",
-      "status": "Agenda Ready",
-      "title": "Planning and Zoning Public Hearing held on August 26, 2026.",
-      "intro": "2026-09-15",
-      "agenda": "2026-10-05",
-      "enacted": "",
-      "last_modified": "2026-09-30",
-      "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=24046&GUID=90EFADA9-D393-46A0-BA4D-3E1D376B503D",
-      "source": "Legistar",
-      "_action_days": null,
-      "_new": false,
-      "_moved": "",
-      "_movefrom": "",
-      "_moveto": "",
-      "_uid": 242
+      "_uid": 232
     }
   ]
 }

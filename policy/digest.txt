@@ -1,14 +1,18 @@
 VALLEY URBAN ACTION ALLIANCE / URBAN PHOENIX PROJECT — REGIONAL POLICY & ORDINANCE TRACKER
-Generated 2026-12-29 13:34 MST | window 90d | 243 items
+Generated 2026-12-30 16:30 MST | window 90d | 233 items
 
 
-=== HOUSING (178) ===
+=== HOUSING (167) ===
+  Mesa ADJ 27002 [Agenda Ready]: BOA26-00641. "6459 East Menlo St," 0.2± acres located at 6459 East Menlo Street. Variance.
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24349&GUID=CBAF3E4B-5C0C-420E-8D3C-37C32BE08C47
+  Mesa ADJ 27001 [Agenda Ready]: BOA26-00410. "1147 N Diane St," 0.27± acres located at 1147 North Diane Street. Variance. 
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24348&GUID=9126ABB6-3C14-46C4-8EBD-CEB1A4883CBD
+  Mesa ADJ 27000 [Agenda Ready]: BOA24-00763. "542 S. Horne," 0.3± acres located at 542 South Horne. Development Incentive 
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24347&GUID=2AEEF247-485C-4965-8603-E3404BDE8446
   Mesa 27-0005 [Agenda Ready]: ZON26-00582 "RAI Flex Business Tech Park" 17.4± acres located at the northeast corner of S
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24275&GUID=804D79DD-1C78-445D-BA42-E56652030007
   Mesa 27-0003 [Agenda Ready]: ZON26-00540 "East and Elliot" 10.2± acres located at the northeast corner of East Elliot R
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24273&GUID=408DF623-ACB3-4AED-A342-10923707DD4C
-  Mesa 26-1044 [Agenda Ready]: Planning and Zoning Board meeting held on October 28, 2026.
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24261&GUID=7B976DA2-890B-463F-9FC8-A666D59AFE2D
   Mesa 27-0001 [Agenda Ready]: ZON24-00638 "Lofts at 121" 3.1± acres located at 121 and 129 North Beverly, approximately 
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24271&GUID=02ED7AE2-0E89-42ED-86AD-914A75FF2300
   Phoenix 26-2723 [Agenda Ready - Planning & Development Department]: Public Hearing and Resolution Adoption - General Plan Amendment GPA-DV-DSTV-EST-LV-MV-NG-S
@@ -27,6 +31,12 @@ Generated 2026-12-29 13:34 MST | window 90d | 243 items
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36721&GUID=2626D42E-8883-4374-AA26-A554F7DE8ECF
   Phoenix 26-2684 [Agenda Ready - Street Transportation]: Salt River Project Land Use License - ST87600136 - 20th Street - Highland Avenue to Grand 
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36718&GUID=F98C7683-15FA-4779-8E82-EA6552A247EE
+  Phoenix 26-2276 [Adopted]: Approval of Proceedings Regarding Issuance of Multifamily Housing Revenue Bonds (The Cypre
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=36310&GUID=D76C531C-74B6-4FFE-B6AE-B2E050B9C4DA
+  Phoenix 26-1838 [Adopted]: Amend City Code - Official Supplementary Zoning Map 1311 (Ordinance G-7549) - District 2
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=35873&GUID=9ED202B2-E4DA-48F4-AC5D-0F8D870C74B5
+  Mesa 26-1044 [Agenda Ready]: Planning and Zoning Board meeting held on October 28, 2026.
+     https://mesa.legistar.com/LegislationDetail.aspx?ID=24261&GUID=7B976DA2-890B-463F-9FC8-A666D59AFE2D
   Mesa 26-0988 [Agenda Ready]: ZON26-00379 “Culdesac Mesa (FKA Site 17)” 24.3 acres located approximately 230± feet west 
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24205&GUID=CB3BE902-54D7-4DD8-9891-4C67FAB6A200
   Phoenix 26-2707 [Agenda Ready - Planning & Development Department]: Amend City Code - Ordinance Adoption - Rezoning Application Z-SP-4-26-7 - Southwest Corner
@@ -73,16 +83,6 @@ Generated 2026-12-29 13:34 MST | window 90d | 243 items
      https://maricopa.legistar.com/LegislationDetail.aspx?ID=15566&GUID=92235B0F-6D62-4434-B8FF-360A0241D03C
   City of Maricopa ZON 26-04 [Regular Agenda]: PUBLIC HEARING: A request by the City of Maricopa to rezone three parcels of land that tot
      https://maricopa.legistar.com/LegislationDetail.aspx?ID=15432&GUID=C541B593-F234-4E48-BE14-D78B9493F26F
-  City of Maricopa TXT 26-04 [Regular Agenda]: PUBLIC HEARING: TXT26-04 Non- Residential Design Guidelines: A request by the City of Mari
-     https://maricopa.legistar.com/LegislationDetail.aspx?ID=15673&GUID=2651C6F7-D967-4A33-B95E-33F9FE3C8004
-  Mesa PZ 26102 [Agenda Ready]: ZON26-00570. “Arizona State University Polytechnic Innovation Zone”,  393 ± acres located 
-     https://mesa.legistar.com/LegislationDetail.aspx?ID=24258&GUID=64342636-B137-4EFE-AD60-9B95AA77B6C6
-  City of Maricopa PRES 26-17 [Regular Agenda]: The Planning and Zoning Commission will hear a staff presentation on the current draft of 
-     https://maricopa.legistar.com/LegislationDetail.aspx?ID=15569&GUID=1F87B813-AF5B-4557-9593-FED327CBA128
-  City of Maricopa MISC 26-16 [Regular Agenda]: The Planning and Zoning Commission shall hear a presentation from the Development Services
-     https://maricopa.legistar.com/LegislationDetail.aspx?ID=15334&GUID=101163A4-EB7E-4990-92AF-60A339035FBC
-  City of Maricopa CUP 26-08 [Regular Agenda]: PUBLIC HEARING: The Planning and Zoning Commission shall discuss and take action on a requ
-     https://maricopa.legistar.com/LegislationDetail.aspx?ID=15649&GUID=60A7B22A-3CD5-4500-876D-A3FA86B3886A
 
 === HEAT (6) ===
   Mesa 26-0988 [Agenda Ready]: ZON26-00379 “Culdesac Mesa (FKA Site 17)” 24.3 acres located approximately 230± feet west 
@@ -98,7 +98,7 @@ Generated 2026-12-29 13:34 MST | window 90d | 243 items
   Tempe PL260157 [Heard 2026-10-27]: B. Request a Use Permit to allow an engineered shade structure over the driveway for TAYLO
      https://tempe.granicus.com/AgendaViewer.php?view_id=2&clip_id=4061
 
-=== TRANSIT (56) ===
+=== TRANSIT (55) ===
   Phoenix 26-2718 [Agenda Ready - Street Transportation]: Intergovernmental Agreement with the Arizona Department of Transportation to Outline Right
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=36752&GUID=E40E468C-7206-43A1-8485-E8BCB6507CAC
   Phoenix 26-2717 [Agenda Ready - Street Transportation]: Permit, License, Utility, and Land Use Agreement Authorization for the Arizona Department 
@@ -187,7 +187,9 @@ This co
   Phoenix 26-1853 [Adopted]: Retroactive Authorization to Submit Federal Transit Administration Grant Applications and 
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=35888&GUID=1B62D44D-F99B-4C22-A2A5-A11D96D97F6A
 
-=== WALKABILITY (18) ===
+=== WALKABILITY (19) ===
+  Phoenix 26-0262 [Agenda Ready - Planning & Development Department]: Acceptance and Dedication of Easements for Public Utility, Sidewalk and Multi-use Trail Pu
+     https://phoenix.legistar.com/LegislationDetail.aspx?ID=34298&GUID=96ED7E42-3582-49B3-A966-A19B7730B03F
   Mesa 26-0988 [Agenda Ready]: ZON26-00379 “Culdesac Mesa (FKA Site 17)” 24.3 acres located approximately 230± feet west 
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24205&GUID=CB3BE902-54D7-4DD8-9891-4C67FAB6A200
   Tempe  [Heard 2026-12-17]: 6. Approve a one-year contract renewal with Graffiti Protective Coatings, Inc. for cleanin
