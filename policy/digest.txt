@@ -1,8 +1,8 @@
 VALLEY URBAN ACTION ALLIANCE / URBAN PHOENIX PROJECT — REGIONAL POLICY & ORDINANCE TRACKER
-Generated 2026-12-30 16:30 MST | window 90d | 233 items
+Generated 2026-12-31 13:20 MST | window 90d | 230 items
 
 
-=== HOUSING (167) ===
+=== HOUSING (165) ===
   Mesa ADJ 27002 [Agenda Ready]: BOA26-00641. "6459 East Menlo St," 0.2± acres located at 6459 East Menlo Street. Variance.
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24349&GUID=CBAF3E4B-5C0C-420E-8D3C-37C32BE08C47
   Mesa ADJ 27001 [Agenda Ready]: BOA26-00410. "1147 N Diane St," 0.27± acres located at 1147 North Diane Street. Variance. 
@@ -187,7 +187,7 @@ This co
   Phoenix 26-1853 [Adopted]: Retroactive Authorization to Submit Federal Transit Administration Grant Applications and 
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=35888&GUID=1B62D44D-F99B-4C22-A2A5-A11D96D97F6A
 
-=== WALKABILITY (19) ===
+=== WALKABILITY (18) ===
   Phoenix 26-0262 [Agenda Ready - Planning & Development Department]: Acceptance and Dedication of Easements for Public Utility, Sidewalk and Multi-use Trail Pu
      https://phoenix.legistar.com/LegislationDetail.aspx?ID=34298&GUID=96ED7E42-3582-49B3-A966-A19B7730B03F
   Mesa 26-0988 [Agenda Ready]: ZON26-00379 “Culdesac Mesa (FKA Site 17)” 24.3 acres located approximately 230± feet west 
@@ -226,5 +226,3 @@ Th
      https://mesa.legistar.com/LegislationDetail.aspx?ID=24097&GUID=6C4A9066-CC41-44BC-967B-546D0EECC2DA
   Apache Junction 26-535 [Consent Agenda]: Consideration of approval of Resolution No. 26-41, authorizing submission of projects to t
      https://apachejunction.legistar.com/LegislationDetail.aspx?ID=12582&GUID=4DB2A3B9-9C17-4EB6-AF72-C49677808214
-  Apache Junction 26-486 [Agenda Items]: Presentation and discussion on Resolution No. 26-41, authorizing submission of projects to
-     https://apachejunction.legistar.com/LegislationDetail.aspx?ID=12533&GUID=4A9A84A2-6B31-40CB-8B11-2868BC03352A
